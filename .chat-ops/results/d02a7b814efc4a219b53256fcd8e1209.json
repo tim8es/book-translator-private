@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "request_id": "d02a7b814efc4a219b53256fcd8e1209",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "59b92a650900e4194523b77b0a71ad96c85c632da344e430d480afc1f1d9922b",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "terminology",
+            "detail": "Закреплённое имя Орианна де Шардон. Привести все употребления Ориан в этой главе к Орианна с нужным склонением; не менять Ариан.",
+            "id": "oriane",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Her name’s Oriane de Chardon"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Её зовут Ориан де Шардон"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Глоссарий закрепляет зал светильников. Унифицировать оба упоминания зала лампад в главе.",
+            "id": "lamp",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Since the lamp room he spoke to Caleb"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Со встречи в зале лампад он разговаривал с Калебом"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Утверждённый термин — кровяное вино, здесь «кровяным вином».",
+            "id": "wine",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "blood-wine warming below"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "кровавым вином, которое подогревали внизу"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Топоним закреплён как Лоумир; родительный падеж «Лоумира».",
+            "id": "lowmere",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Lowmere houses"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с торговыми домами Лоумиры"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Pinched out — погашенное щипком, не задутое. Сохранить конкретный жест, например «словно огонёк свечи, погашенный пальцами».",
+            "id": "flame",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "like a candle pinched out"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "словно задутое пальцами пламя свечи"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Kind — вид письма, а не одно конкретное письмо. «Это единственный вид письма, какой Верховный паладин умеет писать».",
+            "id": "letter",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It is the only kind of letter the High Paladin has ever known how to write."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Единственное письмо, которое Верховный паладин когда-либо умела писать."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неверное управление: «страницу, которую не прочёл».",
+            "id": "page",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb turned a page he had not read."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб перевернул страницу, которой не прочёл."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Титул закреплён как великий алхимик. Сохранить женское согласование по персонажу, не подменять титул разговорной формой.",
+            "id": "alchemist",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Grand Alchemist had once turned his bathwater gold"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Верховная алхимичка однажды окрасила воду в его ванне золотом"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Сохранить английский шифр; для WILLING использовать закреплённое «СОГЛАСЕН ПО СВОЕЙ ВОЛЕ». Не добавлять знаки вопроса, которых шифр не передаёт.",
+            "id": "willing",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "SAFE WILLING E."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "SAFE WILLING E. — В БЕЗОПАСНОСТИ ПО СВОЕЙ ВОЛЕ Э."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественное местоименное замещение: «— А я… — наконец спросил он. — Я в безопасности?» Сохранить паузу и повтор безопасности.",
+            "id": "safety",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“Am I?” he asked, at last. “Safe?”"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— А я в ней? — наконец спросил он. — В безопасности?"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Belief относится к доверию конкретному заверению о безопасности, не к религиозной вере. Например «Это доверие медленно проникало в него».",
+            "id": "belief",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The belief went into him slowly"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Вера медленно проникала в него"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Контекст — вся семья нового садовника, которую обсуждает Совет, не только мужчина. Восстановить отнесённость к семье, например «и о чьей семье старые роды в Совете уже несколько недель только и говорят».",
+            "id": "families",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "about whom the old families on the Council have talked of nothing else for weeks"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и о котором старые семьи в Совете уже несколько недель только и говорят"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Официальное учреждение закреплено как Казначейство; унифицировать регистр его институционального названия, в отличие от родового «казначейство».",
+            "id": "treasury",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Treasury’s reckoning of the loss to the Crown"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "составленным казначейством"
+            }
+          }
+        ]
+      },
+      "record_id": "55af752c7847406fbf210fee2e901968",
+      "review_commit": "b3d2402945586df6c2f5950200bdd6d00da6145f",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T17:13:23Z",
+      "reviewer_session_id": "chatops-shadow-008-review-9b2caef3",
+      "sequence": 19,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "da26c1fb5607eccd3978427431093201fceb30235d57fab204c48f114de78b89",
+      "state_revision": "b176ec68e1e20d5533ac22365e7fa401a65323d570705e4e56987fba9d17a910",
+      "supersedes_record_id": null,
+      "translation_sha256": "1d96ec11e299d3d4115a4d7952baad6e92d219044379cf91334ebc0cff3fdf7c",
+      "unit_id": "chapter-000008",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
