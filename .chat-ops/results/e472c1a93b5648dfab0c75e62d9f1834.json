@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "request_id": "e472c1a93b5648dfab0c75e62d9f1834",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "eb5434478430897960ef89242eafa6d30c877b435c23ff58fc996a94124504d5",
+    "record": {
+      "correction_round": 4,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Согласование восстановлено, ярусное расположение галерей сохранено.",
+            "id": "gallery-agreement-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "gallery-agreement",
+              "record_id": "fb8d4478cb6a483c930e879f8bbfd961"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "gallery above gallery, cut from the living rock and faced with iron"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "рядами галерей, высеченных из живой скалы и облицованных железом, одна над другой"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлена реакция присутствующих после ухода Хильд.",
+            "id": "hush-release-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "hush-release",
+              "record_id": "fb8d4478cb6a483c930e879f8bbfd961"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the hush of the court let go behind her"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "за её спиной рассеялась тишина двора"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено частичное смыкание звена первым ударом.",
+            "id": "half-closed-link-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "half-closed-link",
+              "record_id": "fb8d4478cb6a483c930e879f8bbfd961"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the link had bent half shut"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "звено наполовину сомкнулось"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Убрана добавленная характеристика Пола как чужого.",
+            "id": "company-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "company",
+              "record_id": "fb8d4478cb6a483c930e879f8bbfd961"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "on stairs, in company, before breakfast"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "на лестнице, в присутствии другого человека, до завтрака"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Сохранено отсутствие спешки, а не отсутствие места возвращения.",
+            "id": "no-hurry-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "no-hurry",
+              "record_id": "fb8d4478cb6a483c930e879f8bbfd961"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a man does who is in no hurry to go back to anywhere"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "человек, который никуда не спешит возвращаться"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Единственное число «кто-то ... вошёл» сменилось множественным местоимением. Сохранить единый референт: «и город вышел ему навстречу, ярус за ярусом».",
+            "id": "builder-pronoun",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and the city had come out to meet them tier by tier"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и город вышел им навстречу, ярус за ярусом"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "У глагола «хранить» пропущен объект. «Он написал в восточном крыле NOT YET — ПОКА НЕТ, чтобы сохранить эти слова, пока не поймёт, правда ли это».",
+            "id": "keep-paper",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He had written NOT YET in the east wing to keep until he knew whether it was true"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он написал в восточном крыле NOT YET — ПОКА НЕТ, чтобы хранить, пока не узнает, правда ли это"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Утрачен явный ориентир сравнения — заявленный в накладной вес. Важная деталь свидетельства Маартье. «Фактический вес несколько выше заявленного.»",
+            "id": "declared-weight",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Weight found somewhat greater than declared."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Фактический вес несколько выше."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неясное местоименное выражение в описании лица. «Калеб не знал, что отразилось у него на лице. Он не чувствовал своего лица.»",
+            "id": "face-reference",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb did not know what was in it. He could not feel it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб не знал, что на нём было. Не чувствовал его."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Лишняя запятая между обстоятельством и сказуемым. Удалить запятую после «завтрака».",
+            "id": "company-comma",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "which a prince of the Solar House did not do on stairs, in company, before breakfast"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "до завтрака, не делал"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Калька временного обстоятельства. «каждый час бодрствования с самого раннего детства».",
+            "id": "nursery-time",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "every waking hour since the nursery"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "каждый час бодрствования с самой детской"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неидиоматичная конструкция. «с пустотой за спиной».",
+            "id": "nothing-behind",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with nothing at his back, to take the ring off his hand"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "без ничего за спиной"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Нарушена связь обособленного определения с местоименным дополнением. Предикативное согласование: «завёрнутым в обрывок фланели и перевязанным кухонной бечёвкой».",
+            "id": "wrapped-case",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "wrapped in a scrap of flannel and tied with kitchen string"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "завёрнутый в обрывок фланели и перевязанный кухонной бечёвкой"
+            }
+          }
+        ]
+      },
+      "record_id": "e125aaefa8494c25902d7742ffb87103",
+      "review_commit": "29a9aa21f38d54b4b94bc471d031fe95ffbbe6f8",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T21:50:04Z",
+      "reviewer_session_id": "chatops-shadow-010-review-dfa26e9c",
+      "sequence": 38,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "89e8721b2017d07e5557eade5a7ad9092999b0086b8b5c209e1c23d23cdf8a96",
+      "state_revision": "0996a01ba35a183dff0e41266d9948251c342a607ad635ef04200af5c4af6dce",
+      "supersedes_record_id": "fb8d4478cb6a483c930e879f8bbfd961",
+      "translation_sha256": "a77cfb08a8e05afcd120987f74bd2a742cd60c96fd32697a8393163a55f1eb28",
+      "unit_id": "chapter-000010",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
