@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 29,
+  "next_sequence": 30,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -7436,6 +7436,543 @@
             },
             "translation_anchor": {
               "quote": "и тени сделают свой выбор",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      }
+    },
+    {
+      "record_id": "b29cc27874884a47ad8e5b317e50c969",
+      "sequence": 29,
+      "unit_id": "chapter-000010",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "89e8721b2017d07e5557eade5a7ad9092999b0086b8b5c209e1c23d23cdf8a96",
+      "translation_sha256": "0ea01e77f620d280a9de5c3fe4cdb9746f0962cd3b774af2326b4d8f2065d406",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-20261128-10-review2",
+      "reviewed_at": "2026-11-28T19:45:40Z",
+      "state_revision": "4cb3b0c1f86849bd51578dd3fbd70947d6e62dcf19b4e1f508294cb005aea3a5",
+      "review_commit": "680e83333338608bf6b228008155ed6028bf3414",
+      "correction_round": 2,
+      "supersedes_record_id": "0658c2301963400ca20c1a9dc02576d0",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "grace-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Принятие ситуации без возражений восстановлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "resigned himself to it with good grace and a second breakfast",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "смирился с этим без возражений и со вторым завтраком",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "grace"
+            }
+          },
+          {
+            "id": "distance-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сравнительная конструкция грамматически восстановлена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Not one stopped a step nearer than the dwarf in front",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ни один не остановился ни на шаг ближе, чем дварф, шедший перед ним",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "distance"
+            }
+          },
+          {
+            "id": "shaper-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Начало предложения оформлено прописной.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The Master Shaper comes.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мастер-формовщик идёт.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "shaper"
+            }
+          },
+          {
+            "id": "room-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Указание на класс комнат восстановлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "They are for elves, mostly.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Такие комнаты главным образом для эльфов.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "room"
+            }
+          },
+          {
+            "id": "kindness-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Способ распознавания доброты передан точно.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He knew it for a kindness, and could not have said how.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он понял, что она сделала это из доброты, и не сумел бы объяснить, как понял.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "kindness"
+            }
+          },
+          {
+            "id": "wine-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Термин соответствует глоссарию.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a cask of the Coast’s own blood-wine",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "бочонок собственного кровяного вина Побережья",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "wine"
+            }
+          },
+          {
+            "id": "pane-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Согласование со стеклом восстановлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "and not one cracked. I packed the top tier myself.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "ни одно не треснуло. Верхний ярус я сама упаковала.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "pane"
+            }
+          },
+          {
+            "id": "chancellery-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Название учреждения оформлено согласно глоссарию.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "at her desk in the Chancellery",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "за своим столом в Канцелярии",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "chancellery"
+            }
+          },
+          {
+            "id": "cups-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Количество сто восстановлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "as he had taken a hundred cups out of Caleb’s hands in fourteen years",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "как за четырнадцать лет уже забирал у Калеба сотню чашек",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "cups"
+            }
+          },
+          {
+            "id": "unexpected-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Обращение синтаксически исправлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Your Highness is unexpected",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ваше Высочество, вас не ожидали",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "unexpected"
+            }
+          },
+          {
+            "id": "figures-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Два числа вместо двух цифр.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He wrote two figures, one beneath the other",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Написал два числа, одно под другим",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "figures"
+            }
+          },
+          {
+            "id": "payment-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Передано списание средств для оплаты.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "if Your Highness pays the first figure out of the second",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "если Ваше Высочество выплатит первую сумму из второй",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "payment"
+            }
+          },
+          {
+            "id": "house-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Название дома сохранено без изменения.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "by Van Houten and Daughters, to the Kessel Pass",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "судами дома «Ван Хаутен и дочери» на перевал Кессель",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "house"
+            }
+          },
+          {
+            "id": "waste-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Смысл напрасной траты восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Vesna will know if either of us wastes a drop",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Весна узнает, если хоть капля пропадёт зря",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "waste"
+            }
+          },
+          {
+            "id": "cough-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сохранена адресная просьба.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "it was hardly breath, *Keep them well.*",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "это было почти дыхание: *Храни их в добром здравии.*",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "cough"
+            }
+          },
+          {
+            "id": "lining-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Смысл допустимости ошибки восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "A coat lining was more forgiving than either.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "С подкладкой камзола ошибку исправить было легче, чем с тем и другим.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "lining"
+            }
+          },
+          {
+            "id": "chest-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Положение кольца под тканью уточнено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a hard round weight in the breast of the coat",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "твёрдой круглой тяжестью под тканью на груди",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "chest"
+            }
+          },
+          {
+            "id": "split-11-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Исходная композиционная единица восстановлена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "“Yes.” He took it, and laid it across his own knees instead of putting it on.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "«Да». Он взял камзол и положил на собственные колени, вместо того чтобы надеть.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "split-11"
+            }
+          },
+          {
+            "id": "split-57-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Исходная композиционная единица восстановлена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "“Good.” Hild went back up her steps, and the hush of the court let go behind her, and the dwarves began to move again, going round the Sovereign’s party at their measured distances like water round a stone.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "«Хорошо». Хильд поднялась обратно по ступеням, тишина двора отпустила её, а дварфы снова начали двигаться",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "split-57"
+            }
+          },
+          {
+            "id": "split-126-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Исходная композиционная единица восстановлена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "in. The frost was still on his shoulders. He asked for nothing, and he did not bend his head, but he said, so low that the chain nearly covered it, “Thank you.”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он ничего не попросил и не склонил головы, но произнёс так тихо, что звон цепи едва не заглушил его: «Спасибо».",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "split-126"
+            }
+          },
+          {
+            "id": "split-222-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Исходная композиционная единица восстановлена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "“Good night.” He went in under the arch, and the sparks straightened behind him and went on up into the dark the way they had been going before, as if nothing had happened to them at all.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "«Доброй ночи». Он ушёл под арку, искры за ним выпрямились и продолжили подниматься в темноту",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "split-222"
+            }
+          },
+          {
+            "id": "holds-remaining-1",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Термин Holds — Твердыни. Убрать добавленное «Глубинные».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "The Holds had built it, Mirek said",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Глубинные твердыни построили его, по словам Мирека",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "holds"
+            }
+          },
+          {
+            "id": "holds-remaining-2",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Титул: мастер-формовщик Твердынь, без «Глубинных».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Master Shaper of the Holds.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "мастер-формовщик Глубинных твердынь",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "nine-remaining",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Название органа Девять; «любой из его Девяти».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "any of his Nine may stand up",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "любой из его Девятерых",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "nine"
+            }
+          },
+          {
+            "id": "treasury-remaining-1",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Название учреждения: Солнечное Казначейство.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "recorded in the books of the Solar Treasury",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "записано в книгах Солнечного казначейства",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0658c2301963400ca20c1a9dc02576d0",
+              "finding_id": "treasury"
+            }
+          },
+          {
+            "id": "treasury-remaining-2",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Название учреждения: Казначейство.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the Treasury will be told that it has moved",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "казначейство будет извещено о перемещении",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "treasury-remaining-3",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Название учреждения: Казначейство; здесь родительный падеж.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "everything that moved in the Treasury’s books",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "всякое движение в книгах казначейства",
               "occurrence": 0
             },
             "resolves": null
