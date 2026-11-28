@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 17,
+  "next_sequence": 18,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -3220,6 +3220,514 @@
             "resolves": {
               "record_id": "0ec912b154724f8fa41c2a1e516e7b29",
               "finding_id": "alive"
+            }
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      }
+    },
+    {
+      "record_id": "9aa2db2eb851433486b444b13feebf81",
+      "sequence": 17,
+      "unit_id": "chapter-000006",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "97af956d66c9df4a33907488c980e8d3197c7c8bac55b7e054ff6868405d97b5",
+      "translation_sha256": "8db882053227952e076e10f5643898fceaf4b9ede926a0e01a445c9e6704b6b5",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-review-006-c926a9f3",
+      "reviewed_at": "2026-11-28T17:00:35Z",
+      "state_revision": "ed6903c5d65e161493b50c5b651520c181fc74abea3e2ee08d52f09a5c16676d",
+      "review_commit": "57d94c93d3dd845b1b225aff2f887bd9cb1fb029",
+      "correction_round": 2,
+      "supersedes_record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "pool-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлена грамматически корректная пространственная связь.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "knelt by the pool at the foot of the water-stair",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "у бассейна внизу водяной лестницы",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "pool"
+            }
+          },
+          {
+            "id": "wine-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Название напитка согласовано во всех пяти повторениях.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "My mother sends up blood-wine",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мама посылает наверх кровяное вино",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "wine"
+            }
+          },
+          {
+            "id": "lamp-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Название помещения унифицировано, нарицательные лампады сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He’ll be in the lamp room.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он будет в зале светильников.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "lamp"
+            }
+          },
+          {
+            "id": "monthday-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлена месячная периодичность во всех трёх упоминаниях.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "It’s the month-day.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Сегодня день ежемесячного поминовения.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "monthday"
+            }
+          },
+          {
+            "id": "nine-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Согласовано название органа и все формы обращения к Девяти.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The Council of Nine requests the presence",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Совет Девяти просит присутствия",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "nine"
+            }
+          },
+          {
+            "id": "consigliere-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Правка оставляет грамматическую несогласованность: «весь» в именительном падеже формально относится к Калебу, а не к дополнению «консильери». Нужна реконструкция всей фразы: «До сих пор Калеб видел консильери только с прямой осанкой: весь его облик — прямые линии и сухая точность». Сохранить контраст со следующим абзацем.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Caleb had only ever seen the Consigliere upright, all straight lines and dry exactness.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "До сих пор Калеб видел консильери только с прямой осанкой — весь из прямых линий и сухой точности.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "consigliere"
+            }
+          },
+          {
+            "id": "hands-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Передано физическое положение раскрытых ладоней.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "They lay open in his lap",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Они лежали у него на коленях ладонями вверх",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "hands"
+            }
+          },
+          {
+            "id": "smile-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлена грамматика, сохранена неуверенность сравнения.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "and what replaced it looked uncommonly like fear",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "и на смену ей пришло нечто удивительно похожее на страх",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "smile"
+            }
+          },
+          {
+            "id": "warmth-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлена контрфактическая отсылка к несостоявшемуся браку.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I do hope you find the Coast warmer than I should have.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Очень надеюсь, что Побережье окажется для вас теплее, чем оказалось бы для меня.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "warmth"
+            }
+          },
+          {
+            "id": "father-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлен деятель и его безмолвие.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "handed over in his sleep like a parcel by a father who had not said one word to him",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "отец передал его, спящего, словно посылку, не сказав ему ни слова",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "father"
+            }
+          },
+          {
+            "id": "warning-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Устранена не подкреплённая источником договорённость.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "to claim a dance",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "чтобы пригласить на танец",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "warning"
+            }
+          },
+          {
+            "id": "midyear-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлена сезонная конкретность.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "at masked balls and on midsummer terraces",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "на балах-маскарадах и на террасах в разгар лета",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "midyear"
+            }
+          },
+          {
+            "id": "pull-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Передано внутреннее тихое постоянное ощущение без буквальной кальки.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "low and steady, came the pull he had felt",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "возникло тихое, неотступное притяжение",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "pull"
+            }
+          },
+          {
+            "id": "terms-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлено согласование условий, а не их исполнение.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "argued every term of his betrothal, and come away with each of them granted",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "обговорил каждое условие своей помолвки и вышел оттуда, добившись согласия на каждое",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "terms"
+            }
+          },
+          {
+            "id": "split20-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Один исходный абзац восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Mirek looked at the tray. “Nobody’s saying, Highness.”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мирек посмотрел на поднос. — Никто ничего не говорит, Высочество.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "split20"
+            }
+          },
+          {
+            "id": "split53-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Один исходный абзац восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Then Caleb asked, because it had been lodged in his chest for five days like a cherry stone swallowed in the nursery, “May I ask you something?”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Потом Калеб спросил, потому что вопрос пять дней сидел у него в груди, словно вишнёвая косточка, проглоченная в детской: «Могу я вас кое о чём спросить?»",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "split53"
+            }
+          },
+          {
+            "id": "split65-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Полная реплика сохранена в исходном абзаце с описанием жара.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He said, with enormous dignity, “Then I appear to have been thoroughly compromised on the floor of a corridor, which my mother would consider by far the worst of it.”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "С величайшим достоинством он произнёс: «В таком случае, выходит, меня основательно скомпрометировали на полу коридора, что моя мать сочла бы, пожалуй, самым ужасным во всей этой истории».",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "split65"
+            }
+          },
+          {
+            "id": "split79-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Один исходный абзац восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Enzo turned from the lamp to look at him. “Did you believe him?”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Энцо отвернулся от лампады и посмотрел на него. — Вы ему поверили?",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "split79"
+            }
+          },
+          {
+            "id": "split82-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Один исходный абзац восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He was almost at the door when Caleb called after him, without having quite decided to say it, “He was frightened. In the gallery. His hands were shaking.”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он уже почти дошёл до двери, когда Калеб окликнул его, ещё не вполне решив, стоит ли это говорить: «Ему было страшно. В галерее. У него дрожали руки».",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "split82"
+            }
+          },
+          {
+            "id": "split96-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Реплика возвращена в предшествующее описание.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "On the eighth day she said, “Better.”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "На восьмой день она сказала: «Лучше».",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "split96"
+            }
+          },
+          {
+            "id": "split98-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Один исходный абзац восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "On the tenth she said, “He is up.”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "На десятый она сказала: «Он встал».",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "split98"
+            }
+          },
+          {
+            "id": "split144-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Лаконичная реплика восстановлена в едином абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Arian said, “No.”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ариан сказал: «Нет».",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "split144"
+            }
+          },
+          {
+            "id": "split165-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Один исходный абзац восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Somewhere very far away, Don Salvatore was speaking. “The Accord gives you His Highness to keep, Sovereign. Not to wed.”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Где-то очень далеко говорил дон Сальваторе: «Соглашение отдаёт Его Высочество вам во владение, Владыка. Не в супруги».",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "split165"
+            }
+          },
+          {
+            "id": "split206-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Один исходный абзац восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The boy’s ears went red to the tips. “Everyone knew, Highness,” he confessed miserably. “I thought you did.”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Уши мальчика покраснели до кончиков. — Все знали, Высочество, — несчастно признался он. — Я думал, вы знаете.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "split206"
+            }
+          },
+          {
+            "id": "split226-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Один исходный абзац восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Caleb saw where it ended, as he had been taught to see the end of a clause before the clerk had finished reading it. “And a house does not take a blood-debt from itself. So the debt for the Sanctuary is closed.”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Калеб увидел, к чему это ведёт, как его учили видеть конец статьи ещё до того, как писец дочитает её. — А дом не взыскивает кровного долга с самого себя. Значит, долг за Святилище погашен.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f308f0c7dcab46e2b730eb18ec06ff67",
+              "finding_id": "split226"
             }
           }
         ]
