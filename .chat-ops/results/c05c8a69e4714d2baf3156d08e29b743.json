@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "request_id": "c05c8a69e4714d2baf3156d08e29b743",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "95157df28c75bb5b6e14d2e2c40aae95d689758d015c987d1aab1906f56866d0",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "terminology",
+            "detail": "Имя унифицировано по всей главе, склонение проверено.",
+            "id": "oriane-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "oriane",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Her name’s Oriane de Chardon"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Её зовут Орианна де Шардон"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Оба употребления приведены к глоссарию.",
+            "id": "lamp-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "lamp",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Since the lamp room he spoke to Caleb"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Со встречи в зале светильников он разговаривал с Калебом"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Закреплённый термин восстановлен.",
+            "id": "wine-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "wine",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "blood-wine warming below"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "кровяным вином, которое подогревали внизу"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Родительный падеж топонима исправлен.",
+            "id": "lowmere-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "lowmere",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Lowmere houses"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с торговыми домами Лоумира"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлен способ гашения свечи.",
+            "id": "flame-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "flame",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "like a candle pinched out"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "словно огонёк свечи, погашенный пальцами"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено различие вида письма и отдельного письма.",
+            "id": "letter-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "letter",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It is the only kind of letter the High Paladin has ever known how to write."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Это единственный вид письма, какой Верховный паладин когда-либо умела писать."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Управление исправлено.",
+            "id": "page-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "page",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb turned a page he had not read."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб перевернул страницу, которую не прочёл."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Закреплённый титул и женское согласование восстановлены.",
+            "id": "alchemist-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "alchemist",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Grand Alchemist had once turned his bathwater gold"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "великий алхимик однажды окрасила воду в его ванне золотом"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Английский шифр и числа сохранены, смысл WILLING передан по глоссарию.",
+            "id": "willing-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "willing",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "SAFE WILLING E."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "SAFE WILLING E. — В БЕЗОПАСНОСТИ СОГЛАСЕН ПО СВОЕЙ ВОЛЕ Э."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранено неестественное местоимение, сохранена пауза.",
+            "id": "safety-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "safety",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“Am I?” he asked, at last. “Safe?”"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— А я… — наконец спросил он. — Я в безопасности?"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Сохранена уверенность в данном обещании, без религиозной коннотации.",
+            "id": "belief-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "belief",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The belief went into him slowly"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Эта уверенность медленно проникала в него"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлена отнесённость ко всей семье.",
+            "id": "families-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "families",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "about whom the old families on the Council have talked of nothing else for weeks"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и о чьей семье старые роды в Совете уже несколько недель только и говорят"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Наименование института унифицировано, родовое казначейство оставлено со строчной.",
+            "id": "treasury-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "treasury",
+              "record_id": "55af752c7847406fbf210fee2e901968"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Treasury’s reckoning of the loss to the Crown"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "составленным Казначейством"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Сместилось время и содержание вопроса: не оценка прошлого согласия на помолвку, а неопределённость нынешней готовности. Сохранить связь с шифром WILLING: «Он не знал, согласен ли по своей воле, и не хотел лгать Элеоноре.»",
+            "id": "willing-now",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He did not know whether he was willing, and he would not lie to Eleanor."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он не знал, добровольно ли согласился, и не хотел лгать Элеоноре."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Ненормативная связка с тех пор, когда. «Она приезжает сюда ещё с тех времён, когда Владыка не родился» либо «Она начала приезжать сюда ещё до рождения Владыки».",
+            "id": "since-before",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "she’s been coming here since before the Sovereign was born"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "она приезжает сюда с тех пор, когда Владыка ещё не родился"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественная область отрицания с «постоянно»; речь о том, что для Орианны это не обычный опыт. «А вот для *меня* это не обычное дело».",
+            "id": "usual",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It is not *my* usual experience"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Со *мной* такое постоянно не случается"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сломана синтаксическая цепочка воспоминаний, цитата должна быть частью перечисления, а не внезапной отдельной репликой. «и вопрос *могу я вас поцеловать?*, заданный через стол в кабинете тем, кто не встал с кресла».",
+            "id": "question",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "*May I kiss you?* asked across a study by someone who did not get up from his chair"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и *могу я вас поцеловать?*, спросил через стол в кабинете тот, кто не встал с кресла"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "What сохраняет неопределённость предмета поисков; «кого» заранее ограничивает её человеком. «Он никогда не позволял себе задуматься о том, что этот человек искал.»",
+            "id": "looking-ambiguity",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He had never let himself wonder what that someone was looking for."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он никогда не позволял себе задуматься о том, кого этот человек искал."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Утверждённое имя учреждения — Канцелярия. Исправить оба употребления Chancellery в сцене чтения письма, а также наименование Канцелярии архиканцлера в атрибуции и реплике Энцо; не менять родовые слова.",
+            "id": "chancellery",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "she had sat down at her desk in the Chancellery"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "села за стол в канцелярии"
+            }
+          }
+        ]
+      },
+      "record_id": "9febc470c5f84eeba69618eeef4a4147",
+      "review_commit": "c0eda384bd7a7d6f9dc189868e9d024107ea11ec",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T17:44:53Z",
+      "reviewer_session_id": "chatops-shadow-008-review-b4a97d25",
+      "sequence": 22,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "da26c1fb5607eccd3978427431093201fceb30235d57fab204c48f114de78b89",
+      "state_revision": "9b00fc20a3d7bf6a77c1b105e601b46379393406c0776feba4ac380498e533f6",
+      "supersedes_record_id": "55af752c7847406fbf210fee2e901968",
+      "translation_sha256": "0ea75c3f2b591b57b956c56f1107a9cf81580acfdccd6997c9cd08a35ebc1573",
+      "unit_id": "chapter-000008",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
