@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "request_id": "d910a9f35e124b67a80c1d2e4f7b6935",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "1afb0d301708f128465e69e5efb88c4aeac3a1b08d3b178f9279ecf767026071",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "terminology",
+            "detail": "Holds — Твердыни, без добавления Deep. Исправить все три вхождения «Глубинных твердынь» в соответствующих контекстах.",
+            "id": "holds",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The Holds had never let the sun decide"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Глубинные твердыни никогда не позволяли солнцу решать"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Good grace здесь достойное принятие неизбежного, а не благосклонность. «смирился с этим без возражений и со вторым завтраком».",
+            "id": "grace",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "resigned himself to it with good grace and a second breakfast"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "смирился с этим со всей возможной благосклонностью и вторым завтраком"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Не хватает сравнительного союза: «Ни один не остановился ни на шаг ближе, чем дварф, шедший перед ним».",
+            "id": "distance",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Not one stopped a step nearer than the dwarf in front"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ни один не остановился ни на шаг ближе дварфа, шедшего перед ним"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Прописная буква в начале отдельного предложения.",
+            "id": "shaper",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The Master Shaper comes."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "мастер-формовщик идёт."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "После единственного числа «такая нашлась» местоимение не имеет ясного предшественника. «Такие комнаты главным образом для эльфов».",
+            "id": "room",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "They are for elves, mostly."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Они главным образом для эльфов."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "How относится к способу распознания доброты, не к её источнику. «Он понял, что она сделала это из доброты, и не сумел бы объяснить, как понял».",
+            "id": "kindness",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He knew it for a kindness, and could not have said how."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он знал, что это доброта, и не сумел бы сказать откуда."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Закреплённое «кровяное вино».",
+            "id": "wine",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a cask of the Coast’s own blood-wine"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "бочонок собственного кровавого вина Побережья"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Грамматическое согласование с «стекло»: «ни одно не треснуло».",
+            "id": "pane",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and not one cracked. I packed the top tier myself."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ни одного не треснуло. Верхний ярус я сама упаковала."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Закреплённое название органа — Девять, «о Девяти». Исправить и «из его Девятерых».",
+            "id": "nine",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb thought of the Nine in their high-backed chairs"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб подумал о Девятерых в креслах с высокими спинками"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Собственное название Казначейство. Унифицировать все соответствующие формы, включая Солнечное казначейство, в финансовой сцене.",
+            "id": "treasury",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "go cap in hand to the Treasury for the price of a coat"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "идти в казначейство с шапкой в руке за деньгами на камзол"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Название учреждения Канцелярия.",
+            "id": "chancellery",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "at her desk in the Chancellery"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "за своим столом в канцелярии"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "A hundred — сто, а не сотни. Сохранить число: «как за четырнадцать лет уже забирал у Калеба сотню чашек».",
+            "id": "cups",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as he had taken a hundred cups out of Caleb’s hands in fourteen years"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как забирал сотни чашек из рук Калеба за четырнадцать лет"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Грамматически неясное обращение. «Ваше Высочество, вас не ожидали».",
+            "id": "unexpected",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Your Highness is unexpected"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ваше Высочество не ожидали"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Вписаны две денежные суммы, не два однозначных числа. «Написал два числа, одно под другим».",
+            "id": "figures",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He wrote two figures, one beneath the other"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Написал две цифры, одну под другой"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Речь об оплате из средств счёта, а не об арифметическом вычитании. «если Ваше Высочество выплатит первую сумму из второй».",
+            "id": "payment",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "if Your Highness pays the first figure out of the second"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "если Ваше Высочество вычтет первую сумму из второй"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Название торгового дома не склоняется внутри кавычек. «судами дома „Ван Хаутен и дочери“».",
+            "id": "house",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "by Van Houten and Daughters, to the Kessel Pass"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с «Ван Хаутен и дочерьми» на перевал Кессель"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Waste шире пролития; здесь угроза за оставленный чай. «если кто-нибудь из нас напрасно истратит хоть каплю» или «если хоть капля пропадёт зря».",
+            "id": "waste",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Vesna will know if either of us wastes a drop"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Весна узнает, если кто-нибудь из нас прольёт хоть каплю"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "В исходнике обращённая к собеседнику просьба, а не пожелание в третьем лице. Сохранить адресность и двусмысленность молитвы: «*Храни их в добром здравии*» либо вежливое «*Берегите их*».",
+            "id": "cough",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "it was hardly breath, *Keep them well.*"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "это было почти дыхание: *Пусть они будут здоровы.*"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественная сочетаемость. «Подкладка камзола была снисходительнее к ошибкам, чем и то и другое» или «С подкладкой камзола ошибку исправить было легче».",
+            "id": "lining",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "A coat lining was more forgiving than either."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Подкладка камзола прощала ошибки легче, чем то и другое."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "У камзола нет груди как части тела; «твёрдой круглой тяжестью под тканью на груди».",
+            "id": "chest",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a hard round weight in the breast of the coat"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "твёрдой круглой тяжестью в груди камзола"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Объединить оба переводных абзаца в один, сохранив реплику и авторские слова в исходной композиционной единице.",
+            "id": "split-11",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“Yes.” He took it, and laid it across his own knees instead of putting it on."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Да.\n\nОн взял камзол и положил на собственные колени, вместо того чтобы надеть."
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Объединить оба переводных абзаца в один, сохранив реплику и авторские слова в исходной композиционной единице.",
+            "id": "split-57",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“Good.” Hild went back up her steps, and the hush of the court let go behind her, and the dwarves began to move again, going round the Sovereign’s party at their measured distances like water round a stone."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Хорошо.\n\nХильд поднялась обратно по ступеням, тишина двора отпустила её, а дварфы снова начали двигаться, оги"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Объединить оба переводных абзаца в один, сохранив реплику и авторские слова в исходной композиционной единице.",
+            "id": "split-126",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "in. The frost was still on his shoulders. He asked for nothing, and he did not bend his head, but he said, so low that the chain nearly covered it, “Thank you.”"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он ничего не попросил и не склонил головы, но произнёс так тихо, что звон цепи едва не заглушил его:\n\n— Спасибо."
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Объединить оба переводных абзаца в один, сохранив реплику и авторские слова в исходной композиционной единице.",
+            "id": "split-222",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“Good night.” He went in under the arch, and the sparks straightened behind him and went on up into the dark the way they had been going before, as if nothing had happened to them at all."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Доброй ночи.\n\nОн ушёл под арку, искры за ним выпрямились и продолжили подниматься в темноту, как поднимались прежд"
+            }
+          }
+        ]
+      },
+      "record_id": "0658c2301963400ca20c1a9dc02576d0",
+      "review_commit": "ee56ec2bb26cb725fbbde6e3f12e348a73e599ed",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T17:20:23Z",
+      "reviewer_session_id": "chatops-shadow-review-010-c910a9f3",
+      "sequence": 21,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "89e8721b2017d07e5557eade5a7ad9092999b0086b8b5c209e1c23d23cdf8a96",
+      "state_revision": "9b00fc20a3d7bf6a77c1b105e601b46379393406c0776feba4ac380498e533f6",
+      "supersedes_record_id": null,
+      "translation_sha256": "566e95aae62d1c76e1ed64f3f42582115988aa4f74c0e373f6780f44b4e562dd",
+      "unit_id": "chapter-000010",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
