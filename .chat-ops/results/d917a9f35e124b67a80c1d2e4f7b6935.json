@@ -1,0 +1,539 @@
+{
+  "schema_version": 1,
+  "request_id": "d917a9f35e124b67a80c1d2e4f7b6935",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "c61cb67f72e62da74722f44bf9b6d24dbb7780c6184d093476bd2d67d4777acb",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Место за столом, а не на краю столешницы: «в конце длинного стола».",
+            "id": "table-end",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and eaten in silence at the end of a lon"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и ел в молчании на краю длинного стола"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Не утверждать, что младенца поставили на ноги; далее он сразу ползёт. «опустила его на мрамор».",
+            "id": "baby-down",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "She crouched and set him down on the mar"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Она присела и поставила его на мрамор"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранить кальку: «Это нарушило вторую формулу. Он не стал ничего исправлять».",
+            "id": "second-form",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It ruined the second form. He let it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Это нарушило вторую формулу. Он позволил"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Во всех соответствующих упоминаниях учреждения Treasury использовать закреплённое «Казначейство».",
+            "id": "treasury",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Treasury’s quarterly returns"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "квартальными отчётами казначейства"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправить управление и сохранить образ всадника: «а ни один из тех, кого обучала Матильда, никогда окончательно не вылетал из седла».",
+            "id": "matilda-training",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and nothing Matilda trained ever lost it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "а всё, что обучила Матильда, никогда не "
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Согласовать все упоминания титула Grand Alchemist с глоссарием: «великий алхимик», с грамматически подходящим согласованием.",
+            "id": "grand-alchemist",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The Grand Alchemist kept her laboratory"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Верховная алхимичка держала лабораторию"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Не подразумевать разрушение пятого клинка: четыре готовы, пятый ещё лежит по частям.",
+            "id": "fifth-blade",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "There were four of them finished, and th"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Четыре были закончены, от пятого осталис"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Речь о полноценной ванне с солнечным светом, а не отсутствии купания. «с девяти лет не принимал по-настоящему хорошей ванны».",
+            "id": "bath",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "he had not had a proper bath since he wa"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Сказал, что по-настоящему не купался с д"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Согласовать Holds с глоссарием «Твердыни», включая производные и остальные упоминания именно Holds, не смешивая с Deep Holds.",
+            "id": "holds",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "under the full guarantee of the Holds"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "под полной гарантией Глубинных твердынь"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В оригинале одна чешуйка пепла и одно колено; восстановить единственное число.",
+            "id": "ash-flake",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "A flake of ash broke from the corner and"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Хлопья пепла отделились от угла и сплани"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Закреплённый термин «кровяное вино».",
+            "id": "wine",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the deep red of blood-wine poured into a"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "глубокую красноту кровавого вина, налито"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Использовать «Лоумир» согласно глоссарию: «торговым домом из Лоумира».",
+            "id": "lowmere",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "by a Lowmere house of the Chamber’s choo"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "силами торгового дома Лоумиры по выбору "
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Сохранить именно весовые нормы, исправить ошибочное согласование «условиях, перевозимых»: перевозятся кристаллы.",
+            "id": "weights",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "at the old weights and on the old terms,"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в прежних объёмах и на прежних условиях,"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В контексте «Моему брату нельзя причинять вреда» дательный падеж создаёт неясную связь. Сохранить действующее лицо: «Ни ваши люди, ни ваше оружие, ни те, кому вы заплатите, не должны причинить ему вреда».",
+            "id": "not-by",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Not by your people, or your weapons, or "
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ни вашим людям, ни вашему оружию, ни тем"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Естественно передать ослабление кашля и формулу привета: «Кашель у неё значительно утих. Твои сёстры передают тебе привет».",
+            "id": "mother-cough",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Her cough is much improved. Your sisters"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Кашель у неё гораздо лучше. Твои сёстры "
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый исходный абзац с прерванной репликой.",
+            "id": "split-014",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Andrew stayed down. There was a second f"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "н намеревался закончить.\n\n— Я благодарен за…"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-080",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "For a long time the King said nothing. T"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "говорил. Потом произнёс:\n\n— Наследного принца нель"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-084",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "in the clear and certain voice he had on"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "батывал по дороге домой:\n\n— Заложников по Соглашен"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-102",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "When she saw who it was, hope went acros"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ой и тут же спрятала её.\n\n— Ваше Высочество."
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-120",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and she folded her burned arms across he"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "атила собственные локти.\n\n— Отец говорит, что он в"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-132",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "along the crooked line of the letters, w"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": " выцвели до коричневого.\n\n— Он попросил на свой де"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-137",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with her hand lifting towards his sleeve"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "имала руку к его рукаву.\n\n— Я найду камень, — пооб"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-185",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and neither pair moved. “You will forgiv"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "одна пара не шевелилась.\n\n— Вы простите, если я не"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-195",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Then Don Salvatore asked, in the same br"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": " том же дыхании спросил:\n\n— А как проходит паломни"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-199",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The dark eyes rested on him, patient and"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ерпеливые и безучастные.\n\n— Он был в белом шёлке, "
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-210",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Don Salvatore smiled. It was a beautiful"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": " было совершенно ничего.\n\n— Ни один дом Побережья "
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-226",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Don Salvatore raised his fine black brow"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "нул тонкие чёрные брови.\n\n— Наречённый вашего брат"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-237",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "At last Don Salvatore lifted one ringed "
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "д дубом и снова опустил.\n\n— Запишите, мастер Бранд"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-252",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "A faint scent came with her, bitter and "
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ах раздавленного стебля.\n\n— Мой дед думает, что вы"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-264",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "by a man with his back against a door. “"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "нившимся спиной к двери.\n\n— Высочество."
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить единый абзац.",
+            "id": "split-271",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "After a long time, the voice answered, “"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "гое время голос ответил:\n\n— Да, Высочество."
+            }
+          }
+        ]
+      },
+      "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+      "review_commit": "fd6d2b44d2abe75c19b61e76c07b1c6a5cbd32a3",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T17:12:44Z",
+      "reviewer_session_id": "chatops-shadow-review-007-c907a9f3",
+      "sequence": 18,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "ed8763e0ed4a5da84630766284d993276ecab7fc9482418bd4f8335b4f6000dc",
+      "state_revision": "b176ec68e1e20d5533ac22365e7fa401a65323d570705e4e56987fba9d17a910",
+      "supersedes_record_id": null,
+      "translation_sha256": "9491179cedcb02d0ce153e344fe7822b3983eb1c5ac1dd7588e5bc27c66b6440",
+      "unit_id": "chapter-000007",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
