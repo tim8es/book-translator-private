@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "request_id": "a91ec52b73d8496fb025c81e4d706a3f",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "8933cb8866acc140e626baf31d4f2dae934173b45752f98ce105b58607142a07",
+    "record": {
+      "correction_round": 3,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Нормализована сочетаемость, сохранены место, время и одежда.",
+            "id": "wear-grammar-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "wear-grammar",
+              "record_id": "45aa7d442c9b4182870d2662b8a4cd22"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He had worn his coronation silk to that hall a week ago"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Неделю назад он явился в тот зал в коронационных шелках"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Причинный союз исправлен, связь событий сохранена.",
+            "id": "causal-spelling-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "causal-spelling",
+              "record_id": "45aa7d442c9b4182870d2662b8a4cd22"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "which made three of the others change their minds"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "отчего трое других переменили мнение"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Деепричастный оборот правильно обособлен.",
+            "id": "comma-gerund-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "comma-gerund",
+              "record_id": "45aa7d442c9b4182870d2662b8a4cd22"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He had set his teeth without knowing it, and he unset them."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он, сам того не замечая, стиснул зубы и теперь разжал их."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Ироническая оценка сохранена, канцелярская калька устранена.",
+            "id": "efficient-style-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "efficient-style",
+              "record_id": "45aa7d442c9b4182870d2662b8a4cd22"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "How very efficient of her."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Как ловко она устроилась."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сдержанная реакция передана идиоматично.",
+            "id": "clumsy-quote-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "clumsy-quote",
+              "record_id": "45aa7d442c9b4182870d2662b8a4cd22"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "How very interesting"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Весьма интересно"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправлен синтаксис, сохранены интенсивность сердцебиения и уверенность героя.",
+            "id": "confidence-syntax-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "confidence-syntax",
+              "record_id": "45aa7d442c9b4182870d2662b8a4cd22"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with his heart beating so hard he was certain at least one creature on the dais could hear it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и сердце его билось так сильно, что он не сомневался: по крайней мере одно существо на возвышении могло его слышать"
+            }
+          }
+        ]
+      },
+      "record_id": "bc575bbefe124ed193e8a8f8f806d5a2",
+      "review_commit": "f58b57cf65dc3386533701ac4b9b0316c61d20cc",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T18:57:20Z",
+      "reviewer_session_id": "chatops-shadow-008-review-c731a9e4",
+      "sequence": 24,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "da26c1fb5607eccd3978427431093201fceb30235d57fab204c48f114de78b89",
+      "state_revision": "0e28b5d9df050a8958a858d69b02978f9926ebe4ec9c6abf98571a2cdc794b53",
+      "supersedes_record_id": "45aa7d442c9b4182870d2662b8a4cd22",
+      "translation_sha256": "4a61ed1f911c12962c71f65d91da6f54953cc71b326f5eac29bb48ac1054494f",
+      "unit_id": "chapter-000008",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}

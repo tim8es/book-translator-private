@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 24,
+  "next_sequence": 25,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -5587,6 +5587,153 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      }
+    },
+    {
+      "record_id": "bc575bbefe124ed193e8a8f8f806d5a2",
+      "sequence": 24,
+      "unit_id": "chapter-000008",
+      "outcome": "PASS",
+      "source_sha256": "da26c1fb5607eccd3978427431093201fceb30235d57fab204c48f114de78b89",
+      "translation_sha256": "4a61ed1f911c12962c71f65d91da6f54953cc71b326f5eac29bb48ac1054494f",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-008-review-c731a9e4",
+      "reviewed_at": "2026-11-28T18:57:20Z",
+      "state_revision": "0e28b5d9df050a8958a858d69b02978f9926ebe4ec9c6abf98571a2cdc794b53",
+      "review_commit": "f58b57cf65dc3386533701ac4b9b0316c61d20cc",
+      "correction_round": 3,
+      "supersedes_record_id": "45aa7d442c9b4182870d2662b8a4cd22",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "wear-grammar-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Нормализована сочетаемость, сохранены место, время и одежда.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He had worn his coronation silk to that hall a week ago",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Неделю назад он явился в тот зал в коронационных шелках",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "45aa7d442c9b4182870d2662b8a4cd22",
+              "finding_id": "wear-grammar"
+            }
+          },
+          {
+            "id": "causal-spelling-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Причинный союз исправлен, связь событий сохранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "which made three of the others change their minds",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "отчего трое других переменили мнение",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "45aa7d442c9b4182870d2662b8a4cd22",
+              "finding_id": "causal-spelling"
+            }
+          },
+          {
+            "id": "comma-gerund-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Деепричастный оборот правильно обособлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He had set his teeth without knowing it, and he unset them.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он, сам того не замечая, стиснул зубы и теперь разжал их.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "45aa7d442c9b4182870d2662b8a4cd22",
+              "finding_id": "comma-gerund"
+            }
+          },
+          {
+            "id": "efficient-style-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Ироническая оценка сохранена, канцелярская калька устранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "How very efficient of her.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Как ловко она устроилась.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "45aa7d442c9b4182870d2662b8a4cd22",
+              "finding_id": "efficient-style"
+            }
+          },
+          {
+            "id": "clumsy-quote-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сдержанная реакция передана идиоматично.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "How very interesting",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Весьма интересно",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "45aa7d442c9b4182870d2662b8a4cd22",
+              "finding_id": "clumsy-quote"
+            }
+          },
+          {
+            "id": "confidence-syntax-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлен синтаксис, сохранены интенсивность сердцебиения и уверенность героя.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "with his heart beating so hard he was certain at least one creature on the dais could hear it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "и сердце его билось так сильно, что он не сомневался: по крайней мере одно существо на возвышении могло его слышать",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "45aa7d442c9b4182870d2662b8a4cd22",
+              "finding_id": "confidence-syntax"
+            }
           }
         ]
       },
