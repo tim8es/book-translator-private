@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "request_id": "d965a9f35e124b67a80c1d2e4f7b6935",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "b71114828d70726fa14b52c471836d50266d4a1f073e81e772fdd41de70808f4",
+    "record": {
+      "correction_round": 3,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Прогноз дальнейшей жизни передан без оттенка намерения, явное подлежащее восстановлено и согласование с последующей частью предложения корректно. Полностью сопоставлены 198 исходных абзацев; новых обязательных замечаний не выявлено.",
+            "id": "alive-recheck-final",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "alive-recheck",
+              "record_id": "cd433f9c5bc1472dba004963d5e6a79a"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He was, as far as he could tell, going to go on being alive"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Насколько он мог судить, он будет жить и дальше, и он так устал, что едва мог думать"
+            }
+          }
+        ]
+      },
+      "record_id": "cee07754f4e849628bf27c1694101b70",
+      "review_commit": "aab70f884f5fcc1514618fcd5fa0cc0e160db313",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T17:13:25Z",
+      "reviewer_session_id": "chatops-shadow-review-005-c965a9f3",
+      "sequence": 20,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "abb1905a7dc1f2db7f27c0a09a48aff4a972d10ad9661bd44b71bbd0d2027fa4",
+      "state_revision": "b176ec68e1e20d5533ac22365e7fa401a65323d570705e4e56987fba9d17a910",
+      "supersedes_record_id": "cd433f9c5bc1472dba004963d5e6a79a",
+      "translation_sha256": "eed83e4acbfaa66c96e6522163006581b81f1e6c652f34c30454cab75e2fd45d",
+      "unit_id": "chapter-000005",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
