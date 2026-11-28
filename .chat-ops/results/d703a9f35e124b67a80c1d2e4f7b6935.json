@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "request_id": "d703a9f35e124b67a80c1d2e4f7b6935",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "6c751371fdbd782f4211e20deb890604eaf6c6c5b4471392cf18f84bbbcec592",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Восстановлен образ обрыва и глубины под ногами, без утверждения о падении.",
+            "id": "drop-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "drop",
+              "record_id": "abd218487f4e40eb9eed0e5165a92513"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "What he felt was the cold and the drop and the dark"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он же чувствовал холод, бездну под ногами и темноту"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Горение не отождествляется с неизбежным уничтожением; согласовано с ожогом ладони.",
+            "id": "burn-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "burn",
+              "record_id": "abd218487f4e40eb9eed0e5165a92513"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "they burn in the light"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "они горят на свету"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Сохранено число сто, без добавления непрерывности или нескольких сотен занятий.",
+            "id": "hundred-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "hundred",
+              "record_id": "abd218487f4e40eb9eed0e5165a92513"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "on a hundred mornings in the practice yard"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "на протяжении сотни утренних занятий на тренировочном дворе"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Раздельно переданы прямая осанка и страдальческий вид.",
+            "id": "bearing-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "bearing",
+              "record_id": "abd218487f4e40eb9eed0e5165a92513"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the pained, upright bearing"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Держался он прямо, со страдальческим видом"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено целенаправленное наследование острого слуха, объясняющее способность Калеба слышать разговор.",
+            "id": "bred-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "bred",
+              "record_id": "abd218487f4e40eb9eed0e5165a92513"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Solar House had always bred for keen ears"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в Солнечном доме из поколения в поколение заботились о том, чтобы потомство наследовало острый слух"
+            }
+          }
+        ]
+      },
+      "record_id": "46278911aadf4070984c3084c37732c4",
+      "review_commit": "47fd2d6dcc99d28ab7b6aa4d5c5b42e10f9e8dbf",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T16:39:45Z",
+      "reviewer_session_id": "chatops-shadow-review-003-c703a9f3",
+      "sequence": 10,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "aae9c8adb28a5d3e2b158c5e86414e101cc145d5bd8b8e715d1073034ab48f55",
+      "state_revision": "0201d885cd818f7270d5e8998ff65f7cfb793ab7c8d1e47480e029b9b50edcde",
+      "supersedes_record_id": "abd218487f4e40eb9eed0e5165a92513",
+      "translation_sha256": "3cbf3eca9b1a536bc8d52e08cbd05fa655895066b3eddc9335d0c16087c9e757",
+      "unit_id": "chapter-000003",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
