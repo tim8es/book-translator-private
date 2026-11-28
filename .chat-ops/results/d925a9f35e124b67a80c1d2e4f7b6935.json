@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "request_id": "d925a9f35e124b67a80c1d2e4f7b6935",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "028d985e2d940f0cc73a9572209971f24d9af614bdf6b500a57d48c65f63f4c6",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Восстановлена принадлежность листка растению, не обозначение цвета.",
+            "id": "leaf-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "leaf",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "pluck a rose leaf from his hair"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "вынуть у него из волос листок розы"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Устранено добавленное указание на один час.",
+            "id": "afternoon-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "afternoon",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "in the course of a single afternoon"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "за вторую половину одного дня"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Ответ грамматически завершён и подхватывает предшествующий отказ.",
+            "id": "chair-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "chair",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "And you had better. It is only a chair."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "А я думаю, лучше сесть. Это всего лишь стул."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлен контекст личной службы.",
+            "id": "household-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "household",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a lycan family taken into the Sovereign’s own household"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "семью ликанов приняли в личную службу Владыки"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Термин согласован с глоссарием во всех повторениях.",
+            "id": "wine-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "wine",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "blood-wine had to be decanted"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "кровяное вино полагалось переливать"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Название органа согласовано.",
+            "id": "council-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "council",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Council of Nine"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Совет Девяти, который должен был собраться"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Сохранена сквозная реплика Матильды.",
+            "id": "again-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "again",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and said *Again*"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и говорила: *Ещё раз*"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Название восстановлено в обоих эпизодах.",
+            "id": "highland-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "highland",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "in the Highland March"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Потом подумал о матери и сёстрах в Нагорной марке"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Восстановлено собственное название учреждения.",
+            "id": "chancellery-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "chancellery",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "at the Chancellery"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в Канцелярии"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Устранён добавленный час, сохранена ироническая реплика.",
+            "id": "hour-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "hour",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "quite enough for one afternoon"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "на сегодня этого будет вполне достаточно"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранено истощение голоса без буквальной кальки.",
+            "id": "voice-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "voice",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Enzo’s voice was worn thin"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Голос Энцо звучал устало и слабо."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Сохранён характер повреждения от движения когтей.",
+            "id": "ribs-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ribs",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The claws had gone in under the ribs and dragged"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Когти вонзились под рёбра и прошли дальше, раздирая плоть"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Однозначно восстановлен субъект действия.",
+            "id": "shudder-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "shudder",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Then Caleb felt him shudder, once, hard"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Потом Калеб почувствовал, как Ариан один раз сильно содрогнулся"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Передано сопротивление и результат удержания.",
+            "id": "pinned-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "pinned",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "His whole body arched against the hold and was held."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он выгнулся всем телом, но его удержали."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановление сердечного ритма выражено грамматически ясно.",
+            "id": "pulse-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "pulse",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Then, under the cold, it caught again and held."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Затем под действием холода сердце вновь поймало ритм и больше не сбивалось."
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Реплика и описание снова составляют один абзац.",
+            "id": "dialogue1-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "dialogue1",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Mirek went pale, realising what he had said. “Highness —”"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Мирек побледнел, сообразив, что сказал. — Высочество…"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановлен единый исходный абзац.",
+            "id": "dialogue2-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "dialogue2",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb turned his head away, towards the glass wall, so that he would not have to look at that face. “You have not apologised,” he said to the wall."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб отвернул голову к стеклянной стене, чтобы не смотреть на это лицо. — Вы не извинились, — сказал он стене."
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Реплика находится в том же абзаце, что и авторские слова.",
+            "id": "dialogue3-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "dialogue3",
+              "record_id": "aceb91de6faf4d1b96801100d52973ef"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Neither of them spoke. Then Arian said, in the same level voice, “I would do it again.”"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Оба молчали. Затем Ариан тем же ровным голосом произнёс: «Я сделал бы это снова»."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Буквальная калька stop to: речь о том, что Калеб не задержался, чтобы осмыслить происходящее, а не о физической остановке с целью удивиться. «Калебу было не до удивления».",
+            "id": "wonder",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb did not stop to wonder at it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб не стал останавливаться, чтобы этому удивиться."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Калька «на чтение чего» применительно к выражению глаз. «и в них читалось что-то, в чём Калеб не успел разобраться».",
+            "id": "eyes",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "they were full of something Caleb did not have time to read"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "полнились они чем-то, на чтение чего у Калеба не было времени"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Going to описывает прогноз состояния, а не намерение или решение героя. «Насколько он мог судить, ему предстояло жить и дальше» либо «похоже, он будет жить и дальше».",
+            "id": "alive",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He was, as far as he could tell, going to go on being alive"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Насколько мог судить, он собирался и дальше оставаться живым"
+            }
+          }
+        ]
+      },
+      "record_id": "0ec912b154724f8fa41c2a1e516e7b29",
+      "review_commit": "e81266dc86e8e85aa6d97bcbcb8d1ee1c7c29a54",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T16:53:02Z",
+      "reviewer_session_id": "chatops-shadow-review-005-c925a9f3",
+      "sequence": 14,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "abb1905a7dc1f2db7f27c0a09a48aff4a972d10ad9661bd44b71bbd0d2027fa4",
+      "state_revision": "30ed093ebf3c96063d543c0b2b97566243efb5257cb72a61d39de6b498970c09",
+      "supersedes_record_id": "aceb91de6faf4d1b96801100d52973ef",
+      "translation_sha256": "082f35ec8a26545d8c2390104671ff5ecc3381860a1b884bee57519e3f766484",
+      "unit_id": "chapter-000005",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
