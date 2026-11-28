@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 26,
+  "next_sequence": 27,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -5786,6 +5786,740 @@
               "record_id": "9aa2db2eb851433486b444b13feebf81",
               "finding_id": "consigliere-recheck"
             }
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      }
+    },
+    {
+      "record_id": "4aa6d2b4b95f46fbad1d274f135e9d8a",
+      "sequence": 26,
+      "unit_id": "chapter-000007",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "ed8763e0ed4a5da84630766284d993276ecab7fc9482418bd4f8335b4f6000dc",
+      "translation_sha256": "b866c7fa8af97e1238c11867d849c03b9a1855ce67c0eb7df3d37ec840c2e22c",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-review-007-f4b3e191",
+      "reviewed_at": "2026-11-28T19:09:47Z",
+      "state_revision": "5de581cd5293339ced6a535aaf64afa275f6cb78b2219fa788ded6d4057509ef",
+      "review_commit": "f1a0c7b422badc372fc6c9918e3ce2114abe6090",
+      "correction_round": 2,
+      "supersedes_record_id": "dbbcde5ef58f459994c098465bdfd0df",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "table-end-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Исправлено пространственное положение за столом.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "and eaten in silence at the end of a lon",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "и ел в молчании в конце длинного стола в трапезной",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "table-end"
+            }
+          },
+          {
+            "id": "baby-down-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Действие теперь не предполагает положения на ногах.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "She crouched and set him down on the mar",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она присела и опустила его на мрамор",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "baby-down"
+            }
+          },
+          {
+            "id": "second-form-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька устранена, сознательное невмешательство сохранено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "It ruined the second form. He let it.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Это нарушило вторую формулу. Он не стал ничего исправлять.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "second-form"
+            }
+          },
+          {
+            "id": "treasury-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Название учреждения согласовано во всех пяти упоминаниях.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the Treasury’s quarterly returns",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "квартальными отчётами Казначейства",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "treasury"
+            }
+          },
+          {
+            "id": "matilda-training-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлена грамматика и метафора всадника.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "and nothing Matilda trained ever lost it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "а никто из тех, кого обучала Матильда, никогда окончательно не вылетал из седла",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "matilda-training"
+            }
+          },
+          {
+            "id": "grand-alchemist-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Титул согласован с глоссарием в повествовании и репликах.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The Grand Alchemist kept her laboratory",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Великий алхимик держала лабораторию",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "grand-alchemist"
+            }
+          },
+          {
+            "id": "fifth-blade-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Пятый клинок ещё не собран, а не разрушен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "There were four of them finished, and th",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Четыре были закончены, пятый ещё лежал по частям.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "fifth-blade"
+            }
+          },
+          {
+            "id": "bath-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Сохранена оценка полноценной ванны, не добавлено отсутствие купания.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "he had not had a proper bath since he wa",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "с девяти лет не принимал по-настоящему хорошей ванны",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "bath"
+            }
+          },
+          {
+            "id": "holds-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Название Твердынь согласовано в письме и сцене переговоров.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "under the full guarantee of the Holds",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "под полной гарантией Твердынь",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "holds"
+            }
+          },
+          {
+            "id": "ash-flake-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлено единственное число обоих предметов.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "A flake of ash broke from the corner and",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "От угла отделилась чешуйка пепла, опустилась ей на колено",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "ash-flake"
+            }
+          },
+          {
+            "id": "wine-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Название напитка согласовано с глоссарием.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the deep red of blood-wine poured into a",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "глубокую красноту кровяного вина, налитого в бокал при свете лампы",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "wine"
+            }
+          },
+          {
+            "id": "lowmere-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Прилагательное «лоумирский» морфологически соответствует закреплённому Лоумир.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "by a Lowmere house of the Chamber’s choo",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "лоумирским торговым домом по выбору Палаты",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "lowmere"
+            }
+          },
+          {
+            "id": "weights-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлены весовые нормы и субъект перевозки.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "at the old weights and on the old terms,",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "с прежними весовыми нормами и на прежних условиях: кристаллы будут перевозить",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "weights"
+            }
+          },
+          {
+            "id": "not-by-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Ясно указаны возможные причинители вреда.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Not by your people, or your weapons, or ",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ни ваши люди, ни ваше оружие, ни те, кому вы заплатите, не должны причинить ему вреда.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "not-by"
+            }
+          },
+          {
+            "id": "mother-cough-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Передано ослабление кашля и привет.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Her cough is much improved. Your sisters",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Кашель у неё значительно утих. Твои сёстры передают тебе привет.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "mother-cough"
+            }
+          },
+          {
+            "id": "split-014-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Andrew stayed down. There was a second f",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "он намеревался закончить. — Я благодарен за…",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-014"
+            }
+          },
+          {
+            "id": "split-080-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "For a long time the King said nothing. T",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Король долго ничего не говорил. Потом произнёс: «Наследного принца нельзя отдать Побережью».",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-080"
+            }
+          },
+          {
+            "id": "split-084-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "in the clear and certain voice he had on",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "отрабатывал по дороге домой: «Заложников по Соглашению удерживают",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-084"
+            }
+          },
+          {
+            "id": "split-102-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "When she saw who it was, hope went acros",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "она просияла надеждой и тут же спрятала её. — Ваше Высочество.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-102"
+            }
+          },
+          {
+            "id": "split-120-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "and she folded her burned arms across he",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "обхватила собственные локти. — Отец говорит, что он в паломничестве.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-120"
+            }
+          },
+          {
+            "id": "split-132-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "along the crooked line of the letters, w",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "чернила которых выцвели до коричневого. — Он попросил на свой день рождения.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-132"
+            }
+          },
+          {
+            "id": "split-137-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "with her hand lifting towards his sleeve",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "поднимала руку к его рукаву. — Я найду камень, — пообещала она.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-137"
+            }
+          },
+          {
+            "id": "split-185-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "and neither pair moved. “You will forgiv",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "ни одна пара не шевелилась. — Вы простите, если я не предложу вам руки.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-185"
+            }
+          },
+          {
+            "id": "split-195-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Then Don Salvatore asked, in the same br",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "не переводя дыхания, спросил: «А как проходит паломничество Его Высочества, вашего брата?»",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-195"
+            }
+          },
+          {
+            "id": "split-199-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The dark eyes rested on him, patient and",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "терпеливые и безучастные. — Он был в белом шёлке",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-199"
+            }
+          },
+          {
+            "id": "split-210-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Don Salvatore smiled. It was a beautiful",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "за ней не было совершенно ничего. — Ни один дом Побережья",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-210"
+            }
+          },
+          {
+            "id": "split-226-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Don Salvatore raised his fine black brow",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "вскинул тонкие чёрные брови. — Наречённый вашего брата",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-226"
+            }
+          },
+          {
+            "id": "split-237-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "At last Don Salvatore lifted one ringed ",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "над дубом и снова опустил. — Запишите, мастер Брандт.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-237"
+            }
+          },
+          {
+            "id": "split-252-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "A faint scent came with her, bitter and ",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "словно запах раздавленного стебля. — Мой дед думает",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-252"
+            }
+          },
+          {
+            "id": "split-264-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "by a man with his back against a door. “",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "прислонившимся спиной к двери. — Высочество.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-264"
+            }
+          },
+          {
+            "id": "split-271-recheck",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Авторские слова и реплика снова находятся в одном исходном композиционном абзаце.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "After a long time, the voice answered, “",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Спустя долгое время голос ответил: «Да, Высочество».",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "dbbcde5ef58f459994c098465bdfd0df",
+              "finding_id": "split-271"
+            }
+          },
+          {
+            "id": "kneel-depth",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Нарушена грамматическая связь: упражнялся не «низко», а в поклоне до определённой глубины. Например: «и склонил голову так низко, как учился на тренировках».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "and bowed his head to the depth he had practised.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "и склонил голову так низко, как упражнялся.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "child-fit",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Добавлена идея предназначения, которой нет в простом наблюдении о том, как ребёнок удобно устроился. Передать физическое соответствие без усиления: «Ребёнок словно точно поместился у него на руках».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "The child fitted there.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ребёнок словно был создан для этого места.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "cecilys-memory",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сочетание «помнила виденным» неестественно. Сохранить ограниченность памяти: «Он был братом, которого, сколько она помнила, она видела, пожалуй, всего трижды».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "He was the brother she could remember seeing perhaps three times in her life",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он был братом, которого она помнила виденным, пожалуй, трижды в жизни",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "season-necessity",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Необходимая длительность подменена возможной: need only указывает, что достаточно одного сезона, а не что это может длиться столько. «Достаточно одного сезона».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "It need only be for a season.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Это может продлиться всего один сезон",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "promise-weakened",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Обещанный результат (вернёт его домой) ослаблен до содействия (поможет вернуть). Сохранить уверенность, на которой строится манипуляция Эндрю.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "You said that this would bring him home.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ты сказал, что это поможет вернуть его домой.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "chamber-neutrality",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька нарушает идиоматику официального письма. «Палата не принимает ничью сторону в этом деле»; сохранить следующий повтор.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "The Chamber takes no position in the matter.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Палата не занимает никакой стороны в данном вопросе.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "promise-still",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«Вкладывал в него всё сердце» во втором предложении неестественно передаёт неизменную решимость. Восстановить лаконичное эхо первого: «И теперь он был так же твёрд в своём обещании».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "He meant it still.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он по-прежнему вкладывал в него всё сердце.",
+              "occurrence": 0
+            },
+            "resolves": null
           }
         ]
       },
