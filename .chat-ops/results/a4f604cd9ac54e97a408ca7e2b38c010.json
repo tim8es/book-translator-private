@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "request_id": "a4f604cd9ac54e97a408ca7e2b38c010",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "9f3eec5a4c85af68721950edc1bcedbd3e1e05221b9002e2f38bb7dfa8e5490f",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Восстановлена длительность без добавленного часа и естественно передано удовлетворение.",
+            "id": "afternoon-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "afternoon",
+              "record_id": "3da3cd8412a74535ac3ffbb39b88bfe1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "he spent a contented afternoon tuning it himself"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб с удовольствием провёл вторую половину дня, настраивая его сам"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Контекст исполнения обещаний передан без кальки.",
+            "id": "meant-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "meant",
+              "record_id": "3da3cd8412a74535ac3ffbb39b88bfe1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "he had meant it with a thoroughness Caleb found more unsettling than cruelty"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "исполнял сказанное с такой основательностью, которая тревожила Калеба сильнее жестокости"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Топоним соответствует глоссарию.",
+            "id": "highland-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "highland",
+              "record_id": "3da3cd8412a74535ac3ffbb39b88bfe1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Highland March"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в Нагорной марке"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранена параллель между угощением и обращением, а не обозначением девочки.",
+            "id": "malyshka-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "malyshka",
+              "record_id": "3da3cd8412a74535ac3ffbb39b88bfe1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Vesna had given him scones and *malyshka*"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "от Весны ему доставались сконы и её *малышка*"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранена калька и сохранено сравнение сердца с уставшим танцором.",
+            "id": "floor-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "floor",
+              "record_id": "3da3cd8412a74535ac3ffbb39b88bfe1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a dancer who has been too long on the floor"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "танцор, слишком долго не покидавший танцевальной площадки"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправлено неестественное управление, сохранена ироническая гипербола.",
+            "id": "apoplexy-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "apoplexy",
+              "record_id": "3da3cd8412a74535ac3ffbb39b88bfe1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "your Council has been in a state of collective apoplexy over the ledgers"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как весь ваш Совет едва не слёг с апоплексией при виде этих счетов"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено различие вымышленных названий цветка и листа.",
+            "id": "starflower-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "starflower",
+              "record_id": "3da3cd8412a74535ac3ffbb39b88bfe1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "starflower and sunwort and silverleaf"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "звездоцвет, солнцетрав и серебролист"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено точное пространственное положение.",
+            "id": "threshold-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "threshold",
+              "record_id": "3da3cd8412a74535ac3ffbb39b88bfe1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and he stood just beyond it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "а он стоял сразу за границей света"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено горение без подразумеваемой неизбежной гибели.",
+            "id": "burn-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "burn",
+              "record_id": "3da3cd8412a74535ac3ffbb39b88bfe1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Vampires burned in sunlight"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Вампиры горели на солнечном свету"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Устранён смысл резкого движения, сохранена неторопливость.",
+            "id": "hand-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "hand",
+              "record_id": "3da3cd8412a74535ac3ffbb39b88bfe1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Arian drew his hand back, unhurried"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ариан неторопливо убрал руку"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено физическое ощущение холодной влаги через одежду.",
+            "id": "wet-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "wet",
+              "record_id": "3da3cd8412a74535ac3ffbb39b88bfe1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the soil was soaking cold through the knees of his breeches"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "холодная влага земли пропитывала ткань его бриджей на коленях"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Эллипсис «и был» после «решил быть добрее» звучит как английская калька; краткое завершение о выполненном решении передать естественно: «Он решил быть добрее к нему — и стал.»",
+            "id": "kindness-2",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He resolved to be kinder to him, and was."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он решил быть добрее к нему и был."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Конструкция «с тех пор, когда» нарушает русскую сочетаемость. Сохранить хронологию, например «Владыка удерживал кристаллы ещё до того, как сгорел виноградник, ещё до того, как Калеба взяли в заложники.»",
+            "id": "since-2",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The Sovereign had been keeping the crystals back since before the vineyard burned, before Caleb was ever taken."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Владыка удерживал кристаллы с тех пор, когда виноградник ещё не сгорел, когда Калеба ещё не взяли."
+            }
+          }
+        ]
+      },
+      "record_id": "efad181f250444c2aa684e8e67e71de0",
+      "review_commit": "9259420e350ef16c0e7d9bbf883203f0d6103ddd",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T16:50:31Z",
+      "reviewer_session_id": "chatops-shadow-004-review-c3fa4907",
+      "sequence": 12,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "a0df9edf900fd3110be6af28fdb660a8ad653dbd0620475388b714e6c6a1da19",
+      "state_revision": "650aaba038055084d9c89dc0ebdf022bc697104da6696bbf544cdcc7d9c46f49",
+      "supersedes_record_id": "3da3cd8412a74535ac3ffbb39b88bfe1",
+      "translation_sha256": "9db4281cd169ed2fee4898c754e7e932e1d5e115adcab5de35edc32ddff585c0",
+      "unit_id": "chapter-000004",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
