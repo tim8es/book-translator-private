@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "request_id": "ac2f5419d78b4e36a1c9057fe823b64d",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "934e4923338fc03b80212b8e5d7df8e42a835aaeb0a1910c5b903c0438dd3c6d",
+    "record": {
+      "correction_round": 3,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Причастие согласовано со средним родом; образ, запахи и неопределённость сохранены.",
+            "id": "weight-agreement-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "weight-agreement",
+              "record_id": "6309afc00bc741fba88d70b0f4cc9a8f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a weight settled over him, heavy and cold, smelling of stone and old paper"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "что-то тяжёлое и холодное, пахнувшее камнем"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Временной ориентир детства передан идиоматично, шутка о страхе ламп сохранена.",
+            "id": "nursery-calque-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "nursery-calque",
+              "record_id": "6309afc00bc741fba88d70b0f4cc9a8f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "since she was in the nursery"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с самого детства"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Пространственное положение и последовательность движений сохранены.",
+            "id": "elbow-calque-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "elbow-calque",
+              "record_id": "6309afc00bc741fba88d70b0f4cc9a8f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Eleanor came and stood at her elbow"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Элеонора подошла и встала рядом с ней"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Косвенный вопрос развёрнут, его смысл сохранён, пунктуация однозначна.",
+            "id": "why-comma-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "why-comma",
+              "record_id": "6309afc00bc741fba88d70b0f4cc9a8f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and had not asked herself why"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и не спрашивала себя, почему так обрадовалась"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Согласованы подлежащее и сказуемые; сохранены остановка, пар, состояние кареты и все детали.",
+            "id": "coat-grammar-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "coat-grammar",
+              "record_id": "6309afc00bc741fba88d70b0f4cc9a8f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The carriage came out of the mist with its horses steaming and its lacquer crusted grey with frozen slush to the axles, and drew up at the gate."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Карета вышла из тумана и остановилась у ворот; от лошадей валил пар, а лакированные бока до осей были покрыты серой коркой замёрзшей снежной каши."
+            }
+          }
+        ]
+      },
+      "record_id": "304985559235472b97bd9fbbb829d877",
+      "review_commit": "9035eb56506f7855ead6072d77e07ac55d8c9670",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T20:53:09Z",
+      "reviewer_session_id": "chatops-shadow-009-review-8a1c24f7",
+      "sequence": 34,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "bbdab98c226194f03e4ad2c10ef863e1807c5a1d0fa3178c50d20769f9d8786e",
+      "state_revision": "cb45c48056c537719424b9b6b0f22c36e4aaaf903a6160438a4796855014f7d8",
+      "supersedes_record_id": "6309afc00bc741fba88d70b0f4cc9a8f",
+      "translation_sha256": "f7a27e5e0350b5b4db67ac04e8360b68ad70e94cf6057f22987eaf2b904560ac",
+      "unit_id": "chapter-000009",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
