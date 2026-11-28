@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "request_id": "d403a9f35e124b67a80c1d2e4f7b6935",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "2f1e1eefa6a482e4f4b839926d4a3c91050993718c703ac9ce74f280f8c8b886",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Образ сухого пепла и пыли сохранён без неграмматичного определения.",
+            "id": "taste-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "taste",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "stale, powdery taste"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Затхлый, пыльный привкус"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправлено управление; смысл эпиграфической надписи сохранён.",
+            "id": "reach-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "reach",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Here the light does not reach."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Сюда не доходит свет."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Соответствует глоссарию и значению исходного названия языка.",
+            "id": "lyssois-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "lyssois",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "translated from the Lyssois"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "перевод с лиссуаского"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В указе и следующей реплике восстановлен сезон; повтор проверен.",
+            "id": "season-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "season",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "this season of reflection"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "этот сезон размышлений"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранено обращённое движение чернил и образ проявления из темноты.",
+            "id": "ink-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ink",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "like ink running backwards into water"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "словно чернила в воде, вдруг потёкшие вспять"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправлено отрицание; оба элемента характеристики сохранены.",
+            "id": "face-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "face",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "who plainly neither knew what he had nor cared"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "который, очевидно, не знал, что ему досталось, да и не придавал этому значения"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранена оценка года урожая и ироническое сожаление о вине.",
+            "id": "vintage-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "vintage",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "it was an exceptional vintage"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "вино было из урожая исключительного года"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Передана отрицательная оценка очередей.",
+            "id": "queue-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "queue",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "queues I can only describe as unspeakable"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в очередях, которые иначе как чудовищными не назовёшь"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлен титул и шутка о выкупе.",
+            "id": "ransom-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ransom",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a king’s ransom, or at any rate a prince’s"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "целого выкупа за короля или уж во всяком случае за принца"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено намеренное избегание взгляда.",
+            "id": "crew-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "crew",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the crew who would not meet his eye"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "экипаж, избегавший его взгляда"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Вес сопоставлен с внешним видом без ложного значения заслуженности.",
+            "id": "ring-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ring",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "heavier than it had any right to look"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "куда более тяжёлый, чем можно было предположить по виду"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранено быстрое однократное движение света вокруг рун.",
+            "id": "light-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "light",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "A thread of light ran once around them"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Нить света одним движением обежала руны"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранена сухая шутка о собственной руке.",
+            "id": "attached-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "attached",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I find I am rather attached to it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Боюсь, я к ней довольно привязан."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Убрана добавленная резкость движения теней.",
+            "id": "shadow-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "shadow",
+              "record_id": "dd5568ad298348f081b48afc691c2334"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "drew back one by one"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "одна за другой отступили"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "The drop продолжает образ края обрыва, а не совершившегося падения. «Он же чувствовал холод, бездну под ногами и темноту».",
+            "id": "drop",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "What he felt was the cold and the drop and the dark"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он же чувствовал холод, глубину падения и темноту"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Burn описывает действие света, не обязательно гибель. «свет их обжигает» или «они горят на свету»; вампиры выдерживают ожоги в этой же главе.",
+            "id": "burn",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "they burn in the light"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "они сгорают на свету"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "A hundred — сотня, а не несколько сотен; восстановить масштаб: «как приучала его Матильда сотню утр подряд на тренировочном дворе» без добавления подряд, если нужна буквальная точность.",
+            "id": "hundred",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "on a hundred mornings in the practice yard"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "сотнями утренних занятий на тренировочном дворе"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Pained характеризует выражение мученического терпения, а не физически болезненную прямоту осанки. «В его прямой осанке и страдальческом виде».",
+            "id": "bearing",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the pained, upright bearing"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "В его мучительно прямой осанке"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Утрачено целенаправленное наследственное закрепление признака, подразумеваемое bred for. Передать, что в Солнечном доме из поколения в поколение заботились об остроте слуха потомства.",
+            "id": "bred",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Solar House had always bred for keen ears"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Солнечный дом из поколения в поколение отличался острым слухом"
+            }
+          }
+        ]
+      },
+      "record_id": "abd218487f4e40eb9eed0e5165a92513",
+      "review_commit": "e89d3bad4859dcc2b127484e95c7595a62f435e1",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T16:33:53Z",
+      "reviewer_session_id": "chatops-shadow-review-003-c403a9f3",
+      "sequence": 8,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "aae9c8adb28a5d3e2b158c5e86414e101cc145d5bd8b8e715d1073034ab48f55",
+      "state_revision": "33efa18f17baac2fa995f060312db33425aa19c2306731d57e132797a3fede71",
+      "supersedes_record_id": "dd5568ad298348f081b48afc691c2334",
+      "translation_sha256": "92eeeffe93486c7ac2cf326635fd9df474a6364e711c5ad5ecb67c50624f1b10",
+      "unit_id": "chapter-000003",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
