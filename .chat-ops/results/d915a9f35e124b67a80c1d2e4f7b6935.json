@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "request_id": "d915a9f35e124b67a80c1d2e4f7b6935",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "8d6cb132919112e11382f37381336bf0287d001eed9a5cf780088d09be610675",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Речь о листе розы, не розовом по цвету листке. «вынуть у него из волос листок розы».",
+            "id": "leaf",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "pluck a rose leaf from his hair"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "вынуть у него из волос розовый листок"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Не добавлять час: «за одну вторую половину дня» или «за несколько часов после полудня».",
+            "id": "afternoon",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "in the course of a single afternoon"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "за один послеобеденный час"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неграмматичный ответ. Сохранить словесный подхват предыдущего отказа, например «А я думаю, лучше сесть. Это всего лишь стул».",
+            "id": "chair",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "And you had better. It is only a chair."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "И всё-таки лучше надо. Это всего лишь стул."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Household — личная свита/домашняя служба, а не хозяйство как экономическая единица. «семью ликанов приняли в личную службу Владыки».",
+            "id": "household",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a lycan family taken into the Sovereign’s own household"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "семья ликанов вошла в собственное домашнее хозяйство Владыки"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Закреплённое название «кровяное вино». Исправить также все остальные вхождения «кровавого вина» в этой главе.",
+            "id": "wine",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "blood-wine had to be decanted"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "кровавое вино полагалось переливать"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Закреплённое название органа — Совет Девяти.",
+            "id": "council",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Council of Nine"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Совет девяти"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Значимая повторяющаяся реплика и надпись на мече: «Ещё раз» по глоссарию.",
+            "id": "again",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and said *Again*"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и говорила: *Снова*"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Исправить на «в Нагорной марке» в финальной сцене и в воспоминании о свадьбе (Highland wedding).",
+            "id": "highland",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "in the Highland March"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Потом подумал о матери и сёстрах в Горной марке"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Название учреждения «Канцелярия» с прописной буквы.",
+            "id": "chancellery",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "at the Chancellery"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в канцелярии"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В реплике нет указания на час. «на сегодня после полудня этого вполне достаточно» или «для одного дня этого вполне достаточно» с сохранением дневного контекста.",
+            "id": "hour",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "quite enough for one afternoon"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "на один послеобеденный час этого будет вполне достаточно"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественная калька. «Голос Энцо звучал устало и слабо» либо «В голосе Энцо слышалась усталость» с сохранением истощения.",
+            "id": "voice",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Enzo’s voice was worn thin"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Голос Энцо был измученным, истончённым."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Dragged описывает движение когтей, разрывающих ткани, а не их удлинение. «Когти вонзились под рёбра и прошли вдоль них, раздирая ткани».",
+            "id": "ribs",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The claws had gone in under the ribs and dragged"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Когти вошли под рёбра и протянулись дальше"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Двусмысленная отсылка к самому Калебу; субъект дрожи — Ариан. «Потом Калеб почувствовал, как Ариан один раз сильно содрогнулся».",
+            "id": "shudder",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Then Caleb felt him shudder, once, hard"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Потом Калеб почувствовал, как его раз, сильно, передёрнуло"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Результат — его удержали, а не тело осталось в захвате как в месте. «Он выгнулся всем телом, но его удержали».",
+            "id": "pinned",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "His whole body arched against the hold and was held."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Всё тело выгнулось, сопротивляясь захвату, и осталось в нём."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественное управление сердцем и ритмом. «Затем под действием холода ритм восстановился и больше не сбивался».",
+            "id": "pulse",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Then, under the cold, it caught again and held."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Затем под действием холода вновь подхватило его и удержало."
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Один исходный абзац превращён в два. Восстановить единую композиционную единицу, например «Мирек побледнел, сообразив, что сказал. — Высочество…».",
+            "id": "dialogue1",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Mirek went pale, realising what he had said. “Highness —”"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Мирек побледнел, сообразив, что сказал.\n\n— Высочество…"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить один исходный абзац без потери реплики.",
+            "id": "dialogue2",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb turned his head away, towards the glass wall, so that he would not have to look at that face. “You have not apologised,” he said to the wall."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб отвернул голову к стеклянной стене, чтобы не смотреть на это лицо.\n\n— Вы не извинились, — сказал он стене."
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "Восстановить один исходный абзац, сохранив реплику и ровный голос.",
+            "id": "dialogue3",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Neither of them spoke. Then Arian said, in the same level voice, “I would do it again.”"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Оба молчали. Затем Ариан тем же ровным голосом произнёс:\n\n— Я сделал бы это снова."
+            }
+          }
+        ]
+      },
+      "record_id": "aceb91de6faf4d1b96801100d52973ef",
+      "review_commit": "b58396dcb6f4655fe4c39d8b3f8d30d974c439c9",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T16:48:12Z",
+      "reviewer_session_id": "chatops-shadow-review-005-c905a9f3",
+      "sequence": 11,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "abb1905a7dc1f2db7f27c0a09a48aff4a972d10ad9661bd44b71bbd0d2027fa4",
+      "state_revision": "ca1742feaed5f68b5a19cc568338344a2bcac99e5ebe10bd764e22500fb242e2",
+      "supersedes_record_id": null,
+      "translation_sha256": "3dc96cfdcd1009842141122a9858652829206bf06b9447efa5c5e1d642383da4",
+      "unit_id": "chapter-000005",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
