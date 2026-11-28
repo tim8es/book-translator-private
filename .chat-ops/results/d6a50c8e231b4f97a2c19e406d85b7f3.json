@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "request_id": "d6a50c8e231b4f97a2c19e406d85b7f3",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "0e5eac387692f8e7e9993906ba770b51ca08b6399f7d9c4b73ea47717d376e9c",
+    "record": {
+      "correction_round": 3,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Настоящее добровольное согласие восстановлено.",
+            "id": "willing-current-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "willing-current",
+              "record_id": "41b2208bf1344410bd6797030ad8bea4"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "And I asked if he was willing."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "И спросила, согласен ли он по своей воле."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Цитата совпадает с принятым разделом 8.",
+            "id": "repeat-quote-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "repeat-quote",
+              "record_id": "41b2208bf1344410bd6797030ad8bea4"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It is the only kind of letter the High Paladin has ever known how to write."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Это единственный вид письма, какой Верховный паладин когда-либо умела писать."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Временной интервал восстановлен.",
+            "id": "afternoon-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "afternoon",
+              "record_id": "41b2208bf1344410bd6797030ad8bea4"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It took her most of the afternoon"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "На это у неё ушла почти вся вторая половина дня"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Тавтология устранена; новая ошибка согласования выделена отдельно.",
+            "id": "weight-repeat-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "weight-repeat",
+              "record_id": "41b2208bf1344410bd6797030ad8bea4"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a weight settled over him, heavy and cold"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "на него легло что-то тяжёлое и холодное"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Согласовать причастие с «что-то»: «что-то тяжёлое и холодное, пахнувшее камнем».",
+            "id": "weight-agreement",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a weight settled over him, heavy and cold, smelling of stone and old paper"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "что-то тяжёлое и холодное, пахнувшая камнем"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Калька временного обстоятельства: «с тех пор, как она была ребёнком».",
+            "id": "nursery-calque",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "since she was in the nursery"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с самой детской"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественное пространственное выражение: «Элеонора подошла и встала рядом с ней».",
+            "id": "elbow-calque",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Eleanor came and stood at her elbow"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Элеонора подошла к ней, встала у локтя"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Отделить косвенный вопрос запятой: «и не спрашивала себя, почему».",
+            "id": "why-comma",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and had not asked herself why"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и не спрашивала себя почему"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановить подлежащее последнего сказуемого и состояние кареты: «Карета вышла из тумана и остановилась у ворот; от лошадей валил пар, а лакированные бока до осей были покрыты серой коркой замёрзшей снежной каши.»",
+            "id": "coat-grammar",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The carriage came out of the mist with its horses steaming and its lacquer crusted grey with frozen slush to the axles, and drew up at the gate."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Карета вышла из тумана, от лошадей валил пар, лакированные бока до осей покрылись серой коркой замёрзшей снежной каши, и остановилась у ворот."
+            }
+          }
+        ]
+      },
+      "record_id": "6309afc00bc741fba88d70b0f4cc9a8f",
+      "review_commit": "9c264d76adca720cfd46e0a3ab36bdb1758beb1e",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T20:33:00Z",
+      "reviewer_session_id": "chatops-shadow-009-review-b07d9a4e",
+      "sequence": 33,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "bbdab98c226194f03e4ad2c10ef863e1807c5a1d0fa3178c50d20769f9d8786e",
+      "state_revision": "1c4cd046799f7cb1b9a3a9c146743b7956f0ff3b51a1948a14bc0e290eb0b665",
+      "supersedes_record_id": "41b2208bf1344410bd6797030ad8bea4",
+      "translation_sha256": "fdf006d4ffd6d26ba6b158448a9b72e3c40d8f10d8799ce8804fa74b163912fb",
+      "unit_id": "chapter-000009",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
