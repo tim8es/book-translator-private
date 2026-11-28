@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "request_id": "d945a9f35e124b67a80c1d2e4f7b6935",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "1f171fcbb292dee1e95d5c1851e777bc5685788ba63c4e70e6f97afc46419917",
+    "record": {
+      "correction_round": 3,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Устранена калька, сохранено отсутствие времени на осмысление.",
+            "id": "wonder-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "wonder",
+              "record_id": "0ec912b154724f8fa41c2a1e516e7b29"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb did not stop to wonder at it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калебу было не до удивления."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлен естественный смысл чтения выражения глаз.",
+            "id": "eyes-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "eyes",
+              "record_id": "0ec912b154724f8fa41c2a1e516e7b29"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "they were full of something Caleb did not have time to read"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в них читалось что-то, в чём Калеб не успел разобраться"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Смысл прогноза восстановлен, однако замена создала грамматический дефект: после безличной конструкции «ему предстояло» у «был так устал» отсутствует подлежащее. Исправить всю цепочку с сохранением субъекта: «Насколько он мог судить, он будет жить и дальше, и он был так устал, что едва мог думать»; не менять последующую часть предложения.",
+            "id": "alive-recheck",
+            "resolved": false,
+            "resolves": {
+              "finding_id": "alive",
+              "record_id": "0ec912b154724f8fa41c2a1e516e7b29"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He was, as far as he could tell, going to go on being alive"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Насколько мог судить, ему предстояло жить и дальше, и был так устал, что едва мог думать"
+            }
+          }
+        ]
+      },
+      "record_id": "cd433f9c5bc1472dba004963d5e6a79a",
+      "review_commit": "6a7d8f419746097f8e75c51a6bc75aae154b63d8",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-28T16:59:17Z",
+      "reviewer_session_id": "chatops-shadow-review-005-c945a9f3",
+      "sequence": 16,
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      },
+      "source_sha256": "abb1905a7dc1f2db7f27c0a09a48aff4a972d10ad9661bd44b71bbd0d2027fa4",
+      "state_revision": "ed6903c5d65e161493b50c5b651520c181fc74abea3e2ee08d52f09a5c16676d",
+      "supersedes_record_id": "0ec912b154724f8fa41c2a1e516e7b29",
+      "translation_sha256": "1e46948398029991f5cf90befc44dff471b7caae16d5bb21b530ef77597b683e",
+      "unit_id": "chapter-000005",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}

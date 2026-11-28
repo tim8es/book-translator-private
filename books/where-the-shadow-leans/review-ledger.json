@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 16,
+  "next_sequence": 17,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -3130,6 +3130,96 @@
             "resolves": {
               "record_id": "efad181f250444c2aa684e8e67e71de0",
               "finding_id": "since-2"
+            }
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
+        "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      }
+    },
+    {
+      "record_id": "cd433f9c5bc1472dba004963d5e6a79a",
+      "sequence": 16,
+      "unit_id": "chapter-000005",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "abb1905a7dc1f2db7f27c0a09a48aff4a972d10ad9661bd44b71bbd0d2027fa4",
+      "translation_sha256": "1e46948398029991f5cf90befc44dff471b7caae16d5bb21b530ef77597b683e",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-review-005-c945a9f3",
+      "reviewed_at": "2026-11-28T16:59:17Z",
+      "state_revision": "ed6903c5d65e161493b50c5b651520c181fc74abea3e2ee08d52f09a5c16676d",
+      "review_commit": "6a7d8f419746097f8e75c51a6bc75aae154b63d8",
+      "correction_round": 3,
+      "supersedes_record_id": "0ec912b154724f8fa41c2a1e516e7b29",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "wonder-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Устранена калька, сохранено отсутствие времени на осмысление.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Caleb did not stop to wonder at it.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Калебу было не до удивления.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0ec912b154724f8fa41c2a1e516e7b29",
+              "finding_id": "wonder"
+            }
+          },
+          {
+            "id": "eyes-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлен естественный смысл чтения выражения глаз.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "they were full of something Caleb did not have time to read",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "в них читалось что-то, в чём Калеб не успел разобраться",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0ec912b154724f8fa41c2a1e516e7b29",
+              "finding_id": "eyes"
+            }
+          },
+          {
+            "id": "alive-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Смысл прогноза восстановлен, однако замена создала грамматический дефект: после безличной конструкции «ему предстояло» у «был так устал» отсутствует подлежащее. Исправить всю цепочку с сохранением субъекта: «Насколько он мог судить, он будет жить и дальше, и он был так устал, что едва мог думать»; не менять последующую часть предложения.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "He was, as far as he could tell, going to go on being alive",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Насколько мог судить, ему предстояло жить и дальше, и был так устал, что едва мог думать",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "0ec912b154724f8fa41c2a1e516e7b29",
+              "finding_id": "alive"
             }
           }
         ]
