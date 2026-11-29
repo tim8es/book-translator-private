@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 82,
+  "next_sequence": 83,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -21344,6 +21344,242 @@
               "record_id": "6c0c833da10b4ce2ab10215e29aee922",
               "finding_id": "cupped-hand"
             }
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "80594a3a03544e05bcdc7917522dbbec",
+      "sequence": 82,
+      "unit_id": "chapter-000017",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "c9f4c08721bc118fb7823f33bd2871b98ba464dab8210472200bb27857ad1fb4",
+      "translation_sha256": "5a99701ed6e2a70c10e1b5234b148739e34b3b4c732c1c8f780eed2fef134289",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-017-review-972255b3",
+      "reviewed_at": "2026-11-29T16:44:27Z",
+      "state_revision": "5e26ace39ae7af1697cc5e2592a92155faf8d05f4fae54c1bb4cdf94cff62bcb",
+      "review_commit": "d865cb8b5956a2ecf30495ce3a4ed1bbd2175ed7",
+      "correction_round": 3,
+      "supersedes_record_id": "7fc73e9e2c8e4414a872cbe263f79a4c",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-reading-place",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Передана потеря строки при чтении.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I have lost my place.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я сбился со строки.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7fc73e9e2c8e4414a872cbe263f79a4c",
+              "finding_id": "reading-place"
+            }
+          },
+          {
+            "id": "recheck-usual-explanation",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлена самоирония, объяснение поведения.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "which is the usual explanation",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "как я обычно и объясняю такое поведение",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7fc73e9e2c8e4414a872cbe263f79a4c",
+              "finding_id": "usual-explanation"
+            }
+          },
+          {
+            "id": "recheck-burning-hands-smell",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Запах передан естественной конструкцией; руки обозначены непосредственно перед этим.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "he could smell them burning",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "он чувствовал запах горелой кожи",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7fc73e9e2c8e4414a872cbe263f79a4c",
+              "finding_id": "burning-hands-smell"
+            }
+          },
+          {
+            "id": "recheck-sailed-into-noon",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Восстановлено движение к свету, а не час вылета.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "She breathed it too, and sailed into the noon",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она тоже вдохнула его и улетела туда, где светит полуденное солнце",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7fc73e9e2c8e4414a872cbe263f79a4c",
+              "finding_id": "sailed-into-noon"
+            }
+          },
+          {
+            "id": "recheck-sovereign-of-nothing",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлена утрата власти.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "he would be a Sovereign of nothing",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "он будет Владыкой, которому ничто не подвластно",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7fc73e9e2c8e4414a872cbe263f79a4c",
+              "finding_id": "sovereign-of-nothing"
+            }
+          },
+          {
+            "id": "hair-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неудачное сочетание «выпустить прядь»; волосы остаются в порядке, ни одна прядь не выбилась.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "which bore it as it bore everything, without a strand out of place",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "который волосы переносили так, как переносили всё, не выпустив ни пряди",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "reading-pronoun",
+            "category": "style",
+            "severity": "minor",
+            "detail": "После замены «места» на «строку» указательное местоимение должно быть женского рода.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Your finger is on it.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "У вас на нём палец.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "water-instruction",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Нарушено управление и параллелизм. Противопоставлены погружение в воду и укладывание на бельё.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "put my hands in the water, not on the linen",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "опустите мои руки в воду, не на бельё",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "heartbeat-time",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька keep time и ошибочная временная конструкция. Передать сохранение ритма принца со времени оранжереи.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "It had kept the prince’s time for twenty years, since a glasshouse and a boy’s voice counting, and it had never once kept any other.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Оно двадцать лет отбивало время принца, с оранжереи и считавшего мальчишеского голоса, и ни разу не отбивало ничьего другого.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "shawls-agreement",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Нарушено согласование слова «серое»; сохранить последовательность шалей, серую сеть, узлы и заплаты.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "She sat wrapped in shawl over shawl of what might once have been fishing net, knotted and patched and grey",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Сидела, укутанная в шаль поверх шали из того, что некогда могло быть рыболовной сетью, в узлах и заплатах, серое",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "pleasant-look",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Ненормативное сочетание; сохранить внешне приветливое выражение при взгляде сверху вниз.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "He only looked down at the old woman, pleasantly",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он только приятно смотрел вниз на старуху",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "closing-rhythm",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька «отбивая время»: сохранение общего ритма двух сердец.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "catching when it caught, keeping time.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "вновь билось, когда вновь билось другое, отбивая время.",
+              "occurrence": 0
+            },
+            "resolves": null
           }
         ]
       }
