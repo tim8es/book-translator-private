@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 56,
+  "next_sequence": 57,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -15733,6 +15733,315 @@
             },
             "translation_anchor": {
               "quote": "Теперь хранило для него.",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "bcca0eee4e124311932c80d3db229534",
+      "sequence": 56,
+      "unit_id": "chapter-000013",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "61515feabb08b66ebc0f2f50304ea77b285bbb969d61913a65a7b7b6920dc474",
+      "translation_sha256": "3ff46c6017b7ea56dac46e9c10f63866b3453e922a0a5112854d1bbb2b740643",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-013-review-7ec3b1a8",
+      "reviewed_at": "2026-11-29T12:54:58Z",
+      "state_revision": "f6e6ab381b643818cdaf43cfbadfc7773d341081ae5fed98ea5c63379059014c",
+      "review_commit": "2ceabd5a5dde077ff7621ea6c2c6f2e6a1c8eb14",
+      "correction_round": 4,
+      "supersedes_record_id": "7f299ab10694464bb0f07b00986e7ff2",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "since-dornhohle-closed",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Временная граница теперь выражена естественным русским предлогом; событие и повторяемость сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "where it had gone to sleep every night since Dornhöhle",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "там, где засыпала каждую ночь после Дорнхёле",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7f299ab10694464bb0f07b00986e7ff2",
+              "finding_id": "since-dornhohle"
+            }
+          },
+          {
+            "id": "steam-dissipation-closed",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Состояние пара передано как рассеивание, а не высыхание; источник и положение персонажа сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "with the steam drying off him",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "стоял у скалы в рассеивавшемся пару",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7f299ab10694464bb0f07b00986e7ff2",
+              "finding_id": "steam-dissipation"
+            }
+          },
+          {
+            "id": "broken-hilt-closed",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлено согласование с рукоятью и ясное приложение; предметная деталь сохранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "and the broken one lay a little apart, a black iron hilt",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "а сломанная лежала чуть поодаль — чёрная железная рукоять",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7f299ab10694464bb0f07b00986e7ff2",
+              "finding_id": "broken-hilt"
+            }
+          },
+          {
+            "id": "show-foot-closed",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Связь между отсутствием возражения и показом ноги восстановлена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Then you will not mind showing it to me.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Тогда ты не будешь против того, чтобы показать мне её.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7f299ab10694464bb0f07b00986e7ff2",
+              "finding_id": "show-foot"
+            }
+          },
+          {
+            "id": "harness-armour-closed",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "В контексте кольчуги правильно обозначены доспехи вместо конской сбруи.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "who has mended her own harness by a camp fire",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "который с пятнадцати лет чинит собственные доспехи у походного костра",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7f299ab10694464bb0f07b00986e7ff2",
+              "finding_id": "harness-armour"
+            }
+          },
+          {
+            "id": "river-over-closed",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлена пространственная логика метафоры.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "and the river went over it, and did not wash it away",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "а река текла поверх сказанного и не смывала его",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7f299ab10694464bb0f07b00986e7ff2",
+              "finding_id": "river-over"
+            }
+          },
+          {
+            "id": "sheet-syntax-closed",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Согласованы признаки листа, бумаги и почерка; сохранены исходные сведения.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "It was on different paper from the rest, the heavy cream of the Chancellery, folded in three, in Eleanor’s hand",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Этот лист отличался от остальных: плотная кремовая бумага Канцелярии. Он был сложен втрое и исписан почерком Элеоноры",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7f299ab10694464bb0f07b00986e7ff2",
+              "finding_id": "sheet-syntax"
+            }
+          },
+          {
+            "id": "ring-finger-closed",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Палец однозначно назван безымянным, сохранено отсутствие печатки.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the bare third finger and worried at the root of it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "к безымянному пальцу без кольца, потёр у основания",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "7f299ab10694464bb0f07b00986e7ff2",
+              "finding_id": "ring-finger"
+            }
+          },
+          {
+            "id": "reckless-neck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька «не заботясь о собственной шее» не передаёт русской идиомой безрассудную поспешность. Сохранить телесную образность: «не боясь свернуть себе шею».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "fast and without the least care for its neck",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "быстро, нимало не заботясь о собственной шее",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "breath-longer",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Нарушено управление сравнительной конструкцией («понадобится ... одним вдохом больше»). Передать, что даже в нынешнем состоянии ему не потребуется ни на один вдох больше времени.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Caleb did not think it would take him one breath longer for that.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Калеб не думал, что ему понадобится на это хотя бы одним вдохом больше.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "shaking-shoulders",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Оборот «меч с трясущимися плечами» синтаксически связывает плечи с мечом. Развести действие и реакцию Калеба: он стоял, держа меч сестры, а плечи его тряслись.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "stood holding his sister’s sword with his shoulders shaking",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "стоя и держа сестрин меч с трясущимися плечами",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "vines-fire",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Going up в контексте пожара означает вспыхивающие, сгорающие лозы, а не рост или расположение лоз вверх по проволоке. Сохранить распространение огня вдоль проволоки.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the vines going up along their wires",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "виноградные лозы, тянувшиеся вверх по проволоке",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "seal-action",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Seal как глагол здесь означает скреплять документы печатью при помощи кольца, а не скреплять сами печати. Уточнить действие без добавления новых сведений.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "It is what he seals with. Or what he sealed with, until five days ago.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Им он скрепляет печати. Вернее, ещё пять дней назад скреплял.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "stiff-foot-mount",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«Негибко опираясь» — неидиоматичная конструкция. У Матильды скованна левая ступня после обморожения; передать это при движении в седло, сохранив последовательность действий.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "swung up into the saddle, stiff in the left foot",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "негибко опираясь на левую ногу, взлетела в седло",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "draw-on",
+            "category": "style",
+            "severity": "minor",
+            "detail": "В русском языке меч обнажают против кого-либо или угрожают мечом, но не «обнажают на всех». Сохранить сухую шутку и согласовать оба повторения в реплике.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "She draws on everyone",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она обнажает меч на всех",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "draw-on-priest",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Второе употребление той же конструкции: необходимо устранить кальку, сохранив повтор шутки и объект действия.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "She drew a sword on the high priest of the Citadel temple",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "она обнажила меч на верховного жреца храма Цитадели",
               "occurrence": 0
             },
             "resolves": null
