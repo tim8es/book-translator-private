@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "request_id": "e74b0c8216ad49c3b51e908af2d765c1",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "c605cb8cd900a348d84f2617dcfc298c679d088cf809a439b4e150a77d3336ff",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Flake — хлопья или крупинка пепла, не хлопок. Согласовать с таким же замечанием в разделе 19, в обоих местах этой сцены.",
+            "id": "ash-flake",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "every flake that passed a crystal took fire at its edges"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "каждый хлопок, пролетая мимо кристалла, вспыхивал по краям"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Sling — подъёмная люлька или грузовой подвес из шёлка, не перевязь для ношения на теле. Применить согласованное решение раздела 19 во всех повторениях.",
+            "id": "sling-recurrence",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "trodden flat where the sling had come down among them"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "вытоптанные там, куда опустилась перевязь"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Калька «прошла за грудью камзола» затрудняет понимание: тень устремилась вслед за принцем, к груди его камзола, где спрятано кольцо.",
+            "id": "shadow-following-ring",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It had gone after the breast of the prince’s coat"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Она прошла за грудью камзола принца"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Loosed for him — обязательства Соглашения перестали связывать принца в соответствующей части после бала, а не просто стали менее строгими. Это юридическое основание его возвращения в Алорию, уже сформулированное в разделе 19. Восстановить именно освобождение от обязательств, не утверждая прекращения всего договора.",
+            "id": "accord-loosed",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The Accord has been loosed for him since the gala"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Соглашение для него ослаблено с бала"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Lay it upon the table означает вынести спор на рассмотрение Совета, а не оставить что-либо на столе. Сохранить юридический регистр.",
+            "id": "council-contest",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "any of the Nine may contest, and lay it upon the table."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "любой из Девяти может это оспорить и оставить на столе Совета."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественная калька «то, что она была устроена скрывать». Сохранить метафору чтения сердца как книги, предназначенной скрывать сведения.",
+            "id": "ledger-purpose",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "for whatever it had been built to hide."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "отыскивая то, что она была устроена скрывать."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "В контексте сделки естественный вопрос о цене — «Какова цена?» или «Сколько это стоит?», а не «Чего это стоит?». Сохранить краткость Ариана.",
+            "id": "price-question",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "What does it cost?"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Чего это стоит?"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Незавершённое «перестала быть» требует подразумеваемого «впору». Восстановить идиоматичность сравнения.",
+            "id": "glove-fitting",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a glove that has always fitted and has that moment ceased to"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "перчатку, которая всегда была ему впору и в этот миг перестала быть"
+            }
+          }
+        ]
+      },
+      "record_id": "6468eb90495c4957a70ed47ab12d8d04",
+      "review_commit": "1b0b066f2d296c2a2c8e51e28e7148b8c0868e35",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T13:33:42Z",
+      "reviewer_session_id": "chatops-shadow-021-review-eb18e0c4",
+      "sequence": 65,
+      "source_sha256": "fdcfceef1b3851a6a3366e53796e82eecc687f1f8fa82e7efaa91705fe41e974",
+      "state_revision": "926d2b9c8727172097c30e8195c8305d30f17b4d28f531636dacd11282139b5f",
+      "supersedes_record_id": null,
+      "translation_sha256": "a37db0a01be96197fd8b42413eca9785906980a711ad38c16d11f75c44c7a65e",
+      "unit_id": "chapter-000021",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
