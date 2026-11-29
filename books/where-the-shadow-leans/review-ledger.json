@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 101,
+  "next_sequence": 102,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -26082,6 +26082,130 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "abaf3a533aaf4881beaca6788df4a622",
+      "sequence": 101,
+      "unit_id": "chapter-000023",
+      "outcome": "PASS",
+      "source_sha256": "c82971f772d220f35c35d253e04a81fd35b00fa6160c8f15768130928890c465",
+      "translation_sha256": "56088edf484d9d1f8e5f1d696a50e3dfe7af6b08b2d73597bb0c5533b182a3ee",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-023-review-cab10288",
+      "reviewed_at": "2026-11-29T19:38:05Z",
+      "state_revision": "2efa7354f275fbe49004cca2d3c13384169a4a808b62fa79e6dfb52880c03b1f",
+      "review_commit": "bb5073dc5f8c43f6ae24be9570adee947cde6be5",
+      "correction_round": 3,
+      "supersedes_record_id": "b3687913ee1546a39da943eda45bb58e",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-burial-rows",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Восстановлен смысл погребения под лозами; согласуется с подтверждением Энцо в следующем разделе и сохраняет косвенность реплики.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I will ask the Consigliere whether he will let you go under the new rows.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я спрошу консильери, позволит ли он тебе лечь под новыми рядами лоз.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b3687913ee1546a39da943eda45bb58e",
+              "finding_id": "burial-rows"
+            }
+          },
+          {
+            "id": "recheck-bell-interval",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлена единица времени, согласующаяся с разделом 14.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "You have been Queen for a quarter of a bell.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ты Королева всего четверть промежутка между ударами колокола.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b3687913ee1546a39da943eda45bb58e",
+              "finding_id": "bell-interval"
+            }
+          },
+          {
+            "id": "recheck-door-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Субъект действия однозначно Калеб, последовательность действий сохранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "because no answer had come through that door to anybody since the morning his father walked off the throne, and opened it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "потому что с того утра, когда отец сошёл с трона, из-за той двери никто никому не ответил. Он открыл её",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b3687913ee1546a39da943eda45bb58e",
+              "finding_id": "door-syntax"
+            }
+          },
+          {
+            "id": "recheck-wind-words",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Слова не достигли наблюдателя, действие и неопределённость сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "spoken into them words the wind did not carry",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "произнесла в них слова, которых ветер не донёс",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b3687913ee1546a39da943eda45bb58e",
+              "finding_id": "wind-words"
+            }
+          },
+          {
+            "id": "recheck-lay-fire",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлен образ подготовки очага вместо зажигания огня.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "as faithfully as a maid lays a fire",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "с той же неизменностью, с какой служанка складывает дрова в очаге",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b3687913ee1546a39da943eda45bb58e",
+              "finding_id": "lay-fire"
+            }
           }
         ]
       }
