@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 89,
+  "next_sequence": 90,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -23245,6 +23245,187 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "ed4913db64c942cd8140d93fe2c1b2aa",
+      "sequence": 89,
+      "unit_id": "chapter-000025",
+      "outcome": "PASS",
+      "source_sha256": "73cc87b5f9096da5fa7d03eee86fa9ad9c3c64a1184d020edd981f93b83d37d0",
+      "translation_sha256": "12b7fc0e0eae3f8994fb029b8695c316d775b340618a25fe0fe6b3f72ed88574",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-025-review-b74a2d9e",
+      "reviewed_at": "2026-11-29T17:36:39Z",
+      "state_revision": "2bbfbd11d0cc3f6fed01825c5066cf564f5491810b9315f6e52b69af84f96c0b",
+      "review_commit": "e445dba3b903d4ced2b663496f626c0c2c6cc80b",
+      "correction_round": 3,
+      "supersedes_record_id": "8d9452310ba1465fa8c31b0d20c51be6",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-spring-laughter",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Временная отсылка сохранена без кальки.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Caleb had not heard the sound since before the spring.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "В последний раз Калеб слышал этот звук ещё до весны.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "8d9452310ba1465fa8c31b0d20c51be6",
+              "finding_id": "spring-laughter"
+            }
+          },
+          {
+            "id": "recheck-pilgrimage-case",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Управление исправлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He went to the outer temples at the end of that week, on pilgrimage",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "отправился в паломничество к дальним храмам",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "8d9452310ba1465fa8c31b0d20c51be6",
+              "finding_id": "pilgrimage-case"
+            }
+          },
+          {
+            "id": "recheck-primer-consistency",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Предмет назван согласованно с медицинским учебником.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "with the primer in his hand",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "когда он держал в руках учебник",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "8d9452310ba1465fa8c31b0d20c51be6",
+              "finding_id": "primer-consistency"
+            }
+          },
+          {
+            "id": "recheck-crystal-turn-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Предел поворота связан с кристаллами, а не с репликой.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "when he said a thing at this door that he had not known he was going to say, until every one of them had its face to the sill",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "когда у этой двери он произнёс то, чего сам не ожидал от себя, — и продолжали поворачиваться, пока каждый не обратился лицом к порогу",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "8d9452310ba1465fa8c31b0d20c51be6",
+              "finding_id": "crystal-turn-syntax"
+            }
+          },
+          {
+            "id": "recheck-warmth-contrast",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Контраст яркости и тепла восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "It has never once been anything but bright",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "До сих пор он был только ярким",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "8d9452310ba1465fa8c31b0d20c51be6",
+              "finding_id": "warmth-contrast"
+            }
+          },
+          {
+            "id": "recheck-handbreadth",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено управление при обозначении дистанции.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a hand’s breadth from everything he had ever made for anybody",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "на ширину ладони от всего, что когда-либо сделал для кого-либо",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "8d9452310ba1465fa8c31b0d20c51be6",
+              "finding_id": "handbreadth"
+            }
+          },
+          {
+            "id": "recheck-garden-shadow-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сад является адресатом просьбы; синтаксис исправлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the first shadow of the Umbral houses the garden had ever been asked to hold",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "первая тень Теневых домов, принять которую попросили сад",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "8d9452310ba1465fa8c31b0d20c51be6",
+              "finding_id": "garden-shadow-syntax"
+            }
+          },
+          {
+            "id": "recheck-breath-indignation",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Естественно передана шутка после морской болезни.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "found that he had breath enough left to be indignant with",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "обнаружил, что у него ещё хватает духу возмущаться",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "8d9452310ba1465fa8c31b0d20c51be6",
+              "finding_id": "breath-indignation"
+            }
           }
         ]
       }
