@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "request_id": "9ca59a8a2e7e4be49af6ed39b23d7a01",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "3ea9bd737272a6bb32a46ca0d8c64e7ba306239dc681871b2abcbaf94820f451",
+    "record": {
+      "correction_round": 4,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Дефект сохраняется дословно: сочетание закрывающего тире и запятой, вставка разрывает ритм. Не повторять отклонённый патч. Нужна исходно-ориентированная перестройка всего первого предложения абзаца, например «Сквозь чёрный шёлк и рубашку, от которой оторвали подол для ноги мальчика, Ариан чувствовал у своей руки сердце крепко спящего принца: оно билось медленно и ровно, как не билось за весь день». Это предложение — рекомендация, не независимо одобренный кандидат.",
+            "id": "sleep-deep-recheck-next-recheck",
+            "resolved": false,
+            "resolves": {
+              "finding_id": "sleep-deep-recheck-next",
+              "record_id": "3e14d7947803487783f0fbddf72fce8d"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "slow and even and deep in sleep"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "медленно, ровно — принц крепко спал —, как не билось за весь день"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено ожидание у двери снаружи, без смены действующего лица.",
+            "id": "outside-doors-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "outside-doors",
+              "record_id": "3e14d7947803487783f0fbddf72fce8d"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as he had sat outside every door in the east wing"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как сидел у каждой двери в восточном крыле"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Передана ремесленная специализация без добавления географической принадлежности.",
+            "id": "vault-masons-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "vault-masons",
+              "record_id": "3e14d7947803487783f0fbddf72fce8d"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as the vault-masons read a slab of stone"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как мастера каменных сводов читают каменную плиту"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В обоих последовательных предложениях уточнён отсчёт, а не время суток; «восемь», «девять» и двадцать согласуются с числовым мотивом.",
+            "id": "count-seven-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "count-seven",
+              "record_id": "3e14d7947803487783f0fbddf72fce8d"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It had begun somewhere after seven."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Оно началось где-то после счёта «семь»."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "В главе 10 seven drafts обозначают семь платёжных поручений, которыми Калеб выкупил кольцо; здесь прямой повтор этой операции, но «векселя» меняют вид банковского документа. Сохранить связь: «Семью платёжными поручениями».",
+            "id": "seven-drafts-echo",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "In seven drafts."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Семью векселями."
+            }
+          }
+        ]
+      },
+      "record_id": "f89bd957a8844120920ba1f02e72c5ed",
+      "review_commit": "1a646276d963471441977483891809f69fd088a3",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T10:39:53Z",
+      "reviewer_session_id": "chatops-shadow-review-25a9cb1788ac",
+      "sequence": 48,
+      "source_sha256": "ce63599ede45229cc29af5d4d7e349a247b2755b97b556fc01a13d5d2397dc0a",
+      "state_revision": "44c6c2cd18ba0eb2cffe3ea80cf374b6aa5644205fe285f6e3ac2402c1e437d0",
+      "supersedes_record_id": "3e14d7947803487783f0fbddf72fce8d",
+      "translation_sha256": "752c246d9bb756b62509c14e168a6b2b029f352fcdbee61fef33079c93e04fc8",
+      "unit_id": "chapter-000012",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
