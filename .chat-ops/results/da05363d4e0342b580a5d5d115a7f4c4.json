@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "request_id": "da05363d4e0342b580a5d5d115a7f4c4",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "3b970f4319f3c927763cafef37ec8565f32346e6ee4b9aafc2a93a0c8ffd64c2",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Отсчёт теперь сохраняет словесную перекличку с предыдущими сценами.",
+            "id": "count-echo-closed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "count-echo",
+              "record_id": "2eff0be70e624e66a6cfc5548bce7749"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "*one*, and *two*, and *three*"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "*один*, и *два*, и *три*"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Момент прерывания счёта выражен однозначно.",
+            "id": "count-seven-closed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "count-seven",
+              "record_id": "2eff0be70e624e66a6cfc5548bce7749"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "At seven a boy’s voice said"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "На счёте «семь» голос мальчика спросил"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлена верная конструкция крепления бирки.",
+            "id": "cloak-attachment-closed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "cloak-attachment",
+              "record_id": "2eff0be70e624e66a6cfc5548bce7749"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Tied through the ring of the clasp, on a loop of red waxed twine, there was a label."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "К кольцу застёжки петлёй из красной вощёной бечёвки была привязана бирка."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Местоимение согласовано с названием заболевания.",
+            "id": "remedy-title-agreement-closed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "remedy-title-agreement",
+              "record_id": "2eff0be70e624e66a6cfc5548bce7749"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Of the Solar Blight, with the Remedies Known"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "О Солнечном увядании и известных средствах от него"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Согласование исправлено и при повторном упоминании.",
+            "id": "remedy-title-echo-closed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "remedy-title-echo",
+              "record_id": "2eff0be70e624e66a6cfc5548bce7749"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "With the Remedies Known."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "И известных средствах от него."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Естественно передан образ не выдержавшего натяжения стежка.",
+            "id": "stitch-gives-closed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "stitch-gives",
+              "record_id": "2eff0be70e624e66a6cfc5548bce7749"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Something gave in his chest, as a stitch gives."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Что-то у него в груди не выдержало, как не выдерживает стежок."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлен временной предел обещания.",
+            "id": "coast-deadline-1-closed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "coast-deadline-1",
+              "record_id": "2eff0be70e624e66a6cfc5548bce7749"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He had promised him something that was not a fire, by the Coast."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он обещал найти ему что-нибудь, что не было бы огнём, к возвращению на Побережье."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Срок обещания сохранён в реплике, согласован с воспоминанием.",
+            "id": "coast-deadline-2-closed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "coast-deadline-2",
+              "record_id": "2eff0be70e624e66a6cfc5548bce7749"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I said I would find you something that was not a fire. By the Coast."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я сказал, что найду для вас что-нибудь, что не будет огнём. К возвращению на Побережье."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлено грамматически корректное выражение невозможности назвать вкус.",
+            "id": "taste-case-closed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "taste-case",
+              "record_id": "2eff0be70e624e66a6cfc5548bce7749"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It tasted of nothing he had a name for."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Но это был вкус чего-то, чему он не мог дать названия."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Согласование с одушевлённым говорящим исправлено; смысл исключения сохранён.",
+            "id": "prince-only-thing-closed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "prince-only-thing",
+              "record_id": "2eff0be70e624e66a6cfc5548bce7749"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I appear to be the one thing in this room the fire will not touch."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Похоже, я единственный в этой комнате, кого не коснётся огонь."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Ruled lines — нанесённые на бумагу близкие параллельные линии, а не линейки как предметы. Сохранить аналогию тесного ряда нитей с разлиновкой листа.",
+            "id": "ruled-lines",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "close as the ruled lines on a page"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "тесными, как линейки на странице"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Кровь и влажная земля пропитывали ткань у колен и ощущались холодными; перевод делает холод тем, чем пропитана ткань, вместо крови. Восстановить материальность и направление проникновения.",
+            "id": "cold-blood-soaking",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It had soaked up cold through the knees of his breeches with the black earth of the glasshouse"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Она пропитывала холодом колени его бриджей вместе с чёрной землёй оранжереи"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Пространственное «от двери» при глаголе «узнал» неестественно; герой узнал плащ уже с порога. Сохранить дальнейшее усиление о трёх шагах.",
+            "id": "threshold-recognition",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He knew it from the door."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он узнал это от двери."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Местоимение «в нём» не согласуется с ближайшим референтом — теплом (средний род); в оригинале герой стоит в тепле. Уточнить референт, не превращая тепло в огонь.",
+            "id": "warmth-threshold",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "he stopped on the threshold and stood in it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "тот остановился на пороге и стоял в нём"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В заключении лежит в руках плащ целиком, а не только потускневшее солнце на воротнике. Перенести причастный оборот к плащу, сохранив перечисление деталей.",
+            "id": "cloak-in-hands",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb looked down at it, at the grey wool and the silver thread and the tarnished sun of his house at the collar, lying in his two gold hands."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб посмотрел на плащ, на серую шерсть и серебряную нить, на потускневшее солнце своего дома у воротника, лежавшее в двух его золотых руках."
+            }
+          }
+        ]
+      },
+      "record_id": "0dc4efee4a684639a093f040c60d4939",
+      "review_commit": "78bd2333e86f86d960b7dcecb886a4ae8161e87b",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T12:58:40Z",
+      "reviewer_session_id": "chatops-shadow-015-review-a6d39e0c",
+      "sequence": 57,
+      "source_sha256": "b34c538122e5b0a6f9583f9e6c4f009b7ed2b4cf630ca47187fcb95b737dde69",
+      "state_revision": "f6e6ab381b643818cdaf43cfbadfc7773d341081ae5fed98ea5c63379059014c",
+      "supersedes_record_id": "2eff0be70e624e66a6cfc5548bce7749",
+      "translation_sha256": "08dc23068e808fdec73c67395e2a761e789391ca108c0f95fa99413790d760f1",
+      "unit_id": "chapter-000015",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
