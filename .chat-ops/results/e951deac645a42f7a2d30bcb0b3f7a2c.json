@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "request_id": "e951deac645a42f7a2d30bcb0b3f7a2c",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "e6cbb833fb8d8edf1ee62c035439074cd5e6a07c7c764569cca1855d502a2761",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "terminology",
+            "detail": "Семь drafts — те же семь платёжных поручений из извещения Седьмой палаты в разделах 12–13. Согласовать финансовую формулировку, чтобы сохранилась связь с шифром.",
+            "id": "drafts-terminology-1",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "had gone into a vault of the Holds in seven drafts"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ушли в хранилище Твердынь семью переводами"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Повтор упоминания тех же семи платёжных поручений в речи Элеоноры; согласовать с документом и первым упоминанием главы.",
+            "id": "drafts-terminology-2",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "You did it on your own, in seven drafts"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ты сделал это сам, семью переводами"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Third finger — безымянный палец, на котором носили отсутствующую печатку. Русское «третий палец» неоднозначно и может обозначать средний; согласовать с финалом раздела 13.",
+            "id": "missing-signet-finger",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the third finger, where there was nothing"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "третий палец, на котором ничего не было"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Форма «на нём» ошибочно отсылает к мужскому референту; поездка оставила следы усталости на лице Элеоноры. В последующем обороте «в нём» означает свет. Развести эти референты.",
+            "id": "garden-light-agreement",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the hard, clear, tired lines that the yacht had put there went soft in it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "жёсткие, чёткие, усталые линии, которые оставила на нём поездка на яхте, смягчились в нём"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Mail в данном эпизоде — кольчуга Матильды, в подкладку которой она зашила бумаги, а не почта. Ошибка нарушает сюжетную связь с извлечением документа у реки в разделе 13.",
+            "id": "mail-armour",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the seven lines Matilda had cut out of her mail by a river in the Fault"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "тех семи строк, которые Матильда вырезала из своей почты у реки в Разломе"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "For once обозначает исключение из обычного опыта, не утверждение, что это случилось впервые за всю жизнь. Передать «на этот раз» или «на этот раз почти не почувствовал».",
+            "id": "first-time",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "so that for once he barely felt it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "так что впервые Калеб почти его не почувствовал"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«Произнёс собственное имя испуганного человека» неясно, чьё именно имя произнесено. В оригинале Калеб обращается к пациенту по имени, чтобы вернуть его к себе.",
+            "id": "name-of-patient",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "said a frightened man’s own name to him on a table in the Harp Vales"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "произнёс собственное имя испуганного человека, лежавшего на столе в Арфовых долинах"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "By a house — действующее лицо передачи Калеба, а не место отправления. Сохранить ответственность собственного дома за передачу без расследования.",
+            "id": "gift-agent",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I was given to this Coast asleep, in a cup of wine, by a house that required no inquiry."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Меня отдали этому Побережью спящим, в чаше вина, из дома, которому не требовалось расследование."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "В русском «слушал о колоколе» требует названия того, что слушают. Здесь речь о песне, а не буквальном прослушивании колокола. Сохранить перекличку с разделом 13, где колокол хотел стать лампой.",
+            "id": "song-listening",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "listened to the bell that wished to be a lamp"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "слушал о колоколе, который хотел стать светильником"
+            }
+          }
+        ]
+      },
+      "record_id": "f14bc8f99b42454d9682d1b6c76f60e4",
+      "review_commit": "429e56c03b8ecb4eef417bf94f2f62a73f19feaa",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T13:04:33Z",
+      "reviewer_session_id": "chatops-shadow-016-review-a91cf12e",
+      "sequence": 58,
+      "source_sha256": "1f83a306495df53659d8c685c79ce953865b4a5b8b8ab916964d1e737cc49029",
+      "state_revision": "f6e6ab381b643818cdaf43cfbadfc7773d341081ae5fed98ea5c63379059014c",
+      "supersedes_record_id": null,
+      "translation_sha256": "1b15a47367b9fd13157400802e36d93ef03aaf225b9d3b41568c2a013bf30236",
+      "unit_id": "chapter-000016",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}

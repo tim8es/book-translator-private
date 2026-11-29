@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 58,
+  "next_sequence": 59,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -16341,6 +16341,179 @@
             },
             "translation_anchor": {
               "quote": "Калеб посмотрел на плащ, на серую шерсть и серебряную нить, на потускневшее солнце своего дома у воротника, лежавшее в двух его золотых руках.",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "f14bc8f99b42454d9682d1b6c76f60e4",
+      "sequence": 58,
+      "unit_id": "chapter-000016",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "1f83a306495df53659d8c685c79ce953865b4a5b8b8ab916964d1e737cc49029",
+      "translation_sha256": "1b15a47367b9fd13157400802e36d93ef03aaf225b9d3b41568c2a013bf30236",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-016-review-a91cf12e",
+      "reviewed_at": "2026-11-29T13:04:33Z",
+      "state_revision": "f6e6ab381b643818cdaf43cfbadfc7773d341081ae5fed98ea5c63379059014c",
+      "review_commit": "429e56c03b8ecb4eef417bf94f2f62a73f19feaa",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "drafts-terminology-1",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Семь drafts — те же семь платёжных поручений из извещения Седьмой палаты в разделах 12–13. Согласовать финансовую формулировку, чтобы сохранилась связь с шифром.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "had gone into a vault of the Holds in seven drafts",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "ушли в хранилище Твердынь семью переводами",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "drafts-terminology-2",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Повтор упоминания тех же семи платёжных поручений в речи Элеоноры; согласовать с документом и первым упоминанием главы.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "You did it on your own, in seven drafts",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ты сделал это сам, семью переводами",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "missing-signet-finger",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Third finger — безымянный палец, на котором носили отсутствующую печатку. Русское «третий палец» неоднозначно и может обозначать средний; согласовать с финалом раздела 13.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the third finger, where there was nothing",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "третий палец, на котором ничего не было",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "garden-light-agreement",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Форма «на нём» ошибочно отсылает к мужскому референту; поездка оставила следы усталости на лице Элеоноры. В последующем обороте «в нём» означает свет. Развести эти референты.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the hard, clear, tired lines that the yacht had put there went soft in it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "жёсткие, чёткие, усталые линии, которые оставила на нём поездка на яхте, смягчились в нём",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "mail-armour",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Mail в данном эпизоде — кольчуга Матильды, в подкладку которой она зашила бумаги, а не почта. Ошибка нарушает сюжетную связь с извлечением документа у реки в разделе 13.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the seven lines Matilda had cut out of her mail by a river in the Fault",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "тех семи строк, которые Матильда вырезала из своей почты у реки в Разломе",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "first-time",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "For once обозначает исключение из обычного опыта, не утверждение, что это случилось впервые за всю жизнь. Передать «на этот раз» или «на этот раз почти не почувствовал».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "so that for once he barely felt it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "так что впервые Калеб почти его не почувствовал",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "name-of-patient",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«Произнёс собственное имя испуганного человека» неясно, чьё именно имя произнесено. В оригинале Калеб обращается к пациенту по имени, чтобы вернуть его к себе.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "said a frightened man’s own name to him on a table in the Harp Vales",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "произнёс собственное имя испуганного человека, лежавшего на столе в Арфовых долинах",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "gift-agent",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "By a house — действующее лицо передачи Калеба, а не место отправления. Сохранить ответственность собственного дома за передачу без расследования.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I was given to this Coast asleep, in a cup of wine, by a house that required no inquiry.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Меня отдали этому Побережью спящим, в чаше вина, из дома, которому не требовалось расследование.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "song-listening",
+            "category": "style",
+            "severity": "minor",
+            "detail": "В русском «слушал о колоколе» требует названия того, что слушают. Здесь речь о песне, а не буквальном прослушивании колокола. Сохранить перекличку с разделом 13, где колокол хотел стать лампой.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "listened to the bell that wished to be a lamp",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "слушал о колоколе, который хотел стать светильником",
               "occurrence": 0
             },
             "resolves": null
