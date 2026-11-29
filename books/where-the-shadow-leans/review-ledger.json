@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 71,
+  "next_sequence": 72,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -18867,6 +18867,302 @@
             },
             "translation_anchor": {
               "quote": "В более ранних главах уже появились небольшие исправления",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "a81674d1730a4f85aed759aa610d9752",
+      "sequence": 71,
+      "unit_id": "chapter-000016",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "1f83a306495df53659d8c685c79ce953865b4a5b8b8ab916964d1e737cc49029",
+      "translation_sha256": "ccb27ac6b7c8dc602b3a39dcc9e4b8bd81da7d0066862978f15ac42f877afaea",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-016-review-af77bd86",
+      "reviewed_at": "2026-11-29T14:21:10Z",
+      "state_revision": "ae8390b4f18e9faea8012ae8493a112c2a477fa048042a8a4ccb01c8a67aa1c6",
+      "review_commit": "0683f7437a4576a2b539a4c6538b952f4e58b39e",
+      "correction_round": 2,
+      "supersedes_record_id": "f14bc8f99b42454d9682d1b6c76f60e4",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-drafts-terminology-1",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Семь drafts — те же семь платёжных поручений из извещения Седьмой палаты в разделах 12–13. Согласовать финансовую формулировку, чтобы сохранилась связь с шифром.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "had gone into a vault of the Holds in seven drafts",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "ушли в хранилище Твердынь семью платёжными поручениями",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f14bc8f99b42454d9682d1b6c76f60e4",
+              "finding_id": "drafts-terminology-1"
+            }
+          },
+          {
+            "id": "recheck-drafts-terminology-2",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Повтор упоминания тех же семи платёжных поручений в речи Элеоноры; согласовать с документом и первым упоминанием главы.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "You did it on your own, in seven drafts",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ты сделал это сам, семью платёжными поручениями",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f14bc8f99b42454d9682d1b6c76f60e4",
+              "finding_id": "drafts-terminology-2"
+            }
+          },
+          {
+            "id": "recheck-missing-signet-finger",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Third finger — безымянный палец, на котором носили отсутствующую печатку. Русское «третий палец» неоднозначно и может обозначать средний; согласовать с финалом раздела 13.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the third finger, where there was nothing",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "безымянный палец, на котором ничего не было",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f14bc8f99b42454d9682d1b6c76f60e4",
+              "finding_id": "missing-signet-finger"
+            }
+          },
+          {
+            "id": "recheck-garden-light-agreement",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Форма «на нём» ошибочно отсылает к мужскому референту; поездка оставила следы усталости на лице Элеоноры. В последующем обороте «в нём» означает свет. Развести эти референты.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the hard, clear, tired lines that the yacht had put there went soft in it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "жёсткие, чёткие, усталые линии, которые оставила на её лице поездка на яхте, смягчились в этом свете",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f14bc8f99b42454d9682d1b6c76f60e4",
+              "finding_id": "garden-light-agreement"
+            }
+          },
+          {
+            "id": "recheck-mail-armour",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Mail в данном эпизоде — кольчуга Матильды, в подкладку которой она зашила бумаги, а не почта. Ошибка нарушает сюжетную связь с извлечением документа у реки в разделе 13.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the seven lines Matilda had cut out of her mail by a river in the Fault",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "тех семи строк, которые Матильда вырезала из своей кольчуги у реки в Разломе",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f14bc8f99b42454d9682d1b6c76f60e4",
+              "finding_id": "mail-armour"
+            }
+          },
+          {
+            "id": "recheck-first-time",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "For once обозначает исключение из обычного опыта, не утверждение, что это случилось впервые за всю жизнь. Передать «на этот раз» или «на этот раз почти не почувствовал».",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "so that for once he barely felt it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "так что на этот раз Калеб почти его не почувствовал",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f14bc8f99b42454d9682d1b6c76f60e4",
+              "finding_id": "first-time"
+            }
+          },
+          {
+            "id": "recheck-name-of-patient",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«Произнёс собственное имя испуганного человека» неясно, чьё именно имя произнесено. В оригинале Калеб обращается к пациенту по имени, чтобы вернуть его к себе.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "said a frightened man’s own name to him on a table in the Harp Vales",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "назвал по имени испуганного человека, лежавшего на столе в Арфовых долинах",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f14bc8f99b42454d9682d1b6c76f60e4",
+              "finding_id": "name-of-patient"
+            }
+          },
+          {
+            "id": "recheck-gift-agent",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "By a house — действующее лицо передачи Калеба, а не место отправления. Сохранить ответственность собственного дома за передачу без расследования.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I was given to this Coast asleep, in a cup of wine, by a house that required no inquiry.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Меня отдал этому Побережью спящим, в чаше вина, дом, не потребовавший расследования.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f14bc8f99b42454d9682d1b6c76f60e4",
+              "finding_id": "gift-agent"
+            }
+          },
+          {
+            "id": "recheck-song-listening",
+            "category": "style",
+            "severity": "minor",
+            "detail": "В русском «слушал о колоколе» требует названия того, что слушают. Здесь речь о песне, а не буквальном прослушивании колокола. Сохранить перекличку с разделом 13, где колокол хотел стать лампой.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "listened to the bell that wished to be a lamp",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "слушал песню о колоколе, который хотел стать светильником",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f14bc8f99b42454d9682d1b6c76f60e4",
+              "finding_id": "song-listening"
+            }
+          },
+          {
+            "id": "legal-release",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "В контексте статьи и следующей фразы loosed означает освобождение от ограничений Соглашения до расследования, а не ослабление обязательств; согласовать с юридическими формулировками остальных глав.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the Accord is loosed for both houses alike",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "узы Соглашения ослаблены для обоих домов в равной мере",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "valentina-look-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Предложение имеет несогласованное начало в творительном падеже, за которым следует союз и. Восстановить грамматически связное описание взгляда.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "It was the look that had taken his measure to the last decimal on the night of the refusal, and it went over his face again.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Тем взглядом, который в ночь отказа измерил его до последнего десятичного знака, и он снова прошёл по его лицу.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "andrew-concealed",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Kept it означает, что Эндрю утаил известие о галерее до нужного момента, а не просто сохранил его.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "He had known about the gallery, and kept it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он знал о галерее, сохранил это",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wick-adjustment",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Turning a wick up — прибавить огонь, подняв фитиль; «прибавляя каждый фитиль» неидиоматично.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "turning every wick up",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "прибавляя каждый фитиль",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "price-question-cipher",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«Задала тебе вопрос в их стоимости» калькировано; восстановить ясность образа вопроса, зашифрованного в цене камней.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I put my question to you in what they cost",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "задала тебе вопрос в их стоимости",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "pledge-forfeit",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Forfeit в контексте залогового аукциона означает потерю права на заложенную вещь вследствие невыкупа, не её исчезновение. Уточнить правовой смысл.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Redeemed by the Long Eclipse, or forfeit, and under the hammer",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Выкупить к Долгому затмению, иначе залог пропадёт и пойдёт с молотка",
               "occurrence": 0
             },
             "resolves": null
