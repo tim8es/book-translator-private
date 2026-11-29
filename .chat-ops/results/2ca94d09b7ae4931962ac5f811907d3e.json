@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "request_id": "2ca94d09b7ae4931962ac5f811907d3e",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "bd327bc7eb051dc08bb13bed8a26a48d8ac1e965ec882d571582764c32f14755",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Калька stay added («оставаться сложенным») в отношении столбца чисел неидиоматична и скрывает шутку о недоверии к итогу. Передать, что Элеонора не уверена, останется ли сумма верной, стоит ей отвернуться.",
+            "id": "column-sum",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "did not quite trust to stay added once her back was turned"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "не вполне доверяла ему оставаться сложенным, стоит ей отвернуться"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Реплика «Вы перестали» без дополнения звучит незавершённо. Здесь Ариан замечает, что Калеб перестал читать; сохранить лаконичность.",
+            "id": "reading-stopped",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "You have stopped."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Вы перестали."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«Между кораблями» в контексте занятий корсара — буквальная калька временного промежутка. Передать свободное время между встречами с кораблями, не конкретизируя без основания характер этих встреч.",
+            "id": "between-ships",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "has a great deal of time between ships."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "много свободного времени между кораблями"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Противопоставление being given / taken описывает получение сердца как дара, а не то, что у Ариана его не отняли. Передать, что это единственное, что ему дали, а не то, что он взял сам.",
+            "id": "gift-not-taken",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the only thing he had ever been given and not taken"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "единственным, что ему когда-либо подарили, а не отняли"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В данном месте формула The Council will rise завершает заседание, после чего все выходят из зала. «Совет встанет» передаёт физическое действие вместо распоряжения о завершении заседания. Сохранить официальный регистр.",
+            "id": "council-rise",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The Council will rise"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Совет встанет"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Нарушено управление: из двери выходят, а не выходят в дверь. Сохранить метафору тысячи чужих окон и ни одной собственной двери.",
+            "id": "dust-wife-door",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "not a door I go out of."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ни одной двери, в которую я выхожу."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Looked every day of its age — лицо выглядело на все свои годы. Буквальное «на каждый день своего возраста» не является естественным выражением в русском.",
+            "id": "age-idiom",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "looked every day of its age."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "выглядело на каждый день своего возраста."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "He had a great deal else to say означает, что у него было ещё много невысказанного, а не что ему предстояло что-то сказать. В этом абзаце он сознательно удерживает признание, чтобы его не приняли за прощание.",
+            "id": "words-unsaid",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He had a great deal else to say."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ему предстояло сказать ещё очень многое."
+            }
+          }
+        ]
+      },
+      "record_id": "9782a49c638d4b84a223792b7d96fab0",
+      "review_commit": "b6359e709c66ceb54a4ebe8cba2f96c47034b176",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T13:07:46Z",
+      "reviewer_session_id": "chatops-shadow-017-review-ce71f80a",
+      "sequence": 60,
+      "source_sha256": "c9f4c08721bc118fb7823f33bd2871b98ba464dab8210472200bb27857ad1fb4",
+      "state_revision": "f6e6ab381b643818cdaf43cfbadfc7773d341081ae5fed98ea5c63379059014c",
+      "supersedes_record_id": null,
+      "translation_sha256": "f3387236e30b8e6c95f2eb29b5032c79bbcab8c181380a45b030964c23c13559",
+      "unit_id": "chapter-000017",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
