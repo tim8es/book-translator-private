@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "request_id": "c161c72b132ddec42a433c600dde463b",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "74c8aa0044c92396ef0f942c32f82ea8f2e829235b2dddd1393da45b0c914c93",
+    "record": {
+      "correction_round": 5,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Образ сосредоточенного взгляда и выразительность всего лица сохранены, синтаксическая калька устранена; следующий жест к рукаву остался без изменений.",
+            "id": "face-gaze-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "face-gaze",
+              "record_id": "ee358fcf18f44e07984324228456da88"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "she was looking at the baby in his arms with her whole face"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "она смотрела на младенца у него на руках, и на всём её лице читалась сосредоточенность"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранены ожидание возможного отказа и неопределённость, без буквальной кальки half.",
+            "id": "half-expected-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "half-expected",
+              "record_id": "ee358fcf18f44e07984324228456da88"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as if she half expected to be refused."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "словно ждала, что ей могут отказать."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено положение трёх перьев на столе, их число и расположение кончиков.",
+            "id": "laid-pens-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "laid-pens",
+              "record_id": "ee358fcf18f44e07984324228456da88"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "three pens laid side by side with their nibs aligned"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "стояли чернила, рядом лежали три пера, выровненные кончиками"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Тонкие черты лица вместо анатомической кальки; гладкость, бледность и сравнение сохранены.",
+            "id": "fine-boned-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "fine-boned",
+              "record_id": "ee358fcf18f44e07984324228456da88"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "His face was smooth and fine-boned and pale as a church candle"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Лицо гладкое, с тонкими чертами, бледное, как церковная свеча"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранены мера расстояния и пространственное отношение над снастями.",
+            "id": "handbreadth-distance-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "handbreadth-distance",
+              "record_id": "ee358fcf18f44e07984324228456da88"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "it seemed to hang a hand’s breadth above the rigging"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "казалось, висело на ширину ладони над снастями"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Передано самочувствие без утверждения полного выздоровления, восстановлена отсылка к тишине; последующие слова о кашле сохранены.",
+            "id": "mother-well-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "mother-well",
+              "record_id": "ee358fcf18f44e07984324228456da88"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Your mother is well,” Andrew said, into it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Твоя мать чувствует себя хорошо, — сказал Эндрю в эту тишину."
+            }
+          }
+        ]
+      },
+      "record_id": "8fe81fdf0fd94cb884b554875c1b6017",
+      "review_commit": "e9a8f0c58c25733ad2de92faf9000d8fd7cc201f",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T09:39:07Z",
+      "reviewer_session_id": "chatops-shadow-review-64c2d26ddfc7",
+      "sequence": 40,
+      "source_sha256": "ed8763e0ed4a5da84630766284d993276ecab7fc9482418bd4f8335b4f6000dc",
+      "state_revision": "d933c975b54defe4a3c7700cccb3041b75c95ae62899438077fc2db62e85f3c8",
+      "supersedes_record_id": "ee358fcf18f44e07984324228456da88",
+      "translation_sha256": "07051e9a9536edbcc0daed41f1f6f060cd751a7de2644b84f9c9de681ec63b90",
+      "unit_id": "chapter-000007",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
