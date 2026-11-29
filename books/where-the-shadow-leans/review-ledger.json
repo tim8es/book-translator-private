@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 93,
+  "next_sequence": 94,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -24420,6 +24420,206 @@
             "resolves": {
               "record_id": "c0c704bfe723456d9c4f4a1cefd9c721",
               "finding_id": "shared-heart-count"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "14e268f5a01b4d1ea7b90c36d53f82c",
+      "sequence": 93,
+      "unit_id": "chapter-000022",
+      "outcome": "PASS",
+      "source_sha256": "28c1071d1fd9e9b5d5123a1bf88d1273ad1ae259902c8969fe617cf5896aec41",
+      "translation_sha256": "47bc434c3c69ef0ffbb9271d1f4f64a423465a74593c83d78b0ab3ffdcba2ea1",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-022-review-c3af90b7",
+      "reviewed_at": "2026-11-29T17:49:35Z",
+      "state_revision": "156bd938df1e59fdfdadf93d453a9508e602e53126a32a26b7e5b8461587a600",
+      "review_commit": "9ad1d16023165fb390f2a2dea7cd3805f1cd3c3b",
+      "correction_round": 2,
+      "supersedes_record_id": "d8fc207571ab4f4b81a5e93bdc212a6e",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-dose-agreement",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Местоимение согласовано с обозначением порошка; образ глазури сохранён.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "It lay on his skin in a fine gilt glaze from the throat to the brow",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он лежал на коже тонкой золотой глазурью от горла до лба",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d8fc207571ab4f4b81a5e93bdc212a6e",
+              "finding_id": "dose-agreement"
+            }
+          },
+          {
+            "id": "recheck-thalassan-name",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Восстановлено прилагательное от Талассы.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the Thalassan envoy",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "таласский посланник",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d8fc207571ab4f4b81a5e93bdc212a6e",
+              "finding_id": "thalassan-name"
+            }
+          },
+          {
+            "id": "recheck-coin-pitch",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Повышается высота звука, а не положение монеты.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The coin went up half a note and held there",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Звук монеты поднялся на полтона и замер на этой ноте",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d8fc207571ab4f4b81a5e93bdc212a6e",
+              "finding_id": "coin-pitch"
+            }
+          },
+          {
+            "id": "recheck-shipment-weight",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Превышение веса явно отнесено к ящикам.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "twelve crates of refinery machinery to the Kessel Pass, which weighed rather more than machinery does",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "на перевал Кессель; ящики весили несколько больше, чем весит такое оборудование",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d8fc207571ab4f4b81a5e93bdc212a6e",
+              "finding_id": "shipment-weight"
+            }
+          },
+          {
+            "id": "recheck-columns-agreement",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Согласование, последовательность и длительная временная отсылка сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Column after column of light, that had stood on that floor as straight as the trunks of a beech wood since before the Solar House had a name, bowed outward from the middle of the hall",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Столбы света, стоявшие на этом полу прямо, словно стволы буковой рощи, ещё с тех пор, когда у Солнечного дома не было имени, один за другим медленно отогнулись от середины зала в стороны",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d8fc207571ab4f4b81a5e93bdc212a6e",
+              "finding_id": "columns-agreement"
+            }
+          },
+          {
+            "id": "recheck-dozens",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлено количество: две дюжины.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "as it had come up into the oak of his table two dozen times",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "как две дюжины раз поднимался в дуб его стола",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d8fc207571ab4f4b81a5e93bdc212a6e",
+              "finding_id": "dozens"
+            }
+          },
+          {
+            "id": "recheck-guard-direction",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Устранено значение отступления; движение от стен сохранено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the Guard along the walls had come off the walls with their halberds levelled",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Гвардия вдоль стен отошла от стен с выставленными алебардами",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d8fc207571ab4f4b81a5e93bdc212a6e",
+              "finding_id": "guard-direction"
+            }
+          },
+          {
+            "id": "recheck-palm-hold",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлена грамматическая связь с предшествующим действием.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "black across the palm where it had held",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "чёрной поперёк ладони там, где она сжимала горло Эндрю",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d8fc207571ab4f4b81a5e93bdc212a6e",
+              "finding_id": "palm-hold"
+            }
+          },
+          {
+            "id": "recheck-weather-case",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Падеж исправлен; нейтральный образ погоды сохранён.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "weather he has heard of all his life and never stood out in",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "погоде, о которой слышал всю жизнь, но которую ни разу не довелось испытать на себе",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d8fc207571ab4f4b81a5e93bdc212a6e",
+              "finding_id": "weather-case"
             }
           }
         ]
