@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "request_id": "f82d6e4ab1c34a079d53e6802b7fc915",
+  "book_slug": "where-the-shadow-leans",
+  "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+  "operation": "review-record",
+  "chapter": 11,
+  "session_id": "chatops-shadow-011-review-b9d71e48",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "bounded_context",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "again-motif-recheck",
+        "category": "terminology",
+        "severity": "minor",
+        "detail": "Команда совпадает с закреплённой формой, курсив сохранён.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "and said *Again*",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "и говорила: *Ещё раз*",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "bf012cc7f561460db7dbcdbd26f93f2e",
+          "finding_id": "again-motif"
+        }
+      },
+      {
+        "id": "stand-here-motif-recheck",
+        "category": "terminology",
+        "severity": "minor",
+        "detail": "Восстановлен повтор фразы Матильды и смысл реплики.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "So I shall stand here, and they may try to come at you through me",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Значит, я останусь здесь, и пусть попробуют добраться до вас через меня",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "bf012cc7f561460db7dbcdbd26f93f2e",
+          "finding_id": "stand-here-motif"
+        }
+      },
+      {
+        "id": "young-apology-recheck",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Субъект действия соответствует оригиналу; прежняя добавленная оговорка удалена.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "The young one who had begged Caleb’s pardon",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Молодой ликан, просивший у Калеба прощения",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "bf012cc7f561460db7dbcdbd26f93f2e",
+          "finding_id": "young-apology"
+        }
+      },
+      {
+        "id": "coat-dark-recheck",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Устранена неестественная конструкция, пространственное указание сохранено.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "it nosed at the breast of his coat",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "потянулась к камзолу на груди",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "bf012cc7f561460db7dbcdbd26f93f2e",
+          "finding_id": "coat-dark"
+        }
+      },
+      {
+        "id": "door-bars",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Bars — железные прутья или перекладины, а не полосы; восстановить предметную деталь.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "by the door with the seven iron bars",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "у двери с семью железными полосами",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "comma-before",
+        "category": "style",
+        "severity": "minor",
+        "detail": "В этой короткой реплике запятая внутри союза «прежде чем» не нужна.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "Before we had left the Coast.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Прежде, чем мы покинули Побережье.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "refining-syntax",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Нарушена синтаксическая связь придаточных. Например: «очищенный до такой степени, о возможности которой он и не подозревал».",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "refined further than he had known Aether could be refined",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "очищенный в такой степени, о какой он и не знал, что она возможна",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "conditional-dawn",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Условное следствие предполагаемого действия передано изъявительным будущим. Согласовать с «мог бы», восстановив условность и в следующих связанных глаголах.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "and the Fault would go from this cruel white glare to a true noon from wall to wall",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "и Разлом из этого жестокого белого сияния перейдёт в настоящий полдень от стены до стены",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "remainder-syntax",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Неестественная синтаксическая калька. Например: «Оставшейся части Калеб нигде не видел».",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "The rest of it was not anywhere that Caleb could see.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Остатка нигде, где Калеб мог бы видеть, не было.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "tremor-ellipsis",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Русское «позволял ей» оставляет незавершённое управление. Сохранить сознательное невмешательство: «и он не пытался её унять».",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "The shaking in it went on in his own hand too, and he let it.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Дрожь его продолжалась и в собственной руке Калеба, и он позволял ей.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "river-voice",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Восстанавливается звук реки, а не течение воды вверх. Сохранить персонификацию и акустический образ: голос реки вновь хлынул вверх по стенам.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "the river found its voice again in the middle of a word, and came pouring up the walls of the gorge.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "река обрела свой голос посреди слова и хлынула вверх по стенам ущелья.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "weight-voice",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Without weight описывает интонационную невесомость, отсутствие нажима, а не отсутствие ударения. Согласовать с предшествующей сценой, сохранив повтор.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "He said it as he had said *They were very bright*, quietly and without weight",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Произнёс это так, как говорил *они очень ярко горели*, тихо и без ударения",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "weight-voice-first",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Та же калька в первом употреблении: речь о непринуждённой, лишённой нажима манере, не о словесном ударении. Согласовать с поздним повтором.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "He said it as he said everything, without weight, as if it were an item in a ledger",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Он сказал это, как говорил всё, без всякого ударения, словно это был пункт бухгалтерской книги",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "f6ceb16a54ade85f3890e6313fcdefd8d6f8bc15ecc03dd1c8ad837e72b99a5f",
+  "translation_sha256": "394b5becbc95f8b8aa68847c84bc087114fd98b9f82981ef8a2260468efd83e5",
+  "claim_sha256": "b0ee460cf152f5abc508755d5e96dcda39f02c19b734807ab5a51f438912d23f"
+}
