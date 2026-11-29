@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "request_id": "f12d7e9a60384c5eb41f8a926d0c731b",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "9f0ee2634857011245c4c007147a9f044394a70c9cc286b9f113b4499402fe7a",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Нарушено согласование сказуемого с описанием замка. Устранить смену рода, например употребив «Крепость Кастель-Нерецца стояла ... чернея на чёрном фоне».",
+            "id": "castle-agreement",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Castel Nerezza stood over the harbour against the ash, black on black"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Кастель-Нерецца стояла над гаванью на фоне пепла, чёрное на чёрном"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Carry his word down the hill — передавать его распоряжения внизу, у гавани. «Сносил его слово» — случайная калька, не выражающая естественно это действие.",
+            "id": "message-carried",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "carried his word down the hill"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "сносил его слово вниз с холма"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Longest hours клиента Побережья в контексте круглосуточной работы Палаты — самые долгие часы обслуживания, а не длительность самих часов. Передать смысл дежурства по расписанию клиентов, сохранив сухой юмор.",
+            "id": "clock-hours",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The Chamber keeps every client’s hours, Sovereign. The Coast’s are only the longest."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Палата соблюдает часы каждого клиента, Владыка. Часы Побережья просто самые долгие."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«Спустился в пол» — неидиоматичная пространственная конструкция. Герой спустился через люк в полу Седьмой палаты. Сохранить авторскую шутку о несуществующей Восьмой.",
+            "id": "floor-descent",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "went down into the floor of the Seventh Chamber of Dornhöhle"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "спустился в пол Седьмой палаты Дорнхёле"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Весь относится грамматически к пузырьку, но распоряжение касается его содержимого. Передать «Всё. Медленно», сохранив краткость.",
+            "id": "vial-instruction",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“All of it,” he murmured. “Slowly.”"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Весь, — пробормотал он. — Медленно."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В реплике seven — число при счёте ударов в оранжерее, а не время суток. Это ключевое раскрытие происхождения сердца Ариана: после того как ребёнок досчитал до семи. Устранить добавленное «часов» и восстановить перекличку с разделами 12 и 15.",
+            "id": "count-seven",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Since a little after seven"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "С чуть позже семи часов"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Third finger здесь безымянный палец, на котором отсутствует печатка; это не неопределённый третий палец. Согласовать с соответствующей сценой раздела 13.",
+            "id": "signet-finger",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the third finger bare"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "третьим пальцем без кольца"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«Благодарности» в контексте выражения молитвы употреблено в единственном числе, затем «их» отсылает к несуществующему множественному референту. Передать, что Пол всё равно вверяет свою благодарность ладоням.",
+            "id": "gratitude-agreement",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Paul gave them into his hands anyway"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "а Пол всё равно отдавал их в собственные ладони"
+            }
+          }
+        ]
+      },
+      "record_id": "6060ff535a4e4c00b6c508ef0fe11732",
+      "review_commit": "2e1a2fc9e2b3cd0f9ac9ae23452b2060a219caac",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T13:20:49Z",
+      "reviewer_session_id": "chatops-shadow-018-review-e3814f9b",
+      "sequence": 61,
+      "source_sha256": "1525daad11b1e7b4e58e99807820a788633774b9ef2bf60a5f7da20a1e68b20d",
+      "state_revision": "ab1b0fdce085bf164fec65d61d2e40c69c6ba15ab03e439d22c2d09873afb5a0",
+      "supersedes_record_id": null,
+      "translation_sha256": "a25f7e650a7b2795e39d4498b904a03bfab1165e837a3090839a282f5217be7d",
+      "unit_id": "chapter-000018",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
