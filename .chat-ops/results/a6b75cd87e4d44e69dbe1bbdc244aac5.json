@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "request_id": "a6b75cd87e4d44e69dbe1bbdc244aac5",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "a922cd554e756774dd5e4b16ce72a6b358d0faab8f65ac2f756cc92b49d65c0f",
+    "record": {
+      "correction_round": 5,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "В новой редакции сохранён образ спокойно бьющегося сердца во сне, устранено ошибочное соседство тире и запятой; сравнительный оборот теперь грамматически самостоятельный.",
+            "id": "sleep-deep-closed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "sleep-deep-recheck-next-recheck",
+              "record_id": "f89bd957a8844120920ba1f02e72c5ed"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "slow and even and deep in sleep"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "медленно и ровно, в глубоком сне; за весь день оно так не билось"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Восстановлена прямая отсылка к семи платёжным поручениям, оформленным при выкупе кольца в разделе 10.",
+            "id": "seven-drafts-closed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "seven-drafts-echo",
+              "record_id": "f89bd957a8844120920ba1f02e72c5ed"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "In seven drafts."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Семью платёжными поручениями."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Буквальная конструкция «в волоске от» не является естественной русской мерой расстояния. Передать «в одном волоске» не следует: уместно «на волосок от сердца» или «за волосок до того, как она коснулась сердца», сохранив малую дистанцию.",
+            "id": "hair-distance-heart",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He caught it a hair’s breadth before it touched"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он поймал её в волоске от него"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Повторяется неидиоматичная конструкция «в волоске от». Сохранить пространственную точность и образ: «остановился в шаге» здесь слишком далеко; «остановился, не дойдя до золотой полосы на волосок».",
+            "id": "hair-distance-sun",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Arian stopped a hair’s breadth from the gold"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ариан остановился в волоске от золота"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«Закричал в кожу ремня» — неестественная калька, скрывающая физическую приглушённость крика за зажатым зубами ремнём. Передать действие через «закричал, стиснув зубами ремень» или иной естественный вариант без добавления реакции.",
+            "id": "scream-into-belt",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Mirek screamed into the leather."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Мирек закричал в кожу ремня."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В исходнике раненый ругается, зажав палочку зубами (round it); «сквозь неё» ошибочно делает палочку средой прохождения речи. Сохранить препятствие во рту: «ругался ... не выпуская палочки из зубов».",
+            "id": "swearing-around-stick",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "swore round it in the Wildmarch tongue"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "сквозь неё ругался на языке Дикой марки"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Тепло ладоней готово откликнуться на любую оказавшуюся поблизости рану/боль, а не готово переносить боль. «Готовое к любой боли поблизости» меняет смысл и роль Благодати. Передать готовность прийти на помощь при любой близкой ране.",
+            "id": "warmth-ready-to-heal",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "ready for any hurt that came near"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "готовое к любой боли поблизости"
+            }
+          }
+        ]
+      },
+      "record_id": "d380d9e45acc44f4980a74e0b980f99e",
+      "review_commit": "d2c6609eb3a4714ae7679b2944580cfa64bcf88d",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T11:35:35Z",
+      "reviewer_session_id": "chatops-shadow-012-review-e2d53b7b",
+      "sequence": 50,
+      "source_sha256": "ce63599ede45229cc29af5d4d7e349a247b2755b97b556fc01a13d5d2397dc0a",
+      "state_revision": "a01d616f6ae8b996d60f1f61a143c330d332d05cc382cdddeb0b0292cb070acb",
+      "supersedes_record_id": "f89bd957a8844120920ba1f02e72c5ed",
+      "translation_sha256": "c0fd9006202463d7c7bce1e0b6f06bfd7e7d7d71777f447bcf269649efae6aeb",
+      "unit_id": "chapter-000012",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}

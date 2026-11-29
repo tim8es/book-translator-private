@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 50,
+  "next_sequence": 51,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -13960,6 +13960,153 @@
             },
             "translation_anchor": {
               "quote": "под лампой среди холодного железа. *Имя выкупившего",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "d380d9e45acc44f4980a74e0b980f99e",
+      "sequence": 50,
+      "unit_id": "chapter-000012",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "ce63599ede45229cc29af5d4d7e349a247b2755b97b556fc01a13d5d2397dc0a",
+      "translation_sha256": "c0fd9006202463d7c7bce1e0b6f06bfd7e7d7d71777f447bcf269649efae6aeb",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-012-review-e2d53b7b",
+      "reviewed_at": "2026-11-29T11:35:35Z",
+      "state_revision": "a01d616f6ae8b996d60f1f61a143c330d332d05cc382cdddeb0b0292cb070acb",
+      "review_commit": "d2c6609eb3a4714ae7679b2944580cfa64bcf88d",
+      "correction_round": 5,
+      "supersedes_record_id": "f89bd957a8844120920ba1f02e72c5ed",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "sleep-deep-closed",
+            "category": "style",
+            "severity": "minor",
+            "detail": "В новой редакции сохранён образ спокойно бьющегося сердца во сне, устранено ошибочное соседство тире и запятой; сравнительный оборот теперь грамматически самостоятельный.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "slow and even and deep in sleep",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "медленно и ровно, в глубоком сне; за весь день оно так не билось",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f89bd957a8844120920ba1f02e72c5ed",
+              "finding_id": "sleep-deep-recheck-next-recheck"
+            }
+          },
+          {
+            "id": "seven-drafts-closed",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Восстановлена прямая отсылка к семи платёжным поручениям, оформленным при выкупе кольца в разделе 10.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "In seven drafts.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Семью платёжными поручениями.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f89bd957a8844120920ba1f02e72c5ed",
+              "finding_id": "seven-drafts-echo"
+            }
+          },
+          {
+            "id": "hair-distance-heart",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Буквальная конструкция «в волоске от» не является естественной русской мерой расстояния. Передать «в одном волоске» не следует: уместно «на волосок от сердца» или «за волосок до того, как она коснулась сердца», сохранив малую дистанцию.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "He caught it a hair’s breadth before it touched",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он поймал её в волоске от него",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "hair-distance-sun",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Повторяется неидиоматичная конструкция «в волоске от». Сохранить пространственную точность и образ: «остановился в шаге» здесь слишком далеко; «остановился, не дойдя до золотой полосы на волосок».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Arian stopped a hair’s breadth from the gold",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ариан остановился в волоске от золота",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "scream-into-belt",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«Закричал в кожу ремня» — неестественная калька, скрывающая физическую приглушённость крика за зажатым зубами ремнём. Передать действие через «закричал, стиснув зубами ремень» или иной естественный вариант без добавления реакции.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Mirek screamed into the leather.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мирек закричал в кожу ремня.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "swearing-around-stick",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "В исходнике раненый ругается, зажав палочку зубами (round it); «сквозь неё» ошибочно делает палочку средой прохождения речи. Сохранить препятствие во рту: «ругался ... не выпуская палочки из зубов».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "swore round it in the Wildmarch tongue",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "сквозь неё ругался на языке Дикой марки",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "warmth-ready-to-heal",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Тепло ладоней готово откликнуться на любую оказавшуюся поблизости рану/боль, а не готово переносить боль. «Готовое к любой боли поблизости» меняет смысл и роль Благодати. Передать готовность прийти на помощь при любой близкой ране.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "ready for any hurt that came near",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "готовое к любой боли поблизости",
               "occurrence": 0
             },
             "resolves": null
