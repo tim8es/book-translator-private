@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 54,
+  "next_sequence": 55,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -14989,6 +14989,530 @@
             },
             "translation_anchor": {
               "quote": "Похоже, я единственное, чего в этой комнате не коснётся огонь.",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "8e53b1c67cd04f9ea00d8cff4b95d3e4",
+      "sequence": 54,
+      "unit_id": "chapter-000014",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "fab1b0394397b2aff13edad1a4faad4f9dfa01ab8b940a2cb0fb0c9c5803321a",
+      "translation_sha256": "16b9996b7f075b6b4e5ae6cec529b18e069ffaab92026ddb5097813ccdce0deb",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-014-review-3a4e1870",
+      "reviewed_at": "2026-11-29T12:20:40Z",
+      "state_revision": "518796df06887ed2708108294476d9288d5d47f328fca0d8c788ded21870d851",
+      "review_commit": "88a50bf084e3dd4febcfc950471c359e4e0464bc",
+      "correction_round": 2,
+      "supersedes_record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "rust-open-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Состояние раскрытых от ржавчины клеток восстановлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "rusted open, with nothing in them now but ash",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "проржавевших до того, что они раскрылись, и в них теперь не было ничего, кроме пепла",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "rust-open"
+            }
+          },
+          {
+            "id": "clerk-gesture-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Повтор жеста восстановлен, сказуемое присутствует.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "and a clerk did it with his pen still in his hand",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "и один писец сделал то же самое, всё ещё держа в руке перо",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "clerk-gesture"
+            }
+          },
+          {
+            "id": "third-finger-1-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Безымянный палец назван точно.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "On its third finger there was nothing.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "На безымянном пальце ничего не было.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "third-finger-1"
+            }
+          },
+          {
+            "id": "third-finger-2-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Анатомический референт и отсутствие печатки восстановлены. Отдельно отмечен новый синтаксический дефект.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the bare root of the third finger",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "основание безымянного пальца, на котором больше не было кольца",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "third-finger-2"
+            }
+          },
+          {
+            "id": "ledger-compliment-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Бухгалтерский смысл комплимента восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Your sister keeps beautiful books, Highness.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ваша сестра превосходно ведёт счётные книги, Высочество.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "ledger-compliment"
+            }
+          },
+          {
+            "id": "ledger-compliment-echo-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Повтор комплимента сохраняет формулировку и перекличку.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "You keep beautiful books also.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Вы тоже превосходно ведёте счётные книги.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "ledger-compliment-echo"
+            }
+          },
+          {
+            "id": "blood-wine-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Соответствует закреплённому названию напитка.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "drops of blood-wine on a tablecloth",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "капли кровяного вина на скатерти",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "blood-wine"
+            }
+          },
+          {
+            "id": "chain-threading-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Предметная связь кольца и цепочки передана точно.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The ring was threaded on it.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Кольцо было нанизано на цепочку.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "chain-threading"
+            }
+          },
+          {
+            "id": "third-finger-3-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Анатомическая деталь восстановлена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "My signet sat on my third finger from the day it was made.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Моя печатка сидела на безымянном пальце со дня, когда её изготовили.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "third-finger-3"
+            }
+          },
+          {
+            "id": "voice-elliptic-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сохранено осознанное невмешательство в собственную речь.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He heard his voice climbing, and let it.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он слышал, как повышается его голос, и не стал его сдерживать.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "voice-elliptic"
+            }
+          },
+          {
+            "id": "solar-made-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Общее происхождение сохранено, конкретный изготовитель не назван.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the blades were Solar, and Solar-made",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "клинки были Солнечными, изготовленными в Солнечных владениях",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "solar-made"
+            }
+          },
+          {
+            "id": "twenty-first-day-recheck",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Временная граница и место разведены; отдельно отмечен синтаксис продолжения.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He had heard it said on his twenty-first day at the foot of a black stair",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он слышал эти слова на двадцать первый день своего пребывания здесь, у подножия чёрной лестницы",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "twenty-first-day"
+            }
+          },
+          {
+            "id": "dust-wife-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Сохранено название из глоссария.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The quarter calls her the dust-wife.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "В квартале её зовут торговкой пылью.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "dust-wife"
+            }
+          },
+          {
+            "id": "chamberlain-report-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Должность восстановлена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "her own chamberlain would see him aboard",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "её собственный камергер проводит его на борт",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "chamberlain-report"
+            }
+          },
+          {
+            "id": "chamberlain-wine-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Должность восстановлена в повторе.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "she sent her chamberlain to me with the wine",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "послала ко мне своего камергера с вином",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "chamberlain-wine"
+            }
+          },
+          {
+            "id": "chamberlain-smile-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Должность восстановлена в воспоминании.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The chamberlain smiled at me over the glass.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Камергер улыбнулся мне поверх бокала.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "chamberlain-smile"
+            }
+          },
+          {
+            "id": "chamberlain-memory-recheck",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Должность сохранена в заключительном воспоминании.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "why her chamberlain looked so tired",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "почему её камергер выглядел таким усталым",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "chamberlain-memory"
+            }
+          },
+          {
+            "id": "father-questions-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Конструкция теперь передаёт невозможность заставить себя задать вопросы.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "was more than any father could make himself ask a son",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "было тем, о чём ни один отец не смог бы заставить себя спросить сына",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "father-questions"
+            }
+          },
+          {
+            "id": "name-agency-recheck",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Имя вновь субъект поиска, восстановлен образ угасшего света.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "there was nothing left in Caleb for the name to find",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "в Калебе не осталось ничего, что это имя могло бы найти",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "name-agency"
+            }
+          },
+          {
+            "id": "benefit-of-doubt-recheck",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Идиоматическое значение восстановлено. Нарушение синтаксического параллелизма в новом варианте отмечено отдельно.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "he had given his father the benefit of every doubt he had ever had",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "всякий раз, когда сомневался в отце, толковал сомнения в его пользу",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "benefit-of-doubt"
+            }
+          },
+          {
+            "id": "ring-referent-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Предметный референт восстановлен.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "he did not remember putting it there",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "он не помнил, как положил туда кольцо",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+              "finding_id": "ring-referent"
+            }
+          },
+          {
+            "id": "ring-gesture-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Пропущена закрывающая запятая придаточного предложения, из-за чего жест большого пальца грамматически сливается с описанием отсутствующего кольца. Лучше сохранить краткость: «как большой палец его правой руки нашёл основание безымянного пальца, свободное от кольца, и сделал четверть оборота, впустую».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "his right thumb find the bare root of the third finger and give it a quarter turn, at nothing",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "большой палец его правой руки нашёл основание безымянного пальца, на котором больше не было кольца и повернулся на четверть оборота, на пустом месте.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "stairs-speech-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "После исправления времени потерялось сказуемое, относящееся к холодному голосу и адресату. «На двадцать первый день своего пребывания здесь он слышал, как у подножия чёрной лестницы эти слова произнесли холодным голосом, обращаясь к человеку у пюпитра под последним фиолетовым фонарём».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "He had heard it said on his twenty-first day at the foot of a black stair, in a cold voice, to a man at a lectern under the last of the violet lamps.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он слышал эти слова на двадцать первый день своего пребывания здесь, у подножия чёрной лестницы, холодным голосом, человеку у пюпитра под последним фиолетовым фонарём.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "giving-parallelism",
+            "category": "style",
+            "severity": "minor",
+            "detail": "В перечислении исправленная самостоятельная конструкция «толковал сомнения» оставляет последующие дательные «матери — учтивость», «Трону — девять недель» без управляющего глагола и ломает смысловой повтор дарения. Перестроить с явным повтором «отдавал/дарил» или «матери он дарил… а всему Солнечному трону…», сохранив оправдание отца при любом сомнении.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "and he had given his father the benefit of every doubt he had ever had, and his mother the courtesy of not asking why her chamberlain looked so tired",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "и всякий раз, когда сомневался в отце, толковал сомнения в его пользу, матери — учтивость, не позволившую спросить, почему её камергер выглядел таким усталым",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "not-done-legal",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "«It is a thing not done» в этой сцене — решение считать дело несовершившимся, а не общее правило поведения «то, чего не делают». Следующий абзац объясняет невозможность предъявить печать на том, что не было сделано. Например: «Этого не было».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "It is a thing not done.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Это то, чего не делают.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "hall-across",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька «лицо, которое побелело через чёрный зал» ошибочно связывает пространственную дистанцию с изменением цвета лица. Сохранить наблюдение Калеба с другого конца зала.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the face that had gone white across the black hall on the first night",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "лицо, которое побелело через чёрный зал в первую ночь",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "room-across",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька «Через комнату Ариан замер» грамматически не выражает положение Ариана напротив. Передать «На другом конце комнаты Ариан замер».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Across the room, Arian went still.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Через комнату Ариан замер.",
               "occurrence": 0
             },
             "resolves": null
