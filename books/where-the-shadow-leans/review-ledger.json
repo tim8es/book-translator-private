@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 75,
+  "next_sequence": 76,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -20045,6 +20045,111 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "b60f80bbac454b77b89e7e47ce4e6590",
+      "sequence": 75,
+      "unit_id": "chapter-000013",
+      "outcome": "PASS",
+      "source_sha256": "61515feabb08b66ebc0f2f50304ea77b285bbb969d61913a65a7b7b6920dc474",
+      "translation_sha256": "42184d049ab221f68e911dbef0b75c7ab3fd272013b6755417396ba312062fb0",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-013-review-ef6d1448",
+      "reviewed_at": "2026-11-29T15:12:45Z",
+      "state_revision": "02c0dcba88ac45cd8fc4ee4505f709752f737a5fa20a74b19bda7efca2ed6974",
+      "review_commit": "0d1d07a3f2c017d17dd5c16cc47c6b93db5a3088",
+      "correction_round": 6,
+      "supersedes_record_id": "c157495ae12f4d1287945fbfa6e8e641",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "remembered-before-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Хронология восстановлена: Калеб помнил голос и бег к нему до рассказа Матильды, но не знал, кто пришёл после потери сознания. Соседние абзацы подтверждают это.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He had remembered a voice in the mist from the glasshouse door",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он помнил голос в тумане от двери оранжереи",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "c157495ae12f4d1287945fbfa6e8e641",
+              "finding_id": "remembered-before"
+            }
+          },
+          {
+            "id": "stable-swearing-recheck",
+            "category": "register",
+            "severity": "minor",
+            "detail": "Сила брани и приглушённый голос сохранены; контекст болезненного отогревания пальцев не изменён.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "she had begun under her breath to swear at him in the language of the stables",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "она не начала тихо осыпать его ругательствами на языке конюшен",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "c157495ae12f4d1287945fbfa6e8e641",
+              "finding_id": "stable-swearing"
+            }
+          },
+          {
+            "id": "read-pence-calque-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Смысл чтения мелких денежных разрядов восстановлен, противопоставление взгляду на итоговую строку и шифр сохранено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "she had never in her life read the pence of anything",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "она за всю жизнь ни разу не смотрела, сколько в счёте пенсов",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "c157495ae12f4d1287945fbfa6e8e641",
+              "finding_id": "read-pence-calque"
+            }
+          },
+          {
+            "id": "reopened-burn-calque-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Причина повторного повреждения заживающей кожи и локализация вдоль скул переданы; дальнейшее исцеление согласуется с описанием.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "where Matilda’s light had opened the scald again",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "там, где от света Матильды вновь открылась рана на месте ожога",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "c157495ae12f4d1287945fbfa6e8e641",
+              "finding_id": "reopened-burn-calque"
+            }
           }
         ]
       }
