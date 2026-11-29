@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "request_id": "7d3c1b0a8e5249f6b217e5c4d093a862",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "43c46173c893a38873da1002f1a48907a255f5062f60c3b0598646ce29d4acbf",
+    "record": {
+      "correction_round": 3,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Предметный референт восстановлен.",
+            "id": "ring-agent-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ring-agent",
+              "record_id": "ba0b1918a99b42d2a98a5274f24cb55f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a hand’s breadth from the letter it ought to have sealed"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "на расстоянии ладони от письма, которое следовало запечатать этим кольцом"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлено существительное, сравнение сохранено.",
+            "id": "hands-ellipsis-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "hands-ellipsis",
+              "record_id": "ba0b1918a99b42d2a98a5274f24cb55f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "His lay in her gold palm like two stones out of the river."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Его руки лежали в её золотой ладони, словно два камня из реки."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Сохранён предел медицинских навыков в походе.",
+            "id": "field-medicine-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "field-medicine",
+              "record_id": "ba0b1918a99b42d2a98a5274f24cb55f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "able to set a bone in the field and nothing more"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "она умела вправить кость в походных условиях и не более"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Осознанное невмешательство выражено грамматически.",
+            "id": "voice-elliptic-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "voice-elliptic",
+              "record_id": "ba0b1918a99b42d2a98a5274f24cb55f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "His voice went thin, and he let it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Голос его стал тоньше, и он не пытался это скрыть."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Придворная должность восстановлена.",
+            "id": "chamberlain-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "chamberlain",
+              "record_id": "ba0b1918a99b42d2a98a5274f24cb55f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Mother’s chamberlain with a cup of wine"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "камергера матери с чашей вина"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлена последовательность движения.",
+            "id": "coat-fastening-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "coat-fastening",
+              "record_id": "ba0b1918a99b42d2a98a5274f24cb55f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "buttoned them into his coat, on the right side"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "убрал их за правую полу камзола и застегнул его"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Референт устранённой двусмысленности установлен по контексту.",
+            "id": "bath-referent-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "bath-referent",
+              "record_id": "ba0b1918a99b42d2a98a5274f24cb55f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "for old times’ sake, and been taken away before it was ever poured"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в память о прошлом, — но самого Калеба увезли, прежде чем свет успели вылить"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Абсолютность устранена.",
+            "id": "horse-money-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "horse-money",
+              "record_id": "ba0b1918a99b42d2a98a5274f24cb55f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and I spend it on horses."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и я трачу деньги на лошадей."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Материал лампы передан правильно в обоих повторениях.",
+            "id": "cold-iron-lamp-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "cold-iron-lamp",
+              "record_id": "ba0b1918a99b42d2a98a5274f24cb55f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "under the cold-iron lamp. *The name of the redeemer"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "под лампой из холодного железа. *Имя выкупившего"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Предлог «с» без указания события не выражает временную границу. Например: «где засыпала каждую ночь после Дорнхёле».",
+            "id": "since-dornhohle",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "where it had gone to sleep every night since Dornhöhle"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "там, где засыпала каждую ночь с Дорнхёле"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Пар не высыхает на теле; речь о рассеивающемся паре, поднимавшемся от него.",
+            "id": "steam-dissipation",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with the steam drying off him"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с высыхавшим на нём паром"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Нарушено согласование; среди десяти клинков лежит сломанная рукоять с обломком стекла. Уточнить без изменения предметной детали.",
+            "id": "broken-hilt",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and the broken one lay a little apart, a black iron hilt"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "а сломанный лежал чуть поодаль, чёрная железная рукоять"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Условная конструкция искажает естественную связь действия и возражения: «Тогда ты не будешь против того, чтобы показать мне её».",
+            "id": "show-foot",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Then you will not mind showing it to me."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Тогда ты не будешь возражать, если покажешь мне её."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Harness здесь воинское снаряжение/доспехи, поскольку сравнение относится к стежкам подкладки кольчуги. Сбруя обозначает конскую упряжь.",
+            "id": "harness-armour",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "who has mended her own harness by a camp fire"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "который с пятнадцати лет чинит собственную сбрую у походного костра"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Река в метафоре проходит поверх сказанного, лежащего на камне, но не смывает его. «Мимо» теряет причинную связь образа.",
+            "id": "river-over",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and the river went over it, and did not wash it away"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "а река текла мимо и не смывала этого"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Нарушена синтаксическая связь между листом, бумагой и почерком. Перестроить с явным сказуемым, сохранив все признаки листа.",
+            "id": "sheet-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It was on different paper from the rest, the heavy cream of the Chancellery, folded in three, in Eleanor’s hand"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он был на другой бумаге, чем остальные, плотной кремовой бумаге Канцелярии, сложенный втрое, почерком Элеоноры"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Third finger здесь безымянный палец, на котором прежде была печатка. Русский порядковый счёт пальцев может обозначать средний; назвать безымянный.",
+            "id": "ring-finger",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the bare third finger and worried at the root of it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "к обнажённому третьему пальцу, потёр у основания"
+            }
+          }
+        ]
+      },
+      "record_id": "7f299ab10694464bb0f07b00986e7ff2",
+      "review_commit": "838b80c7100a9fdb9ea3fe1720e7d553728119ab",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T11:37:22Z",
+      "reviewer_session_id": "chatops-shadow-013-review-d1c6e8b4",
+      "sequence": 51,
+      "source_sha256": "61515feabb08b66ebc0f2f50304ea77b285bbb969d61913a65a7b7b6920dc474",
+      "state_revision": "a01d616f6ae8b996d60f1f61a143c330d332d05cc382cdddeb0b0292cb070acb",
+      "supersedes_record_id": "ba0b1918a99b42d2a98a5274f24cb55f",
+      "translation_sha256": "12c5c0aecd37ce726fc1a66bac11f72f8dc4d8f63076e238ce7291ec5e3c300b",
+      "unit_id": "chapter-000013",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
