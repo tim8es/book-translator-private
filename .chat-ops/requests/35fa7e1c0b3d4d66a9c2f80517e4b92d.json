@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "request_id": "35fa7e1c0b3d4d66a9c2f80517e4b92d",
+  "book_slug": "where-the-shadow-leans",
+  "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+  "operation": "review-record",
+  "chapter": 14,
+  "session_id": "chatops-shadow-014-review-ab9e4c8f",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "bounded_context",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "recheck-ring-gesture-syntax",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Синтаксис жеста восстановлен, отсутствие кольца и движение пальца переданы.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "his right thumb find the bare root of the third finger and give it a quarter turn, at nothing",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "большой палец его правой руки нашёл основание безымянного пальца, свободное от кольца, и сделал четверть оборота, впустую.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "8e53b1c67cd04f9ea00d8cff4b95d3e4",
+          "finding_id": "ring-gesture-syntax"
+        }
+      },
+      {
+        "id": "recheck-stairs-speech-syntax",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Восстановлено сказуемое с обстоятельствами и адресатом.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "He had heard it said on his twenty-first day at the foot of a black stair, in a cold voice, to a man at a lectern under the last of the violet lamps.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "На двадцать первый день своего пребывания здесь он слышал, как у подножия чёрной лестницы эти слова произнесли холодным голосом, обращаясь к человеку у пюпитра под последним фиолетовым фонарём.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "8e53b1c67cd04f9ea00d8cff4b95d3e4",
+          "finding_id": "stairs-speech-syntax"
+        }
+      },
+      {
+        "id": "recheck-giving-parallelism",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Управление восстановлено; повтор дарения сохраняется в соседних частях перечисления.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "and he had given his father the benefit of every doubt he had ever had, and his mother the courtesy of not asking why her chamberlain looked so tired",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "и всякое своё сомнение толковал в пользу отца, и дарил матери учтивое молчание, не спрашивая, почему её камергер выглядел таким усталым",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "8e53b1c67cd04f9ea00d8cff4b95d3e4",
+          "finding_id": "giving-parallelism"
+        }
+      },
+      {
+        "id": "recheck-not-done-legal",
+        "category": "meaning",
+        "severity": "major",
+        "detail": "В контексте сохранена правовая фикция несовершившегося события.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "It is a thing not done.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Этого не было.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "8e53b1c67cd04f9ea00d8cff4b95d3e4",
+          "finding_id": "not-done-legal"
+        }
+      },
+      {
+        "id": "recheck-hall-across",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Пространственное отношение восстановлено.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "the face that had gone white across the black hall on the first night",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "лицо, которое он видел побледневшим на другом конце чёрного зала в первую ночь",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "8e53b1c67cd04f9ea00d8cff4b95d3e4",
+          "finding_id": "hall-across"
+        }
+      },
+      {
+        "id": "recheck-room-across",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Положение Ариана выражено корректно.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Across the room, Arian went still.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "На другом конце комнаты Ариан замер.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "8e53b1c67cd04f9ea00d8cff4b95d3e4",
+          "finding_id": "room-across"
+        }
+      },
+      {
+        "id": "valleys-distance",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Калька нарушает пространственный образ: при подъёме долины остаются всё дальше внизу, а не падают. Сохранить постепенное удаление.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "the valleys fell a little further away beneath the carriage window",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "долины падали чуть дальше под окном кареты",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "voice-scowl",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Сочетание «поправила голос хмурым видом» неидиоматично; сохранить контраст сорвавшегося голоса и сурового выражения лица.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "Her voice cracked on the last word and she mended it by scowling",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Голос её сорвался на последнем слове, и она поправила его хмурым видом.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "seal-ring",
+        "category": "meaning",
+        "severity": "major",
+        "detail": "Кольцо не скрепляет печать: оно служит для оттиска и удостоверения подлинности. Передать правовую связь печати и печатки.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "what a seal was worth with no ring behind it",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "чего стоит печать без кольца, которым она скреплена",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "nephew-across",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Повтор пространственной кальки. Передать взгляд на племянника в другом конце комнаты.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "he looked across the room at his nephew",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "он посмотрел через комнату на племянника",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "uncross-legs",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Расплёл ноги» неидиоматично для описанной позы с одной ногой на другой. Например: «Он снял ногу с ноги и поставил обе ступни на пол».",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "He uncrossed his legs and set both feet on the floor.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Он расплёл ноги и поставил обе ступни на пол.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "notice-time",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Открытие квартала дало время замуровать дверь; калька не выражает полученную фору. «Два дня форы».",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "Two days’ warning.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Два дня предупреждения.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "circlet-owner",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "«Со своей» однозначно приписывает венец Калебу, хотя возврат брату указывает на венец брата; оригинальное his неоднозначно. Не вводить принадлежность Калебу без основания.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "taken the circlet off his head and given it back",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "снял со своей головы венец, отдал ему обратно",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "ring-deference",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Писец уступает дорогу из почтения к знаку статуса на руке, а не ради получения или сохранения кольца. Сохранить метонимию почтения кольцу.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "stood back against the wall for the ring on his hand",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "отступил к стене ради кольца на его руке",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "fab1b0394397b2aff13edad1a4faad4f9dfa01ab8b940a2cb0fb0c9c5803321a",
+  "translation_sha256": "4435997ae963000ee0eb8211a40d3ac7398bc50954f142063471708519757ccc",
+  "claim_sha256": "33a9564778d2407382f78981160d249a5fcfa57d85484fb4323697135a4b8ff2"
+}
