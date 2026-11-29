@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "request_id": "ae8f8a9a66f148b4a5dd0b7e7b04d77d",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "16f5b0cb0c7b9456a8859a0b4b8f0c7dd659edea7ff75e9d957e3ae90a038f57",
+    "record": {
+      "correction_round": 6,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Сохранена минимальная дистанция до сердца, калька устранена.",
+            "id": "hair-distance-heart-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "hair-distance-heart",
+              "record_id": "d380d9e45acc44f4980a74e0b980f99e"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He caught it a hair’s breadth before it touched"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он перехватил её, когда до сердца оставался волосок"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранена минимальная дистанция и пространственный образ полосы света.",
+            "id": "hair-distance-sun-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "hair-distance-sun",
+              "record_id": "d380d9e45acc44f4980a74e0b980f99e"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Arian stopped a hair’s breadth from the gold"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ариан остановился, не дойдя до золотой полосы на волосок"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранены крик и физическое препятствие во рту.",
+            "id": "scream-into-belt-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "scream-into-belt",
+              "record_id": "d380d9e45acc44f4980a74e0b980f99e"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Mirek screamed into the leather."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Мирек закричал, стиснув зубами ремень."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Смысл препятствия во рту восстановлен; отдельное пунктуационное замечание зафиксировано ниже.",
+            "id": "swearing-around-stick-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "swearing-around-stick",
+              "record_id": "d380d9e45acc44f4980a74e0b980f99e"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "swore round it in the Wildmarch tongue"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "не разжимая зубов, ругался на языке Дикой марки"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Смысл готовности тепла исцелять восстановлен; отдельное нарушение согласования зафиксировано ниже.",
+            "id": "warmth-ready-to-heal-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "warmth-ready-to-heal",
+              "record_id": "d380d9e45acc44f4980a74e0b980f99e"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "ready for any hurt that came near"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "готовое откликнуться на любую боль, что окажется рядом"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Причастный оборот относится к существительному «тепла» в родительном падеже. Требуется «готового откликнуться», а не «готовое».",
+            "id": "warmth-genitive-agreement",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "But the warmth that had lain in his palms since he was six, ready for any hurt that came near, was not there."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "готовое откликнуться на любую боль, что окажется рядом"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Деепричастный оборот необходимо обособить с обеих сторон: «и, не разжимая зубов, ругался».",
+            "id": "stick-adverbial-punctuation",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "swore round it in the Wildmarch tongue"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и не разжимая зубов, ругался на языке Дикой марки"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Нарушено падежное управление глагола «вынести»: «без боли, которую Мирек уже не в силах вынести» или равноценный грамматический вариант.",
+            "id": "pain-relative-case",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "without more pain than Mirek had in him to bear"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "без боли, которой Миреку не хватит сил вынести"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Утрачено beneath it: пульс слышен под собственным громким сердцебиением Калеба и отличается от него своим ритмом; восстановить наложение двух ритмов.",
+            "id": "pulse-beneath-own-beat",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The pulse under his fingers went on beneath it at its own pace"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Пульс под пальцами продолжал идти своим темпом"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Нейтральное и неопределённое thing отсылает к прежнему something; «существо» преждевременно утверждает самостоятельную природу явления. Сохранить «древнее нечто» или иной неопределённый образ.",
+            "id": "old-thing-ambiguity",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the old thing in the deep of him that had lent him its shoulder in a glasshouse"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "древнее существо в его глубине, подставившее ему плечо в оранжерее"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В оригинале последнее предложение повторяет действие сохранения ритма, не добавляя адресата; перевод вводит прямое «для него», превращая подтекст в объяснение. Сохранить действие и настоящее противопоставление без добавления адресата.",
+            "id": "heartbeat-final-implicit",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It was keeping it now."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Теперь хранило для него."
+            }
+          }
+        ]
+      },
+      "record_id": "4967b3475b5e4fb0a28147f5add94c69",
+      "review_commit": "6fa690b28c4087b17620b5af464f3d6dc000c604",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T12:21:20Z",
+      "reviewer_session_id": "chatops-shadow-012-review-a3901fff",
+      "sequence": 55,
+      "source_sha256": "ce63599ede45229cc29af5d4d7e349a247b2755b97b556fc01a13d5d2397dc0a",
+      "state_revision": "518796df06887ed2708108294476d9288d5d47f328fca0d8c788ded21870d851",
+      "supersedes_record_id": "d380d9e45acc44f4980a74e0b980f99e",
+      "translation_sha256": "eaf706e556c0f872dae102d7600a530bc7c669c6591e8ca57da3cbb2461572dc",
+      "unit_id": "chapter-000012",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
