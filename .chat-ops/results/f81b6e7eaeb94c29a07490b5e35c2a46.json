@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "request_id": "f81b6e7eaeb94c29a07490b5e35c2a46",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "aa33ec2ab678bf2696121ec280c068095821b38202fd382b0baf19b31070e640",
+    "record": {
+      "correction_round": 3,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "addition",
+            "detail": "Недосказанность о книге восстановлена.",
+            "id": "checked-primer-explanation",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "primer-explanation",
+              "record_id": "6c0c833da10b4ce2ab10215e29aee922"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "it was the one that nobody would explain"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "она была единственной, насчёт которой никто не хотел ничего объяснять"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Образ рассвета сохранён в естественной русской конструкции.",
+            "id": "checked-dawn-syntax",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "dawn-syntax",
+              "record_id": "6c0c833da10b4ce2ab10215e29aee922"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the dawn he had stood in on the high pass with his arms flung out and laughed at"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "тем самым рассветом, который он встретил на высоком перевале, раскинув руки и смеясь ему навстречу"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Сохранено пространственное направление и движение.",
+            "id": "checked-take-it-motion",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "take-it-motion",
+              "record_id": "6c0c833da10b4ce2ab10215e29aee922"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "he knew where he meant to take it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "он знал, куда намеревался это отнести"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Холод однозначно относится к коже Ариана.",
+            "id": "checked-cold-jaw-referent",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "cold-jaw-referent",
+              "record_id": "6c0c833da10b4ce2ab10215e29aee922"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb lifted his hand and laid it along Arian’s jaw. It was cold"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб поднял руку и положил ладонь на челюсть Ариана. Кожа была холодной"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Наблюдательность лекаря передана идиоматически.",
+            "id": "checked-physician-eye",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "physician-eye",
+              "record_id": "6c0c833da10b4ce2ab10215e29aee922"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb, who had a physician’s eye even now"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб, даже теперь не утративший наблюдательности лекаря"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлен образ одной ладони.",
+            "id": "checked-cupped-hand",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "cupped-hand",
+              "record_id": "6c0c833da10b4ce2ab10215e29aee922"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "like a wren in a cupped hand"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как крапивник в сложенной чашечкой ладони"
+            }
+          }
+        ]
+      },
+      "record_id": "0aceff8c7f37478db40c1c8bb6bd7167",
+      "review_commit": "71a0a0c6a49d3f55c25ac1f1a5009cf3693ae646",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T16:34:07Z",
+      "reviewer_session_id": "chatops-shadow-015-review-e1828fe5",
+      "sequence": 81,
+      "source_sha256": "b34c538122e5b0a6f9583f9e6c4f009b7ed2b4cf630ca47187fcb95b737dde69",
+      "state_revision": "1e491b3ae70308465341defd34728f0ac18d771f8fdb3b3f6c52cae393b09253",
+      "supersedes_record_id": "6c0c833da10b4ce2ab10215e29aee922",
+      "translation_sha256": "4f615d7218431ea653373c5bb896c6a91d19a92c5b3bb43095a734ee5ab6b716",
+      "unit_id": "chapter-000015",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
