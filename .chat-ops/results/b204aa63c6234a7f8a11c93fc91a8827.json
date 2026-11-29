@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "request_id": "b204aa63c6234a7f8a11c93fc91a8827",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "489c06075c80b74829089e7860b125a0f4e7a4c680573cae552e6cc188fe920e",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Отсчёт в оранжерее и в разделе 12 начинается словом «один», а здесь «раз» ослабляет дословную перекличку воспоминания. Сохранить «один, и два, и три».",
+            "id": "count-echo",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "*one*, and *two*, and *three*"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "*раз*, и *два*, и *три*"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«На семи» звучит как незавершённое обстоятельство; здесь именно момент счёта, не число предметов. Передать «На счёте „семь“», сохранив повтор из раздела 12.",
+            "id": "count-seven",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "At seven a boy’s voice said"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "На семи голос мальчика спросил"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Через кольцо застёжки продета петля бечёвки, а не сама картонная бирка. Передать, что бирка привязана красной вощёной бечёвкой к кольцу.",
+            "id": "cloak-attachment",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Tied through the ring of the clasp, on a loop of red waxed twine, there was a label."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Сквозь кольцо застёжки на петле из красной вощёной бечёвки была продета бирка."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Солнечное увядание — существительное среднего рода. В названии книги требуется согласование «от него»; одновременно исправить повтор названия в реплике.",
+            "id": "remedy-title-agreement",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Of the Solar Blight, with the Remedies Known"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "О Солнечном увядании и известных средствах от неё"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Повтор второй части названия книги содержит ту же ошибку согласования. Сохранить прерывистость реплики, но согласовать местоимение с Увяданием.",
+            "id": "remedy-title-echo",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "With the Remedies Known."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "И известных средствах от неё."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«Подалось, как подаётся стежок» — калька; в сравнении ослабевает или расходится стежок, передавая внутренний надлом. Сохранить швейный образ, например «Что-то у него в груди не выдержало, как не выдерживает стежок».",
+            "id": "stitch-gives",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Something gave in his chest, as a stitch gives."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Что-то подалось у него в груди, как подаётся стежок."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "By the Coast — срок обещания: найти нечто к моменту прибытия на Побережье (см. раздел 12), а не обещание находиться на Побережье. Сохранить срок, важный для последующей реплики.",
+            "id": "coast-deadline-1",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He had promised him something that was not a fire, by the Coast."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он пообещал ему кое-что, что не было огнём, на Побережье."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Отдельное «К Побережью» не обозначает срок однозначно. Восстановить отсылку к обещанию найти нечто до прибытия на Побережье.",
+            "id": "coast-deadline-2",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I said I would find you something that was not a fire. By the Coast."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я сказал, что найду для вас что-нибудь, что не будет огнём. К Побережью."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Нарушено управление «чему он не знал названия». Естественно: «вкус чего-то, чему он не мог дать названия» либо «чего-то, названия чему он не знал» с соответствующей перестройкой.",
+            "id": "taste-case",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It tasted of nothing he had a name for."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Но это был вкус того, чему он не знал названия."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Субстантивированное «я единственное, чего» грамматически не согласовано с говорящим; сохранить шутку о двух исключениях, например «Похоже, я единственный в этой комнате, кого не коснётся огонь. Кроме вас».",
+            "id": "prince-only-thing",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I appear to be the one thing in this room the fire will not touch."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Похоже, я единственное, чего в этой комнате не коснётся огонь."
+            }
+          }
+        ]
+      },
+      "record_id": "2eff0be70e624e66a6cfc5548bce7749",
+      "review_commit": "f6cc74832f56beb4dc71f1d378750a9c12d9662c",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T12:18:37Z",
+      "reviewer_session_id": "chatops-shadow-015-review-b5275f9e",
+      "sequence": 53,
+      "source_sha256": "b34c538122e5b0a6f9583f9e6c4f009b7ed2b4cf630ca47187fcb95b737dde69",
+      "state_revision": "518796df06887ed2708108294476d9288d5d47f328fca0d8c788ded21870d851",
+      "supersedes_record_id": null,
+      "translation_sha256": "9483b22048422795480bab394998e74ff6f10fafd3c3b0a6ebee5daf293bb4a0",
+      "unit_id": "chapter-000015",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
