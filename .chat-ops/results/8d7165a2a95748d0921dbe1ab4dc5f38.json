@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "request_id": "8d7165a2a95748d0921dbe1ab4dc5f38",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "cdcf832d3b827060cce91d9c3ba2a91bea7a09c95e4ac566686fafdcdb53cdae",
+    "record": {
+      "correction_round": 7,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Исправлено согласование с «тепла».",
+            "id": "recheck-1-warmth-genitive-agr",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "warmth-genitive-agreement",
+              "record_id": "4967b3475b5e4fb0a28147f5add94c69"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "But the warmth that had lain in his palms since he was six, ready for any hurt that came near, was not there."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "готового откликнуться на любую боль, что окажется рядом"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Деепричастный оборот обособлен.",
+            "id": "recheck-2-stick-adverbial-pun",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "stick-adverbial-punctuation",
+              "record_id": "4967b3475b5e4fb0a28147f5add94c69"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "swore round it in the Wildmarch tongue"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и, не разжимая зубов, ругался на языке Дикой марки"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Управление глагола исправлено, предел переносимой боли сохранён.",
+            "id": "pain-relative-case-verified",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "pain-relative-case",
+              "record_id": "4967b3475b5e4fb0a28147f5add94c69"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "without more pain than Mirek had in him to bear"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "без боли, которую Мирек не сможет вынести"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено наложение собственного сердцебиения Калеба и другого ритма.",
+            "id": "pulse-beneath-own-beat-verified",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "pulse-beneath-own-beat",
+              "record_id": "4967b3475b5e4fb0a28147f5add94c69"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The pulse under his fingers went on beneath it at its own pace"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Сквозь этот стук он всё так же чувствовал под пальцами пульс, бившийся в своём ритме"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Сохранена неопределённость природы явления.",
+            "id": "old-thing-ambiguity-verified",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "old-thing-ambiguity",
+              "record_id": "4967b3475b5e4fb0a28147f5add94c69"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the old thing in the deep of him that had lent him its shoulder in a glasshouse"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "древнее нечто в его глубине, подставившее ему плечо в оранжерее"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Убран добавленный адресат, сохранён повтор действия.",
+            "id": "recheck-6-heartbeat-final-imp",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "heartbeat-final-implicit",
+              "record_id": "4967b3475b5e4fb0a28147f5add94c69"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It was keeping it now."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "И теперь хранило его."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Your kind повторяется в двух соседних предложениях; первое употребление заменено явным названием вампиров, отчего утрачена намеренная симметрия речи. Сохранить повтор обозначения собеседников.",
+            "id": "kind-repetition",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Your kind have no heartbeat. It is the second thing the tutors teach us of your kind."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "У вампиров нет сердцебиения. Это второе, что наставники рассказывают нам о вашем виде."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Относительное местоимение «о котором» грамматически отсылает к ножу, хотя именно четвёртое лезвие предназначено для сапог. Перестроить фразу, явно отнеся пояснение Мирека к лезвию.",
+            "id": "blade-relative",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the fourth blade of Mirek’s dwarven knife, which Mirek told him through his teeth was the one for boots"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "четвёртым лезвием дварфийского ножа Мирека, о котором Мирек сквозь зубы сказал, что оно предназначено для сапог"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Калька «посмотрел мокрыми глазами» звучит неестественно в русском повествовании; имеется в виду, что Пол посмотрел на Калеба со слезами на глазах.",
+            "id": "eyes-wet-calque",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with wet eyes, and away again as soon as he had looked"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "мокрыми глазами и отвёл взгляд сразу же, как посмотрел"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Out of their way относится к колючим кустам, а не к тому, что плащ мешает мальчику. Сохранить движение плаща в сторону от ветвей и мотив грязи.",
+            "id": "cloak-briars-relation",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "They caught at his cloak, and he held it up out of their way, because of the mud."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Они цеплялись за плащ, и он приподнял его, чтобы тот не мешал и не испачкался в грязи."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Образ замочной скважины утрачен в общем «щель раны». Это значимая деталь повторяющегося образа дома, дверей и запертой комнаты; сохранить конкретный образ формы раны.",
+            "id": "keyhole-wound-first",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "from the keyhole of the wound"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "из щели раны"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Повтор keyhole of the wound при извлечении осколка снова передан общим словом «щель», из-за чего разрывается мотив замочной скважины. Согласовать с предыдущим употреблением.",
+            "id": "keyhole-wound-second",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The keyhole of the wound had gone dark."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Щель раны потемнела."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Missing and catching and missing передаёт пропуски отдельных ударов, а «замирало» может подразумевать остановку сердца. Сохранить последовательность пропущенных ударов и восстановлений ритма, как в соседних абзацах.",
+            "id": "heartbeat-missed-beats",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "while his own went missing and catching and missing against it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в то время как его собственное то замирало, то подхватывало ритм, то снова замирало."
+            }
+          }
+        ]
+      },
+      "record_id": "99ec99e9ad4c436c9f9fcc2f4bb9de40",
+      "review_commit": "d95972ce4e48b8019f5b83d09b87589f6650b3db",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T14:54:05Z",
+      "reviewer_session_id": "chatops-shadow-012-review-937d75c3",
+      "sequence": 73,
+      "source_sha256": "ce63599ede45229cc29af5d4d7e349a247b2755b97b556fc01a13d5d2397dc0a",
+      "state_revision": "d419fc40d0f8077f6aa14f895fc30b5c47b9e93c8537bbb41d15b9b160602196",
+      "supersedes_record_id": "4967b3475b5e4fb0a28147f5add94c69",
+      "translation_sha256": "fbb675184b8f507b3d8fb7b9e8bdb999c07da5bb78d2ce1f4716f34ca83754a2",
+      "unit_id": "chapter-000012",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
