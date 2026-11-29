@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "request_id": "b204aa63c6234a7f8a11c93fc91a8827",
+  "book_slug": "where-the-shadow-leans",
+  "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+  "operation": "review-record",
+  "chapter": 15,
+  "session_id": "chatops-shadow-015-review-b5275f9e",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "bounded_context",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "count-echo",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Отсчёт в оранжерее и в разделе 12 начинается словом «один», а здесь «раз» ослабляет дословную перекличку воспоминания. Сохранить «один, и два, и три».",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "*one*, and *two*, and *three*",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "*раз*, и *два*, и *три*",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "count-seven",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«На семи» звучит как незавершённое обстоятельство; здесь именно момент счёта, не число предметов. Передать «На счёте „семь“», сохранив повтор из раздела 12.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "At seven a boy’s voice said",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "На семи голос мальчика спросил",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "cloak-attachment",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Через кольцо застёжки продета петля бечёвки, а не сама картонная бирка. Передать, что бирка привязана красной вощёной бечёвкой к кольцу.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "Tied through the ring of the clasp, on a loop of red waxed twine, there was a label.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Сквозь кольцо застёжки на петле из красной вощёной бечёвки была продета бирка.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "remedy-title-agreement",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Солнечное увядание — существительное среднего рода. В названии книги требуется согласование «от него»; одновременно исправить повтор названия в реплике.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "Of the Solar Blight, with the Remedies Known",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "О Солнечном увядании и известных средствах от неё",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "remedy-title-echo",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Повтор второй части названия книги содержит ту же ошибку согласования. Сохранить прерывистость реплики, но согласовать местоимение с Увяданием.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "With the Remedies Known.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "И известных средствах от неё.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "stitch-gives",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Подалось, как подаётся стежок» — калька; в сравнении ослабевает или расходится стежок, передавая внутренний надлом. Сохранить швейный образ, например «Что-то у него в груди не выдержало, как не выдерживает стежок».",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "Something gave in his chest, as a stitch gives.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Что-то подалось у него в груди, как подаётся стежок.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "coast-deadline-1",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "By the Coast — срок обещания: найти нечто к моменту прибытия на Побережье (см. раздел 12), а не обещание находиться на Побережье. Сохранить срок, важный для последующей реплики.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "He had promised him something that was not a fire, by the Coast.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Он пообещал ему кое-что, что не было огнём, на Побережье.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "coast-deadline-2",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Отдельное «К Побережью» не обозначает срок однозначно. Восстановить отсылку к обещанию найти нечто до прибытия на Побережье.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "I said I would find you something that was not a fire. By the Coast.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Я сказал, что найду для вас что-нибудь, что не будет огнём. К Побережью.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "taste-case",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Нарушено управление «чему он не знал названия». Естественно: «вкус чего-то, чему он не мог дать названия» либо «чего-то, названия чему он не знал» с соответствующей перестройкой.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "It tasted of nothing he had a name for.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Но это был вкус того, чему он не знал названия.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "prince-only-thing",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Субстантивированное «я единственное, чего» грамматически не согласовано с говорящим; сохранить шутку о двух исключениях, например «Похоже, я единственный в этой комнате, кого не коснётся огонь. Кроме вас».",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "I appear to be the one thing in this room the fire will not touch.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Похоже, я единственное, чего в этой комнате не коснётся огонь.",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "b34c538122e5b0a6f9583f9e6c4f009b7ed2b4cf630ca47187fcb95b737dde69",
+  "translation_sha256": "9483b22048422795480bab394998e74ff6f10fafd3c3b0a6ebee5daf293bb4a0",
+  "claim_sha256": "ba274c2ec4e9836176be55f35c8e37d8831b0a9e2644f4ca01b628bfa1e004c6"
+}
