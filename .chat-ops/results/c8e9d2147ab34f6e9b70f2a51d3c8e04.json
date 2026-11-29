@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "request_id": "c8e9d2147ab34f6e9b70f2a51d3c8e04",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "3b42e277021b6f3271bf6177a1b4b82c7a359dcf41f18fa828e22468ee21d8e5",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Third finger в контексте отсутствующей печатки означает безымянный палец, а не неопределённый третий. Сохранить согласованное решение раздела 13.",
+            "id": "bare-signet-finger",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the bare third finger beside them"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "голому третьему пальцу рядом с ними"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Had very little say означает, что от Его Высочества мало зависело решение, а не что у него было мало возможности высказаться. Сохранить шутливое оправдание.",
+            "id": "had-little-say",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "had very little say in the matter"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "имел весьма мало возможности высказаться по этому поводу"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В русском деепричастие «указывая» синтаксически может относиться к Ариану и не выделяет именно оставшиеся на ковре тени. Уточнить, что к камзолу по-прежнему направлены лишь несколько оставшихся теней.",
+            "id": "pointing-shadows",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "except the few that stayed on the rug, still pointing at the breast of Caleb’s coat"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "кроме нескольких, оставшихся на ковре, всё ещё указывая на грудь камзола Калеба"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«Без ничего на третьем пальце» нарушает естественное управление и повторяет неточность в обозначении безымянного пальца. Передать отсутствие кольца на безымянном пальце правой руки.",
+            "id": "ring-finger-recurrence",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with nothing on the third finger of his right hand"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "без ничего на третьем пальце правой руки"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Flake в контексте падающего пепла — отдельная частичка пепла, а не хлопок (волокно или звук). Естественно: «каждая пепельная снежинка» или «каждая крупинка пепла».",
+            "id": "ash-flake",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as each flake passed a crystal"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "каждый хлопок, пролетая мимо кристалла"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Sling здесь грузовое подъёмное приспособление, куда встаёт Пол с Калебом; «перевязь» обычно означает носимую через плечо ленту или повязку и искажает устройство. Выбрать единое «подъёмная люлька» или подходящий по конструкции грузовой подвес во всех упоминаниях этой сцены.",
+            "id": "lifting-sling",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a sling of white silk on a ring of silver"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "перевязь из белого шёлка на серебряном кольце"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "В финале признания «говорил ему, как вы» — незавершённая конструкция, затрудняющая понимание. Передать, что Пол сообщал о состоянии Калеба при каждом ударе колокола.",
+            "id": "walker-report",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Every bell of every night, I told him how you were."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "При каждом ударе колокола, каждую ночь я говорил ему, как вы."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Финальное counted one into it относится к появлению первого сердцебиения благодаря детскому счёту, а не к перемещению уже существовавшего сердца («отсчитал его туда»). Восстановить связь счёта с возникновением биения.",
+            "id": "shared-heart-count",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "until a boy of eight knelt in the roses and counted one into it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "пока восьмилетний мальчик не опустился на колени среди роз и не отсчитал его туда"
+            }
+          }
+        ]
+      },
+      "record_id": "c0c704bfe723456d9c4f4a1cefd9c721",
+      "review_commit": "3935bcefa2b8cd9f4f196eaac034605cddfc8945",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T13:23:21Z",
+      "reviewer_session_id": "chatops-shadow-019-review-d69e3a71",
+      "sequence": 63,
+      "source_sha256": "7275b93e584af095cc9721b1b6d6289b1d2648aa6912fd18f9a8b0a2cd7389bc",
+      "state_revision": "803d6645911929755f79bb1a69ed732e1624ec6b4285cc54872fe946682c6ec5",
+      "supersedes_record_id": null,
+      "translation_sha256": "847fe90a95e8afb5007754f7ace31def2079c7ff06e86f08ab360c0266b07470",
+      "unit_id": "chapter-000019",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
