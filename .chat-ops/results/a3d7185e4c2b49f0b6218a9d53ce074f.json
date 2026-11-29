@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "request_id": "a3d7185e4c2b49f0b6218a9d53ce074f",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "6fac98c46d6eddd6afef779b8ea505d8a11d642f6d748eed4730faa2969b7f6d",
+    "record": {
+      "correction_round": 4,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Восстановлена предметная деталь без добавления механизма запирания.",
+            "id": "door-bars-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "door-bars",
+              "record_id": "93857d8af423451fb435b59c832d2c57"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "by the door with the seven iron bars"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "у двери с семью железными перекладинами"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранена лишняя запятая.",
+            "id": "comma-before-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "comma-before",
+              "record_id": "93857d8af423451fb435b59c832d2c57"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Before we had left the Coast."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Прежде чем мы покинули Побережье."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлена синтаксическая связь и степень очистки.",
+            "id": "refining-syntax-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "refining-syntax",
+              "record_id": "93857d8af423451fb435b59c832d2c57"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "refined further than he had known Aether could be refined"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "очищенный до такой степени, о возможности которой он и не подозревал"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлена условность последствий, включая последующие глаголы.",
+            "id": "conditional-dawn-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "conditional-dawn",
+              "record_id": "93857d8af423451fb435b59c832d2c57"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and the Fault would go from this cruel white glare to a true noon from wall to wall"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и в Разломе вместо этого жестокого белого сияния настал бы настоящий полдень от стены до стены"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранена синтаксическая калька, сохранена ограниченность восприятия.",
+            "id": "remainder-syntax-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "remainder-syntax",
+              "record_id": "93857d8af423451fb435b59c832d2c57"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The rest of it was not anywhere that Caleb could see."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Оставшейся части Калеб нигде не видел."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлено естественное выражение сознательного невмешательства.",
+            "id": "tremor-ellipsis-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "tremor-ellipsis",
+              "record_id": "93857d8af423451fb435b59c832d2c57"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The shaking in it went on in his own hand too, and he let it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Дрожь его продолжалась и в собственной руке Калеба, и он не пытался её унять."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено акустическое движение, метафора голоса сохранена.",
+            "id": "river-voice-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "river-voice",
+              "record_id": "93857d8af423451fb435b59c832d2c57"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the river found its voice again in the middle of a word, and came pouring up the walls of the gorge."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "река вновь обрела голос на середине слова, и её шум хлынул вверх по стенам ущелья."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Передана манера произнесения и повтор из предыдущей сцены.",
+            "id": "weight-voice-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "weight-voice",
+              "record_id": "93857d8af423451fb435b59c832d2c57"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He said it as he had said *They were very bright*, quietly and without weight"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Произнёс это так, как говорил *они очень ярко горели*, тихо и без нажима"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранена калька, согласовано с последующим повтором.",
+            "id": "weight-voice-first-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "weight-voice-first",
+              "record_id": "93857d8af423451fb435b59c832d2c57"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He said it as he said everything, without weight, as if it were an item in a ledger"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он сказал это, как говорил всё, без нажима, словно это был пункт бухгалтерской книги"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Запятая внутри союза «прежде чем» лишняя.",
+            "id": "before-comma-blood",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "knew them, in the blood, before he knew them in his head."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "узнал их кровью прежде, чем узнал разумом."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Убрать лишнюю запятую внутри союза.",
+            "id": "before-comma-hands",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb’s hands went to it before he could stop them."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Руки Калеба потянулись к ней прежде, чем он успел их остановить."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Обособить деепричастие «вращаясь».",
+            "id": "sword-gerund",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with his sword spinning out of his hand"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как меч вращаясь вылетает у него из руки"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественная калька о человеческом теле; сохранить перемещение холода со спины на переднюю сторону тела: «теперь холод прошёл по всему телу спереди, а не по спине».",
+            "id": "front-cold",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "all down his front instead of his back"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "по всей его передней стороне вместо спины"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Незавершённое управление «не позволял ему» без действия; из контекста ясно, что Калеб не даёт золоту склониться к клинку. Восстановить действие.",
+            "id": "gold-let-it",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and he held himself upright and did not let it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "а он стоял прямо и не позволял ему."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Калька предлога «по темноте» не передаёт место и обстоятельства запоминания. «Он выучил учебник наизусть в темноте восточного крыла».",
+            "id": "primer-memory",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He had the primer by heart from the dark of the east wing"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он знал учебник наизусть по темноте восточного крыла"
+            }
+          }
+        ]
+      },
+      "record_id": "3595193dbbf54214bcb63609f79a9427",
+      "review_commit": "50aa58f4a36c758f19073ebadf696bd67498f30d",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T10:02:34Z",
+      "reviewer_session_id": "chatops-shadow-011-review-ef310d6b",
+      "sequence": 43,
+      "source_sha256": "f6ceb16a54ade85f3890e6313fcdefd8d6f8bc15ecc03dd1c8ad837e72b99a5f",
+      "state_revision": "bc9bebe23cc69a7ea28bb6e3bb11125fdc0d244af8848976a9d340a08d46acaf",
+      "supersedes_record_id": "93857d8af423451fb435b59c832d2c57",
+      "translation_sha256": "b6e01cc3253ef047649aa3ec2e3b210ca265aadb47615992515546891fd98e24",
+      "unit_id": "chapter-000011",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
