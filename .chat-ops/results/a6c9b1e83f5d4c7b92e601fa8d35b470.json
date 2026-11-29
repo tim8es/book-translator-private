@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "request_id": "a6c9b1e83f5d4c7b92e601fa8d35b470",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "facdf48df5a97eb71df18e186ce11c125c7ecdcac176dbfef2c3d9c57f03391e",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Устранено удвоение союза, метафора сохранена.",
+            "id": "checked-verified-dais",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "verified-dais",
+              "record_id": "7f08785e13bd4a9092d21eab6e318ca1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "it had no dais in it anywhere."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и в нём не было ничего от голоса с помоста."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлено отрицательное согласование и сохранена шутка.",
+            "id": "checked-empty-lining",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "empty-lining",
+              "record_id": "7f08785e13bd4a9092d21eab6e318ca1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Then it can hold nothing, like a decent lining, and I’ll know where it is."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "пусть в ней ничего не будет, как и положено приличной подкладке, а я буду знать, где это «ничего»."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Тепло флакона не приписывается внешнему источнику.",
+            "id": "checked-flask-warm",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "flask-warm",
+              "record_id": "7f08785e13bd4a9092d21eab6e318ca1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It had been warm all morning against his side, through the black sun and the wind of the deck."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Всё утро он оставался тёплым у его бока, несмотря на чёрное солнце и ветер на палубе."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранена калька, сохранено течение слёз.",
+            "id": "checked-tear-flow",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "tear-flow",
+              "record_id": "7f08785e13bd4a9092d21eab6e318ca1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "His eyes had filled and run over"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Глаза его наполнились слезами, и те потекли"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлен физический контакт.",
+            "id": "checked-leaned-against",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "leaned-against",
+              "record_id": "7f08785e13bd4a9092d21eab6e318ca1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb leaned back against his legs"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб откинулся назад, прислонившись к его ногам"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено состояние звена.",
+            "id": "checked-opened-link",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "opened-link",
+              "record_id": "7f08785e13bd4a9092d21eab6e318ca1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with one link at its end wrenched open"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с разогнутым звеном на конце"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправлена грамматическая связь; образ сохранён.",
+            "id": "checked-gold-through-frost",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "gold-through-frost",
+              "record_id": "7f08785e13bd4a9092d21eab6e318ca1"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "in white ferns that his gold came up through and lit"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "белыми папоротниками, сквозь которые проступало его золото, озаряя их"
+            }
+          }
+        ]
+      },
+      "record_id": "4f3ba4b67ca6456f88d59c000d08241a",
+      "review_commit": "0b78d906c44656c47e11205fec11b105444a2376",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T18:37:02Z",
+      "reviewer_session_id": "chatops-shadow-024-review-c671daa8",
+      "sequence": 98,
+      "source_sha256": "fe10554f59d90b0ed2c1f9ff00ea7e434590f757d56adb304ff1e1b2502d8086",
+      "state_revision": "8bfd3954217b71d2e72df643cd3f335fb3d08bbd645d45113be6bdcb9fcf1732",
+      "supersedes_record_id": "7f08785e13bd4a9092d21eab6e318ca1",
+      "translation_sha256": "113901d5d7a9c82b8de843af976a774820d71d35d513ada7224c5eb8362485ca",
+      "unit_id": "chapter-000024",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
