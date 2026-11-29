@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "request_id": "c3e21b90a6f44b318cb5d7e2025e9a16",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "89a3a2d7dc2da910537c91caad800b4efdaadb2abd9bcc8a20c8becdb0bd5f20",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "terminology",
+            "detail": "Унифицировать название грузового приспособления с решениями предыдущих глав; речь не о перевязи для руки.",
+            "id": "sling",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "once asleep in a sling of white silk"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "однажды спящим в перевязи из белого шёлка"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Системное расхождение: в разделах 22–23 используется «ликан», здесь 13 форм «ликантроп». Восстановить единое название народа во всём разделе.",
+            "id": "lycans",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "forty lycans in Conti black"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "сорок ликантропов в чёрном цвете Конти"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Системное расхождение с разделами 22–23, где используются склоняемые формы «фей/фея/феи». Унифицировать четыре появления «фейри» в разделе.",
+            "id": "fae",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the fae had pitched nothing"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "фейри ничего не поставили"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Хильд — женщина, что прямо подтверждается последующими репликами и повествованием; исправить мужскую форму имени в творительном падеже.",
+            "id": "hild-gender",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "by Master Hild of the Holds"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "мастером Хильдом из Твердынь"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В описании кристалла burns означает, что свет горит, а не обязательно обжигает; именно неподвижность противопоставляется движению света нового камня.",
+            "id": "light-burn",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The light of a crystal stands still in the stone and burns."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Свет кристалла неподвижен в камне и жжёт."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Речь о судах, перевозивших половину обычного груза, а не о собственном весе судов. Сохранить причинную связь с прежним сюжетным раскрытием.",
+            "id": "half-weight",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the half-weight ships had sent Andrew down a cellar stair"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "суда с половинным весом привели Эндрю вниз по лестнице в погреб"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Юридический срок и повторяющийся мотив season должны быть переданы согласованно. «В пределах одного времени года» звучит как календарное ограничение, а не установленный срок.",
+            "id": "season",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "before witnesses of the Holds, within the season."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в присутствии свидетелей Твердынь, в пределах одного времени года."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Метафора официального голоса с помоста заменена громоздким буквальным определением. Согласовать с аналогичными местами раздела 23.",
+            "id": "dais",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "it had no dais in it anywhere."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "нигде в нём не было возвышения для трона."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Second finger в последовательности счёта от указательного — средний палец; в разделе 23 этот повтор уже переведён как «средний».",
+            "id": "glove",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "could not get the second finger in"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "не смогла вдеть в неё второй палец"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Здесь Хильд раскрыла доверенную информацию, проявила неосмотрительность, а не нескромность.",
+            "id": "indiscreet",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Master Hild has been indiscreet."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Мастер Хильд проявила нескромность."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Повтор мотива синхронизированного сердцебиения: kept time передавать через ритм, не буквальное время.",
+            "id": "heart-rhythm",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "whose fire had kept time under Arian’s ribs for twenty years"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "чей огонь отбивал время под рёбрами Ариана двадцать лет"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Продолжается счёт благодарностей; «Это одно» неидиоматично. Воспроизвести конструкцию счёта из прежних реплик, например «Это раз».",
+            "id": "thanks-count",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“That is one.”"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Это одно."
+            }
+          }
+        ]
+      },
+      "record_id": "6681a9a379f54739aa11a79189079fea",
+      "review_commit": "3fd47c9675a7ab22cd567da37c856eb167eb63cd",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T13:44:04Z",
+      "reviewer_session_id": "chatops-shadow-024-review-b6d50ce7",
+      "sequence": 68,
+      "source_sha256": "fe10554f59d90b0ed2c1f9ff00ea7e434590f757d56adb304ff1e1b2502d8086",
+      "state_revision": "926d2b9c8727172097c30e8195c8305d30f17b4d28f531636dacd11282139b5f",
+      "supersedes_record_id": null,
+      "translation_sha256": "1a5587555b3d07afad312b71c35bead8bfcd0cbc3a3dbb2c218bd846627e03c0",
+      "unit_id": "chapter-000024",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
