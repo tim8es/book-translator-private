@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "request_id": "c678b0b1ac754a38a3650e15cd6a7e21",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "09e4370630e734f7cb83b4eeba2f829a5fc011b418fa8561ac4e33f4ca27b174",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Родительный падеж исправлен, но запятая оставляет атрибуцию синтаксически подвешенной; связать имя автора с названием издания или предисловием, не меняя атрибуцию.",
+            "id": "recheck-epigraph-credit",
+            "resolved": false,
+            "resolves": {
+              "finding_id": "epigraph-credit",
+              "record_id": "76054129eac24277a1ffbe8b7db31596"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "by Aurèle Vasseur, historian to the Court of Lys"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ко второму изданию *«Истории Долгого затмения»*, Ореля Вассера, историка при Дворе Лиса"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Название грузовой люльки унифицировано; второе упоминание также исправлено.",
+            "id": "recheck-sling",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "sling",
+              "record_id": "76054129eac24277a1ffbe8b7db31596"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the shadow that had gone up the vent after a sling"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "тень, устремившаяся в жерло вслед за подъёмной люлькой"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено значение благополучия и повтор, существенный для диалога.",
+            "id": "recheck-mother-well",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "mother-well",
+              "record_id": "76054129eac24277a1ffbe8b7db31596"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "She’s well. Truly."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Она здорова. В самом деле."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Реплика отца возвращена в согласованной форме.",
+            "id": "recheck-season-echo",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "season-echo",
+              "record_id": "76054129eac24277a1ffbe8b7db31596"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Let me have a season."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Дайте мне сезон."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Сохранено значение русского слова Teplo и мотив тепла.",
+            "id": "recheck-teplo",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "teplo",
+              "record_id": "76054129eac24277a1ffbe8b7db31596"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“Warm.” She wiped her hands on her apron."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Тепло. — Она вытерла руки о передник."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Реплика и ответ Весны восстановили шутку.",
+            "id": "recheck-make-face",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "make-face",
+              "record_id": "76054129eac24277a1ffbe8b7db31596"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“I never made a face,” Mirek protested, from the door."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Я никогда не строил гримас, — возразил Мирек от двери."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Название народа согласовано с предыдущими разделами; синтаксический дефект той же фразы выделен отдельно.",
+            "id": "recheck-lycan",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "lycan",
+              "record_id": "76054129eac24277a1ffbe8b7db31596"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with a lycan in a brown coat in them"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с ликаном в коричневом пальто в дверном проёме"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено значение посадок роз.",
+            "id": "recheck-rose-beds",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "rose-beds",
+              "record_id": "76054129eac24277a1ffbe8b7db31596"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "between the rose beds"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "между клумбами с розами"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено первое лицо в указанном предложении.",
+            "id": "recheck-author-note-agency",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "author-note-agency",
+              "record_id": "76054129eac24277a1ffbe8b7db31596"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I also accepted all the tracked changes without reviewing them"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ещё я принял все отслеживаемые правки, не просматривая их"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Согласовать повтор season с установленным «сезон» в реплике отцу; это тот же срок ожидания, а не буквальное «время года». Аналогично в абзаце о ежедневном ожидании Ариана.",
+            "id": "season-duration",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I have been waiting a season for you to come and be told so."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я целое время года ждал, когда вы придёте, чтобы я вам это сказал."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Нарушено управление «которой не переступал»; передать ширину промежутка и то, что никто его не пересёк.",
+            "id": "bench-distance",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a hand’s breadth of warm stone between each of them and the next, which nobody crossed"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "между каждым из них и следующим оставалась ладонь тёплого камня, которой никто не переступал"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неверное управление: «цвет, названия которого Калеб не знал» или «цвет, для которого у Калеба не было слова».",
+            "id": "colour-case",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a colour Caleb had no word for"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в цвет, которому Калеб не знал названия"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Калька «поднялись ... в снег»; передать подъём по заснеженному холму или по снегу, сохранив повтор снега.",
+            "id": "snow-ascent",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "you went up a hill in the snow with your boots full of it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "поднялись по холму в снег, со снегом в сапогах"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Ладонь принадлежит руке, а не пальцам; сохранить начальное движение пальцев, затем поворот руки ладонью вверх.",
+            "id": "hand-turn",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Arian’s fingers moved on his palm. They turned over, slowly, and lay palm up in the gold"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Пальцы Ариана шевельнулись на его ладони. Они медленно перевернулись и легли ладонью вверх в золоте"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Придаточное ошибочно относится к большому пальцу; сторожит дверь ликан, видимый издалека маленьким.",
+            "id": "door-keeper",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with a lycan in a brown coat in them no bigger than a thumb at that distance, keeping the door"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с ликаном в коричневом пальто в дверном проёме, с такого расстояния не больше большого пальца, который сторожил дверь"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Незавершённая конструкция «ближайшей из морского народа»; восстановить обозначение представительницы народа и согласование.",
+            "id": "merfolk-reference",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "to the nearest of the merfolk, who was young and had a shell threaded in her hair"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ближайшей из морского народа, молодой, с раковиной, вплетённой в волосы"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Автор сообщает, что самостоятельно вернулся к прежним главам и исправил их; безличный оборот убирает его действие и связь с постоянной переработкой текста.",
+            "id": "author-revision-agency",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I've already gone back and updated older chapters to fix minor changes"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "В более ранних главах уже появились небольшие исправления"
+            }
+          }
+        ]
+      },
+      "record_id": "b116940771cd4138aabd2b8da6b33e84",
+      "review_commit": "a3a36f05a72fa279195fecf081cfde0397b60224",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T14:18:21Z",
+      "reviewer_session_id": "chatops-shadow-025-review-e7b8210a",
+      "sequence": 70,
+      "source_sha256": "73cc87b5f9096da5fa7d03eee86fa9ad9c3c64a1184d020edd981f93b83d37d0",
+      "state_revision": "fb8f5c3a71ea8387b0c939a0885b8be466355b8b3fd9728e1ded0b60c8f2dff0",
+      "supersedes_record_id": "76054129eac24277a1ffbe8b7db31596",
+      "translation_sha256": "9ae642a607ec1b4d207d8c698b47eb5b32b90cff309aa9c0d02932d7f8d3d87b",
+      "unit_id": "chapter-000025",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
