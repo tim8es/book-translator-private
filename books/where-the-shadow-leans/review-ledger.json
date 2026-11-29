@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 85,
+  "next_sequence": 86,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -22029,6 +22029,206 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "6b57d0e4a23e4fc6b0d9bfe36a7b11c8",
+      "sequence": 85,
+      "unit_id": "chapter-000016",
+      "outcome": "PASS",
+      "source_sha256": "1f83a306495df53659d8c685c79ce953865b4a5b8b8ab916964d1e737cc49029",
+      "translation_sha256": "0055edda6c4584b2ec9e506683dc5d1407b192a0efefd587bfec2334eddd525d",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-016-review-7c601c38",
+      "reviewed_at": "2026-11-29T17:26:50Z",
+      "state_revision": "4c2c0bd9f5426d00b11baca9badeadaa42318749349197a25c63b863c0f1cfdf",
+      "review_commit": "a8065fedc2caadfa1111842a418948341b14d187",
+      "correction_round": 3,
+      "supersedes_record_id": "846c920eb5414e88b57126f8943be701",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-betrothal",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Обручение передано естественной нейтральной конструкцией.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "When somebody’s promised into a house from outside",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Когда кого-нибудь со стороны обручают с кем-то из дома",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "846c920eb5414e88b57126f8943be701",
+              "finding_id": "betrothal"
+            }
+          },
+          {
+            "id": "recheck-elliptical-question",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сохранён короткий вопрос к незаконченной реплике.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Don’t what?",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Чего не делает?",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "846c920eb5414e88b57126f8943be701",
+              "finding_id": "elliptical-question"
+            }
+          },
+          {
+            "id": "recheck-coat-breast",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Положение кольца в одежде передано однозначно.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He stitched it into the breast of the new coat",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он вшил кольцо в нагрудную часть нового камзола",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "846c920eb5414e88b57126f8943be701",
+              "finding_id": "coat-breast"
+            }
+          },
+          {
+            "id": "recheck-light-takes",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлено противопоставление способов восприятия света.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "where it took him all at once",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "тогда как Калеба он охватывал целиком и сразу",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "846c920eb5414e88b57126f8943be701",
+              "finding_id": "light-takes"
+            }
+          },
+          {
+            "id": "recheck-captor-crown",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Обладатель короны теперь однозначно тот, кто удерживает пленника.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Nobody holds a man and lets him pay for their crown.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Никто не держит человека в плену и не позволяет ему заплатить за корону того, кто его держит.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "846c920eb5414e88b57126f8943be701",
+              "finding_id": "captor-crown"
+            }
+          },
+          {
+            "id": "recheck-hand-breadth",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Расстояние передано без нарушения управления.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a hand’s breadth from her white-gloved palm",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "на ширину ладони от её руки в белой перчатке",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "846c920eb5414e88b57126f8943be701",
+              "finding_id": "hand-breadth"
+            }
+          },
+          {
+            "id": "recheck-hands-position",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлено неизменное положение рук.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Caleb held his hands where they were in the air",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Калеб держал руки там, где они были, в воздухе",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "846c920eb5414e88b57126f8943be701",
+              "finding_id": "hands-position"
+            }
+          },
+          {
+            "id": "recheck-played-card",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сравнение сохраняет уверенность игрока в сыгранной карте.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a card he would have sworn had already been played",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "карту, которую, как он мог бы поклясться, уже сыграли",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "846c920eb5414e88b57126f8943be701",
+              "finding_id": "played-card"
+            }
+          },
+          {
+            "id": "recheck-loose-echo",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлена метафора освобождения от обязательств без разъяснения подтекста.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "what else it would loose",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "какие ещё узы это развяжет",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "846c920eb5414e88b57126f8943be701",
+              "finding_id": "loose-echo"
+            }
           }
         ]
       }
