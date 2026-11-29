@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 62,
+  "next_sequence": 63,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -17102,6 +17102,187 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "7912da8253d94bd5b22265b3f85e4afb",
+      "sequence": 62,
+      "unit_id": "chapter-000014",
+      "outcome": "PASS",
+      "source_sha256": "fab1b0394397b2aff13edad1a4faad4f9dfa01ab8b940a2cb0fb0c9c5803321a",
+      "translation_sha256": "2bbe298e6f38250f550cae746677ddb2080c18f119aa85c266998c36323770cf",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-014-review-aac4baf0",
+      "reviewed_at": "2026-11-29T13:22:06Z",
+      "state_revision": "ab1b0fdce085bf164fec65d61d2e40c69c6ba15ab03e439d22c2d09873afb5a0",
+      "review_commit": "488bf4e8e401c1ae457dc704f5d2bbe868b94967",
+      "correction_round": 3,
+      "supersedes_record_id": "28bea2e6d50f498aa938f9e77320d649",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-valleys-distance",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлено постепенное удаление долин внизу при подъёме.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the valleys fell a little further away beneath the carriage window",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "долины оставались чуть дальше внизу, под окном кареты",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "28bea2e6d50f498aa938f9e77320d649",
+              "finding_id": "valleys-distance"
+            }
+          },
+          {
+            "id": "recheck-voice-scowl",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сохранён контраст эмоционального срыва и внешней суровости.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Her voice cracked on the last word and she mended it by scowling",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Голос её сорвался на последнем слове, и она прикрыла это хмурым взглядом.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "28bea2e6d50f498aa938f9e77320d649",
+              "finding_id": "voice-scowl"
+            }
+          },
+          {
+            "id": "recheck-seal-ring",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Различены оттиск и удостоверяющая его печатка; юридическая логика сцены не нарушена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "what a seal was worth with no ring behind it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "чего стоит печать без печатки, которой её поставили",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "28bea2e6d50f498aa938f9e77320d649",
+              "finding_id": "seal-ring"
+            }
+          },
+          {
+            "id": "recheck-nephew-across",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлена естественная пространственная связь.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "he looked across the room at his nephew",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "он посмотрел на племянника в другом конце комнаты",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "28bea2e6d50f498aa938f9e77320d649",
+              "finding_id": "nephew-across"
+            }
+          },
+          {
+            "id": "recheck-uncross-legs",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Положение ног и действие переданы без кальки.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He uncrossed his legs and set both feet on the floor.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он опустил закинутую ногу и поставил обе ступни на пол.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "28bea2e6d50f498aa938f9e77320d649",
+              "finding_id": "uncross-legs"
+            }
+          },
+          {
+            "id": "recheck-notice-time",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "В контексте правильно передано время, полученное для сокрытия следов.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Two days’ warning.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Два дня форы.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "28bea2e6d50f498aa938f9e77320d649",
+              "finding_id": "notice-time"
+            }
+          },
+          {
+            "id": "recheck-circlet-owner",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Устранена необоснованная конкретизация владельца венца; жест возврата сохранён.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "taken the circlet off his head and given it back",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "снял венец с головы, отдал его обратно",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "28bea2e6d50f498aa938f9e77320d649",
+              "finding_id": "circlet-owner"
+            }
+          },
+          {
+            "id": "recheck-ring-deference",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Сохранено почтение к кольцу как знаку статуса.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "stood back against the wall for the ring on his hand",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "отступил к стене из почтения к кольцу на его руке",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "28bea2e6d50f498aa938f9e77320d649",
+              "finding_id": "ring-deference"
+            }
           }
         ]
       }
