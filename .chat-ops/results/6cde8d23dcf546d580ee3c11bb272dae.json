@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "request_id": "6cde8d23dcf546d580ee3c11bb272dae",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "05c5b76a8ee81d3fcb2c4ea7ef479a9ccd6ad767e24d42fab8ea82f6970e0f4d",
+    "record": {
+      "correction_round": 3,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Устранено дублирование, возраст и шутка сохранены.",
+            "id": "recheck-panel-syntax",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "panel-syntax",
+              "record_id": "cba9a10fd6e64dc899137a712a3309c4"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "behind a panel that his nurse had told him at six was where the mice kept their parliament"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "за панелью: когда ему было шесть лет, нянька сказала, что там у мышей парламент"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Согласование и длительность восстановлены.",
+            "id": "recheck-ring-syntax",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ring-syntax",
+              "record_id": "cba9a10fd6e64dc899137a712a3309c4"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as it had every day for four weeks"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как делал каждый день в течение четырёх недель"
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Сравнение восстановлено в исходном месте.",
+            "id": "recheck-river-image",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "river-image",
+              "record_id": "cba9a10fd6e64dc899137a712a3309c4"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as the weed in a river lies out along the current"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как вытягиваются по течению речные водоросли"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Смысл записей Корентена подтверждён разделом 14.",
+            "id": "recheck-courier-times",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "courier-times",
+              "record_id": "cba9a10fd6e64dc899137a712a3309c4"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "until a fae’s bells were laid out on a desk on the Coast"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "пока на письменном столе на Побережье не разложили записи фея с отметками ударов колокола"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Точное количество восстановлено.",
+            "id": "recheck-two-dozen",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "two-dozen",
+              "record_id": "cba9a10fd6e64dc899137a712a3309c4"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the two dozen burnt hands"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "две дюжины выжженных отпечатков рук"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Неподтверждённые цвета устранены.",
+            "id": "recheck-ink-colours",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ink-colours",
+              "record_id": "cba9a10fd6e64dc899137a712a3309c4"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "in Enzo’s hand, in more than one ink"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "написанный рукой Энцо разными чернилами"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Речь о погребении после казни под новыми рядами лоз, не о работе. Подтверждение в разделе 24: новые ряды уже выкопаны, консильери говорит, что лозы примут его. Сохранить сдержанное косвенное выражение: «Я спрошу консильери, позволит ли он тебе лечь под новыми рядами лоз».",
+            "id": "burial-rows",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I will ask the Consigliere whether he will let you go under the new rows."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я спрошу консильери, позволит ли он тебе поработать на новых рядах лоз."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Bell здесь обозначает промежуток времени между ударами, не длительность самого звука. Это подтверждает хронология раздела 14. Передать четверть промежутка между ударами.",
+            "id": "bell-interval",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "You have been Queen for a quarter of a bell."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ты Королева четверть удара колокола."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Граница между придаточным причины и следующим действием Калеба не выражена синтаксически. Завершить предложение после «не ответил» и начать следующее с действия Калеба.",
+            "id": "door-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "because no answer had come through that door to anybody since the morning his father walked off the throne, and opened it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "потому что с того утра, когда отец сошёл с трона, из-за той двери никто никому не ответил, открыл её"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Ветер не донёс слова до наблюдателя; не означает, что слова остались у матери. Передать «слова, которых ветер не донёс».",
+            "id": "wind-words",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "spoken into them words the wind did not carry"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "произнесла в них слова, которых ветер не унёс"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Lay a fire — приготовить растопку и топливо, а не зажечь огонь. Восстановить образ приготовления очага.",
+            "id": "lay-fire",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as faithfully as a maid lays a fire"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с той же неизменностью, с какой служанка разжигает огонь"
+            }
+          }
+        ]
+      },
+      "record_id": "b3687913ee1546a39da943eda45bb58e",
+      "review_commit": "0cc464d4f22fb3d2c0051a831c139e7162694eb7",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T19:30:22Z",
+      "reviewer_session_id": "chatops-shadow-023-review-f54b49ac",
+      "sequence": 100,
+      "source_sha256": "c82971f772d220f35c35d253e04a81fd35b00fa6160c8f15768130928890c465",
+      "state_revision": "7e4b9aa29509260251ac7ac2ea053fd9e64eedc1dafc8aa8c33781b8273c060d",
+      "supersedes_record_id": "cba9a10fd6e64dc899137a712a3309c4",
+      "translation_sha256": "d976fea9af60d2f6666d33b0ca8233e250b377f1278722487cbc01e1c2f6ca7a",
+      "unit_id": "chapter-000023",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
