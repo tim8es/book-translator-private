@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "request_id": "a12d9e2f6c154bd7b79372f8d041e58c",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "70138ee3ea365ba4f2a39cbfcf478d9ebad1c6345d36c8e112880874b5b275ba",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Возраст относится к Калебу, а не к няне; необходимо устранить двусмысленность.",
+            "id": "nurse-age",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "his nurse had told him at six"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "о которой нянька в шесть лет сказала ему"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Мать оставила углубление на покрывале, а не примяла уже существующую впадину. Уточнить образ.",
+            "id": "hollow",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "where it kept the long hollow his mother had worn into it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "где сохранилась длинная впадина, которую примяла мать"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Продолжить решение предыдущих глав: third finger в контексте кольца — безымянный палец. Исправить также повтор в строке 297.",
+            "id": "ring-finger",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "his thumb crossed to the third finger"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "большой палец прошёл к третьему пальцу"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Эвфемизм слёз передан как буквальное попадание постороннего предмета в глаза. Сохранить сдержанную эмоциональность.",
+            "id": "eyes",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and something had got into his eyes, which was absurd"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и что-то попало ему в глаза, что было нелепо"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В первой фразе keep означает сохранять силу, существовать, а не ждать; во второй — сохраняться ещё день.",
+            "id": "treaty",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The Accord has kept a thousand years. It will keep a day."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Соглашение ждало тысячу лет. Подождёт день."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Причастный оборот повисает без согласования, образ вращающегося текста на панели яхты теряется; перестроить предложение.",
+            "id": "handwriting",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "in the long florid hand Caleb had last read turning in slow gilded circles on the panel of a yacht."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "исписанному длинным витиеватым почерком, который Калеб в последний раз читал, поворачивавшийся медленными позолоченными кругами на панели яхты."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественное сочетание притяжательных местоимений; сохранить мотив одинаковых глаз матери и сына.",
+            "id": "mother-eyes",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "His mother held his look a long moment, with his own eyes"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Мать долго выдерживала его взгляд собственными его глазами"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Калькированная конструкция в эмоционально значимой реплике; передать естественной русской конструкцией без изменения содержания просьбы.",
+            "id": "plea",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Let it be you who takes my life. It must be no other."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Пусть это будешь ты, кто отнимет мою жизнь. Никто другой."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Keeping his time — повторяющийся мотив синхронного сердцебиения; заменить буквальное «отбивающее его время» на согласованное выражение о ритме.",
+            "id": "heartbeat",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He could feel the other heart, close enough to touch, keeping his time."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он чувствовал другое сердце, так близко, что можно было коснуться, отбивающее его время."
+            }
+          }
+        ]
+      },
+      "record_id": "f0cc42e8fb7f4bf784c885e396f7879c",
+      "review_commit": "a1a35447e97c2ba2bdcb02b5e1fd137d36da277c",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T13:40:55Z",
+      "reviewer_session_id": "chatops-shadow-023-review-ed4a1096",
+      "sequence": 67,
+      "source_sha256": "c82971f772d220f35c35d253e04a81fd35b00fa6160c8f15768130928890c465",
+      "state_revision": "926d2b9c8727172097c30e8195c8305d30f17b4d28f531636dacd11282139b5f",
+      "supersedes_record_id": null,
+      "translation_sha256": "c8865a5cd280d120c50327e8cab3fb8dc71a9436977fbc7c74796be77feab11e",
+      "unit_id": "chapter-000023",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
