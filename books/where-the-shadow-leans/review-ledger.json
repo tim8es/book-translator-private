@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 90,
+  "next_sequence": 91,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -23426,6 +23426,369 @@
               "record_id": "8d9452310ba1465fa8c31b0d20c51be6",
               "finding_id": "breath-indignation"
             }
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "d8fc207571ab4f4b81a5e93bdc212a6e",
+      "sequence": 90,
+      "unit_id": "chapter-000022",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "28c1071d1fd9e9b5d5123a1bf88d1273ad1ae259902c8969fe617cf5896aec41",
+      "translation_sha256": "7bffea6519af447ec76d2a3d6d374937c5f0e7c65b26e780753a51e50c394474",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-022-review-c84bfa71",
+      "reviewed_at": "2026-11-29T17:43:01Z",
+      "state_revision": "048e39ee4d556e9c6de595ebf6bdf54a45e12b66db89e9d459b40a4d425b11ca",
+      "review_commit": "49dae4a23383f9e3444b361d6dfd6ab051bdbddb",
+      "correction_round": 2,
+      "supersedes_record_id": "b39ce472c9df434294d8f9757599b004",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-kneeling-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Грамматическая конструкция восстановлена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "to make kneeling feel like a privilege",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "чтобы преклонение колен казалось привилегией",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b39ce472c9df434294d8f9757599b004",
+              "finding_id": "kneeling-syntax"
+            }
+          },
+          {
+            "id": "recheck-treasury-dose",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Предмет явно назван; отдельное нарушение согласования отмечено ниже.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He had taken the Treasury’s own that morning.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "порошок, очищенный в самом Казначействе",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b39ce472c9df434294d8f9757599b004",
+              "finding_id": "treasury-dose"
+            }
+          },
+          {
+            "id": "recheck-financial-quarter",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Финансовый отчётный период передан верно.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the voice for the returns of a quarter that has gone badly wrong.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "ведомости за квартал, в котором всё пошло наперекосяк",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b39ce472c9df434294d8f9757599b004",
+              "finding_id": "financial-quarter"
+            }
+          },
+          {
+            "id": "recheck-laboratory-door",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Направление выноса исправлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "nobody will carry the twenty out of my door",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "никто не вынесет эти двадцать через мою дверь",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b39ce472c9df434294d8f9757599b004",
+              "finding_id": "laboratory-door"
+            }
+          },
+          {
+            "id": "recheck-sling-recurrence",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Обозначение люльки восстановлено; второй случай согласован.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "from a sling of white silk going up past a lit doorway",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "из подъёмной люльки из белого шёлка",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b39ce472c9df434294d8f9757599b004",
+              "finding_id": "sling-recurrence"
+            }
+          },
+          {
+            "id": "recheck-signet-finger",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Оба обозначения пальца согласованы.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the third finger, bare.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "безымянный палец, голый",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b39ce472c9df434294d8f9757599b004",
+              "finding_id": "signet-finger"
+            }
+          },
+          {
+            "id": "recheck-drafts-recurrence",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "В обоих местах сохраняется термин платёжного поручения.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I paid it in seven drafts.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я заплатил семью платёжными поручениями",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b39ce472c9df434294d8f9757599b004",
+              "finding_id": "drafts-recurrence"
+            }
+          },
+          {
+            "id": "recheck-willing-cipher",
+            "category": "terminology",
+            "severity": "major",
+            "detail": "Шифр и значение сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "“Willing,” said Caleb.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "WILLING — согласен по своей воле",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b39ce472c9df434294d8f9757599b004",
+              "finding_id": "willing-cipher"
+            }
+          },
+          {
+            "id": "recheck-eyes-stinging",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Эмоциональная реакция передана завершённой конструкцией.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "his own eyes stung, and he let them.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "у самого Калеба защипало глаза, и он не стал сдерживать слёзы",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b39ce472c9df434294d8f9757599b004",
+              "finding_id": "eyes-stinging"
+            }
+          },
+          {
+            "id": "recheck-weather-neutral",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Нейтральное значение weather восстановлено; отдельное управление проверено ниже.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "weather he has heard of all his life and never stood out in",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "навстречу погоде, о которой слышал всю жизнь",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b39ce472c9df434294d8f9757599b004",
+              "finding_id": "weather-neutral"
+            }
+          },
+          {
+            "id": "dose-agreement",
+            "category": "style",
+            "severity": "minor",
+            "detail": "После уточнения референта «порошок» местоимение осталось среднего рода; исправить согласование.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "It lay on his skin in a fine gilt glaze from the throat to the brow",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Оно лежало на коже тонкой золотой глазурью от горла до лба",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "thalassan-name",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Топоним Таласса и прилагательное таласский в других разделах; восстановить согласованное название.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the Thalassan envoy",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "фалассанский посланник",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "coin-pitch",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Речь о повышении тона звучания, а не движении монеты. Уточнить субъект подъёма.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "The coin went up half a note and held there",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Монета поднялась на полтона и удержала ноту",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "shipment-weight",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Определение грамматически оторвано от ящиков; явно отнести превышение веса к ним.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "twelve crates of refinery machinery to the Kessel Pass, which weighed rather more than machinery does",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "на перевал Кессель, весивших несколько больше, чем весит такое оборудование",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "columns-agreement",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправить согласование конструкции, сохранить последовательность и исходную временную отсылку.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Column after column of light, that had stood on that floor as straight as the trunks of a beech wood since before the Solar House had a name, bowed outward from the middle of the hall",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Столб за столбом, стоявшие на этом полу прямо, словно стволы буковой рощи, с тех пор, когда у Солнечного дома ещё не было имени, медленно отогнулись наружу от середины зала",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "dozens",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Две дюжины — двадцать четыре, а не двадцать.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "as it had come up into the oak of his table two dozen times",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "как два десятка раз поднимался в дуб его стола",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "guard-direction",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Гвардейцы отошли от стен навстречу происходящему, а не отступили; сохранить отсутствие указанной дальнейшей траектории.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the Guard along the walls had come off the walls with their halberds levelled",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Гвардия вдоль стен отступила от стен с выставленными алебардами",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "palm-hold",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Незавершённое управление: рука удерживала Эндрю за горло; сохранить уже известный контекст.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "black across the palm where it had held",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "чёрной поперёк ладони там, где она держала",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "weather-case",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправить падеж объекта «испытать», сохранив нейтральный образ погоды.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "weather he has heard of all his life and never stood out in",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "погоде, о которой слышал всю жизнь, но которой ни разу не довелось испытать на себе",
+              "occurrence": 0
+            },
+            "resolves": null
           }
         ]
       }
