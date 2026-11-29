@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "request_id": "7b26ee7b355f4ac982c49e860fb2af32",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "f1d4c6f9ce4a94c39b728d794c689159f0b334bbf215eb9dcc880d6cfde5c296",
+    "record": {
+      "correction_round": 4,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Согласовано с единственным субъектом «кто-то»; английское them здесь имеет единственный неопределённый референт.",
+            "id": "builder-pronoun-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "builder-pronoun",
+              "record_id": "e125aaefa8494c25902d7742ffb87103"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and the city had come out to meet them tier by tier"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и город вышел ему навстречу, ярус за ярусом"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлен объект хранения, сохранена двуязычная формула шифра и неопределённость до получения ответа.",
+            "id": "keep-paper-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "keep-paper",
+              "record_id": "e125aaefa8494c25902d7742ffb87103"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He had written NOT YET in the east wing to keep until he knew whether it was true"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он написал в восточном крыле NOT YET — ПОКА НЕТ, чтобы сохранить эти слова, пока не узнает, правда ли это"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено сравнение с заявленным весом, существенное для свидетельства о грузе.",
+            "id": "declared-weight-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "declared-weight",
+              "record_id": "e125aaefa8494c25902d7742ffb87103"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Weight found somewhat greater than declared."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Фактический вес несколько выше заявленного."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Референт лица теперь однозначен; ощущение отчуждения и повтор глагола в следующем предложении сохранены.",
+            "id": "face-reference-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "face-reference",
+              "record_id": "e125aaefa8494c25902d7742ffb87103"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb did not know what was in it. He could not feel it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб не знал, что отразилось у него на лице. Он не чувствовал своего лица."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Убрана запятая между обстоятельством и сказуемым, содержание и три условия этикета сохранены.",
+            "id": "company-comma-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "company-comma",
+              "record_id": "e125aaefa8494c25902d7742ffb87103"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "which a prince of the Solar House did not do on stairs, in company, before breakfast"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "до завтрака не делал"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранены непрерывность ощущения и временное значение since the nursery.",
+            "id": "nursery-time-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "nursery-time",
+              "record_id": "e125aaefa8494c25902d7742ffb87103"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "every waking hour since the nursery"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "каждый час бодрствования с самого раннего детства"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранён физический и эмоциональный образ исчезнувшей тьмы, устранена калька.",
+            "id": "nothing-behind-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "nothing-behind",
+              "record_id": "e125aaefa8494c25902d7742ffb87103"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with nothing at his back, to take the ring off his hand"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с пустотой за спиной"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Творительный падеж согласован с предикативной конструкцией находки; материал и способ упаковки сохранены.",
+            "id": "wrapped-case-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "wrapped-case",
+              "record_id": "e125aaefa8494c25902d7742ffb87103"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "wrapped in a scrap of flannel and tied with kitchen string"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "завёрнутым в обрывок фланели и перевязанным кухонной бечёвкой"
+            }
+          }
+        ]
+      },
+      "record_id": "c396fbc7193e40d891396fc95053b180",
+      "review_commit": "8cbae8518e7df19bb3671fd891933090dadea2ee",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T10:35:44Z",
+      "reviewer_session_id": "chatops-shadow-review-a613e0ed72c5",
+      "sequence": 46,
+      "source_sha256": "89e8721b2017d07e5557eade5a7ad9092999b0086b8b5c209e1c23d23cdf8a96",
+      "state_revision": "1de76dc1d75b07c823700993f2b29ec39239da01417957051e78cc6f76a34940",
+      "supersedes_record_id": "e125aaefa8494c25902d7742ffb87103",
+      "translation_sha256": "98d0ad623973dbe2440b6daf66302a346ac735515accf0253acdbe760a838e56",
+      "unit_id": "chapter-000010",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
