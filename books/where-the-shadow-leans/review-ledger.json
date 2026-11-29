@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 87,
+  "next_sequence": 88,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -22410,6 +22410,334 @@
               "record_id": "2c408d9f8c6746b8be5f184c87a209a3",
               "finding_id": "auction-bidding"
             }
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "8d9452310ba1465fa8c31b0d20c51be6",
+      "sequence": 87,
+      "unit_id": "chapter-000025",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "73cc87b5f9096da5fa7d03eee86fa9ad9c3c64a1184d020edd981f93b83d37d0",
+      "translation_sha256": "285760d07beed71859ddf813d84105fa3073adee002692e404df110b902eccb5",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-025-review-84ae72c1",
+      "reviewed_at": "2026-11-29T17:32:16Z",
+      "state_revision": "72751aac0c414a959163b57ddcbc692e05d2861d8449a29ed80ca492e3585c47",
+      "review_commit": "9d3d45127d4b736d7149348441589c9eb4639e4b",
+      "correction_round": 3,
+      "supersedes_record_id": "b116940771cd4138aabd2b8da6b33e84",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-recheck-epigraph-credit",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Имя связано с названием книги, атрибуция грамматически завершена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "by Aurèle Vasseur, historian to the Court of Lys",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Из предисловия ко второму изданию *«Истории Долгого затмения»* Ореля Вассера, историка при Дворе Лиса",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b116940771cd4138aabd2b8da6b33e84",
+              "finding_id": "recheck-epigraph-credit"
+            }
+          },
+          {
+            "id": "recheck-season-duration",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Срок сохранён; другие употребления в просьбе к отцу и ожидании у порога согласованы.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I have been waiting a season for you to come and be told so.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я целый сезон ждал, когда вы придёте",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b116940771cd4138aabd2b8da6b33e84",
+              "finding_id": "season-duration"
+            }
+          },
+          {
+            "id": "recheck-bench-distance",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Согласование и образ дистанции восстановлены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a hand’s breadth of warm stone between each of them and the next, which nobody crossed",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "полоска тёплого камня шириной в ладонь, которую никто не пересёк",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b116940771cd4138aabd2b8da6b33e84",
+              "finding_id": "bench-distance"
+            }
+          },
+          {
+            "id": "recheck-colour-case",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено управление.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a colour Caleb had no word for",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "цвет, для которого у Калеба не было слова",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b116940771cd4138aabd2b8da6b33e84",
+              "finding_id": "colour-case"
+            }
+          },
+          {
+            "id": "recheck-snow-ascent",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Подъём и повтор снега сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "you went up a hill in the snow with your boots full of it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "поднялись по заснеженному холму, со снегом в сапогах",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b116940771cd4138aabd2b8da6b33e84",
+              "finding_id": "snow-ascent"
+            }
+          },
+          {
+            "id": "recheck-hand-turn",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Движение пальцев и поворот руки различены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Arian’s fingers moved on his palm. They turned over, slowly, and lay palm up in the gold",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Пальцы Ариана шевельнулись на его ладони. Он медленно повернул руку ладонью вверх",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b116940771cd4138aabd2b8da6b33e84",
+              "finding_id": "hand-turn"
+            }
+          },
+          {
+            "id": "recheck-door-keeper",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сторожит именно ликан; сравнение с пальцем относится к его видимому размеру.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "with a lycan in a brown coat in them no bigger than a thumb at that distance, keeping the door",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "в дверном проёме стоял, сторожа дверь, ликан в коричневом пальто",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b116940771cd4138aabd2b8da6b33e84",
+              "finding_id": "door-keeper"
+            }
+          },
+          {
+            "id": "recheck-merfolk-reference",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Обозначение собеседницы завершено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "to the nearest of the merfolk, who was young and had a shell threaded in her hair",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "ближайшей к нему женщине из морского народа",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b116940771cd4138aabd2b8da6b33e84",
+              "finding_id": "merfolk-reference"
+            }
+          },
+          {
+            "id": "recheck-author-revision-agency",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Действие автора восстановлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I've already gone back and updated older chapters to fix minor changes",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я уже возвращался к прежним главам и вносил небольшие исправления",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b116940771cd4138aabd2b8da6b33e84",
+              "finding_id": "author-revision-agency"
+            }
+          },
+          {
+            "id": "spring-laughter",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неестественная временная конструкция; сохранить указание на период до весны.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Caleb had not heard the sound since before the spring.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Калеб не слышал этого звука с тех пор, как ещё не наступила весна.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "pilgrimage-case",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неверная сочетаемость: отправиться в паломничество.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "He went to the outer temples at the end of that week, on pilgrimage",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "отправился в дальние храмы с паломничеством",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "primer-consistency",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Речь о ранее установленном медицинском учебнике, не об азбуке; сохранить отсылку.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "with the primer in his hand",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "когда он держал в руках букварь",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "crystal-turn-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Придаточное с пока ошибочно примыкает к сказанному Калебом; восстановить связь с поворотом кристаллов.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "when he said a thing at this door that he had not known he was going to say, until every one of them had its face to the sill",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "когда у этой двери он сказал то, чего сам не знал, что скажет, пока каждый не обратился лицом к порогу",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "warmth-contrast",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Тавтология и неестественная конструкция; противопоставление прежней яркости и нынешнего тепла.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "It has never once been anything but bright",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он ни разу не был ничем, кроме яркого света",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "handbreadth",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неверное управление при обозначении расстояния.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "a hand’s breadth from everything he had ever made for anybody",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "в ширине ладони от всего, что когда-либо сделал для кого-либо",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "garden-shadow-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неверная структура предложения; именно сад впервые попросили принять тень.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the first shadow of the Umbral houses the garden had ever been asked to hold",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "первая тень Теневых домов, которую когда-либо попросили принять этот сад",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "breath-indignation",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька; сохранить шутку о том, что после морской болезни ещё хватало духу возмутиться.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "found that he had breath enough left to be indignant with",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "обнаружил, что у него осталось достаточно дыхания для возмущения",
+              "occurrence": 0
+            },
+            "resolves": null
           }
         ]
       }
