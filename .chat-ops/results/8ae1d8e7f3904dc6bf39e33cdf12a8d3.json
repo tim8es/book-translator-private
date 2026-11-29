@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "request_id": "8ae1d8e7f3904dc6bf39e33cdf12a8d3",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "68519c0de9d876e857963943d90a1415eb2633c343b03a51eeb215744be59986",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Утрачено состояние раскрытых, проржавевших клеток: не просто проржавели насквозь, а проржавели так, что раскрылись.",
+            "id": "rust-open",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "rusted open, with nothing in them now but ash"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "проржавевших насквозь, и в них теперь не было ничего, кроме пепла"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "В ряду однородных действий у писца осталось деепричастие без сказуемого. Восстановить повтор жеста.",
+            "id": "clerk-gesture",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and a clerk did it with his pen still in his hand"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и один писец, всё ещё держа в руке перо"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Third finger в английском обозначении пальца с печаткой — безымянный. Русский порядковый счёт двусмыслен; согласовать с предыдущей главой.",
+            "id": "third-finger-1",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "On its third finger there was nothing."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "На третьем её пальце ничего не было."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Повтор того же жеста над безымянным пальцем, где прежде была печатка.",
+            "id": "third-finger-2",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the bare root of the third finger"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "голое основание третьего пальца"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Речь о бухгалтерских книгах Элеоноры, не о литературных произведениях. Русское «прекрасные книги» без уточнения неестественно; сохранить повтор комплимента в конце сцены.",
+            "id": "ledger-compliment",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Your sister keeps beautiful books, Highness."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ваша сестра ведёт прекрасные книги, Высочество."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Повтор бухгалтерского комплимента Энцо должен дословно перекликаться с предыдущим после устранения кальки.",
+            "id": "ledger-compliment-echo",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "You keep beautiful books also."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Вы тоже ведёте прекрасные книги."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Закреплённое название напитка blood-wine — «кровяное вино», а не «кровавое вино».",
+            "id": "blood-wine",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "drops of blood-wine on a tablecloth"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "капли кровавого вина на скатерти"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Кольцо нанизано на цепочку (цепочка продета в кольцо), а не наоборот.",
+            "id": "chain-threading",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The ring was threaded on it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Кольцо было продето через цепочку."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Здесь прямое указание на палец, где сидела печатка; требуется безымянный палец, не порядковый счёт.",
+            "id": "third-finger-3",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "My signet sat on my third finger from the day it was made."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Моя печатка сидела на третьем пальце со дня, когда её изготовили."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Калька с let it: Калеб не стал сдерживать повышающийся голос. По-русски нужно завершённое выражение без необоснованной экспликации эмоции.",
+            "id": "voice-elliptic",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He heard his voice climbing, and let it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он слышал, как повышается его голос, и позволил ему."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Solar-made характеризует происхождение клинков; «изготовлены Солнечным домом» вводит конкретного изготовителя именно тогда, когда Калеб просит не раскрывать его. Сохранить более общее происхождение из Солнечных владений.",
+            "id": "solar-made",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the blades were Solar, and Solar-made"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "клинки были Солнечными и изготовлены Солнечным домом"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Место произнесения фразы отнесено к длительности пребывания: перевод сообщает о двадцати одном дне у лестницы. В оригинале фразу произнесли у подножия лестницы на его двадцать первый день.",
+            "id": "twenty-first-day",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He had heard it said on his twenty-first day at the foot of a black stair"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он слышал, как это было сказано на двадцать первый день его пребывания у подножия чёрной лестницы"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Установленное в глоссарии обозначение dust-wife — торговка пылью; «пыльная баба» вводит иную характеристику. Сохранить название персонажа.",
+            "id": "dust-wife",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The quarter calls her the dust-wife."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "В квартале её зовут пыльной бабой."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Chamberlain — камергер, придворная должность, а не личный слуга-камердинер. Согласовать все повторения с разделом 13.",
+            "id": "chamberlain-report",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "her own chamberlain would see him aboard"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "её собственный камердинер проводит его на борт"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Повтор той же придворной должности в рассказе о вине.",
+            "id": "chamberlain-wine",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "she sent her chamberlain to me with the wine"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "послала ко мне своего камердинера с вином"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Тот же персонаж — камергер королевы, не камердинер.",
+            "id": "chamberlain-smile",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The chamberlain smiled at me over the glass."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Камердинер улыбнулся мне поверх бокала."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Повтор в заключительном воспоминании должен сохранить ту же должность.",
+            "id": "chamberlain-memory",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "why her chamberlain looked so tired"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "почему её камердинер выглядел таким усталым"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сравнительная конструкция «было большим, чем» нарушает русскую идиоматику. Передать, что ни один отец не смог бы заставить себя спросить сына об этом.",
+            "id": "father-questions",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "was more than any father could make himself ask a son"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "было большим, чем какой-либо отец мог заставить себя спросить у сына"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Перевёрнуто отношение имени и света: в оригинале имя должно найти откликающийся свет в Калебе, а перевод делает свет субъектом, который ищет имя. Это смысловой финал мотива отклика ламп.",
+            "id": "name-agency",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "there was nothing left in Caleb for the name to find"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в Калебе не осталось ничего, что могло бы найти это имя"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Идиома give someone the benefit of the doubt означает толковать сомнения в его пользу, верить до доказательства обратного. «Отдавал право на всякое сомнение» меняет направленность прощения отца.",
+            "id": "benefit-of-doubt",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "he had given his father the benefit of every doubt he had ever had"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "отцу он отдавал право на всякое сомнение, какое у него когда-либо было"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Местоимение женского рода относится к тяжести, а не к кольцу, которое он положил за камзол. Восстановить предметный референт.",
+            "id": "ring-referent",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "he did not remember putting it there"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "он не помнил, как положил её туда"
+            }
+          }
+        ]
+      },
+      "record_id": "cc8b1e2ce7dc4e5eb9dcf26332a5f27a",
+      "review_commit": "5f0d15a6f18615c660b4bcb5c339b532c0ee5568",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T11:52:40Z",
+      "reviewer_session_id": "chatops-shadow-014-review-20d8717a",
+      "sequence": 52,
+      "source_sha256": "fab1b0394397b2aff13edad1a4faad4f9dfa01ab8b940a2cb0fb0c9c5803321a",
+      "state_revision": "a01d616f6ae8b996d60f1f61a143c330d332d05cc382cdddeb0b0292cb070acb",
+      "supersedes_record_id": null,
+      "translation_sha256": "0df5081ea0fa97b5e7c53fa26062f331c7393ac83d56b23fd6fb54675d1632b2",
+      "unit_id": "chapter-000014",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
