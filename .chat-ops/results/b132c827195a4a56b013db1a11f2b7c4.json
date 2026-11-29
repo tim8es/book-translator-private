@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "request_id": "b132c827195a4a56b013db1a11f2b7c4",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "bb9e89310d365586f3d4f1dc07c15e6ab2c5729ddef70fa11d0d8cab074ba2ea",
+    "record": {
+      "correction_round": 8,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Сырость пропитывает ткань, ощущение холода и немедленность сохранены.",
+            "id": "checked-wet-earth-soaking",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "wet-earth-soaking",
+              "record_id": "74d3b79c8584430ea5fc0e4b5c3e697f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The earth was wet. It came cold through the knees of his breeches at once, soaking"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Земля была мокрая. Холодная сырость сразу пропитала бриджи на коленях"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Расстояние до противоположной стены и воздушный простор ущелья переданы без исходной кальки.",
+            "id": "checked-gorge-distance-calque",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "gorge-distance-calque",
+              "record_id": "74d3b79c8584430ea5fc0e4b5c3e697f"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the opposite wall of the gorge went up across a mile of air"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в миле от него, по другую сторону воздушного простора ущелья, поднималась противоположная стена"
+            }
+          }
+        ]
+      },
+      "record_id": "e0be8a0814ff4f8ab6af5c1d37c5f042",
+      "review_commit": "93620b6b17adc1bfcc85e4e759fb0a1103e572b4",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T15:45:19Z",
+      "reviewer_session_id": "chatops-shadow-012-review-d2c6f9a8",
+      "sequence": 77,
+      "source_sha256": "ce63599ede45229cc29af5d4d7e349a247b2755b97b556fc01a13d5d2397dc0a",
+      "state_revision": "c843a4dc6c14057b5e7025a9f6c3f72bd2ffc0395d4ba533924ee84b478bee18",
+      "supersedes_record_id": "74d3b79c8584430ea5fc0e4b5c3e697f",
+      "translation_sha256": "e57dc14bca469b0bf5ffa642095d8d4ab13ee13bf56dc3fcfc339197a70f8dba",
+      "unit_id": "chapter-000012",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
