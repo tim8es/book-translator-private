@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "request_id": "ae8f8a9a66f148b4a5dd0b7e7b04d77d",
+  "book_slug": "where-the-shadow-leans",
+  "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+  "operation": "review-record",
+  "chapter": 12,
+  "session_id": "chatops-shadow-012-review-a3901fff",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "bounded_context",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "hair-distance-heart-recheck",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Сохранена минимальная дистанция до сердца, калька устранена.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "He caught it a hair’s breadth before it touched",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Он перехватил её, когда до сердца оставался волосок",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "d380d9e45acc44f4980a74e0b980f99e",
+          "finding_id": "hair-distance-heart"
+        }
+      },
+      {
+        "id": "hair-distance-sun-recheck",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Сохранена минимальная дистанция и пространственный образ полосы света.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Arian stopped a hair’s breadth from the gold",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Ариан остановился, не дойдя до золотой полосы на волосок",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "d380d9e45acc44f4980a74e0b980f99e",
+          "finding_id": "hair-distance-sun"
+        }
+      },
+      {
+        "id": "scream-into-belt-recheck",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Сохранены крик и физическое препятствие во рту.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Mirek screamed into the leather.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Мирек закричал, стиснув зубами ремень.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "d380d9e45acc44f4980a74e0b980f99e",
+          "finding_id": "scream-into-belt"
+        }
+      },
+      {
+        "id": "swearing-around-stick-recheck",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Смысл препятствия во рту восстановлен; отдельное пунктуационное замечание зафиксировано ниже.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "swore round it in the Wildmarch tongue",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "не разжимая зубов, ругался на языке Дикой марки",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "d380d9e45acc44f4980a74e0b980f99e",
+          "finding_id": "swearing-around-stick"
+        }
+      },
+      {
+        "id": "warmth-ready-to-heal-recheck",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Смысл готовности тепла исцелять восстановлен; отдельное нарушение согласования зафиксировано ниже.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "ready for any hurt that came near",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "готовое откликнуться на любую боль, что окажется рядом",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "d380d9e45acc44f4980a74e0b980f99e",
+          "finding_id": "warmth-ready-to-heal"
+        }
+      },
+      {
+        "id": "warmth-genitive-agreement",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Причастный оборот относится к существительному «тепла» в родительном падеже. Требуется «готового откликнуться», а не «готовое».",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "But the warmth that had lain in his palms since he was six, ready for any hurt that came near, was not there.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "готовое откликнуться на любую боль, что окажется рядом",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "stick-adverbial-punctuation",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Деепричастный оборот необходимо обособить с обеих сторон: «и, не разжимая зубов, ругался».",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "swore round it in the Wildmarch tongue",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "и не разжимая зубов, ругался на языке Дикой марки",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "pain-relative-case",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Нарушено падежное управление глагола «вынести»: «без боли, которую Мирек уже не в силах вынести» или равноценный грамматический вариант.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "without more pain than Mirek had in him to bear",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "без боли, которой Миреку не хватит сил вынести",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "pulse-beneath-own-beat",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Утрачено beneath it: пульс слышен под собственным громким сердцебиением Калеба и отличается от него своим ритмом; восстановить наложение двух ритмов.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "The pulse under his fingers went on beneath it at its own pace",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Пульс под пальцами продолжал идти своим темпом",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "old-thing-ambiguity",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Нейтральное и неопределённое thing отсылает к прежнему something; «существо» преждевременно утверждает самостоятельную природу явления. Сохранить «древнее нечто» или иной неопределённый образ.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "the old thing in the deep of him that had lent him its shoulder in a glasshouse",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "древнее существо в его глубине, подставившее ему плечо в оранжерее",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "heartbeat-final-implicit",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "В оригинале последнее предложение повторяет действие сохранения ритма, не добавляя адресата; перевод вводит прямое «для него», превращая подтекст в объяснение. Сохранить действие и настоящее противопоставление без добавления адресата.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "It was keeping it now.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Теперь хранило для него.",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "ce63599ede45229cc29af5d4d7e349a247b2755b97b556fc01a13d5d2397dc0a",
+  "translation_sha256": "eaf706e556c0f872dae102d7600a530bc7c669c6591e8ca57da3cbb2461572dc",
+  "claim_sha256": "9ac3405dc366f4b6058f4a58df0477438885ae5d9dbb038218c537a834128c22"
+}
