@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 86,
+  "next_sequence": 87,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -22228,6 +22228,187 @@
             "resolves": {
               "record_id": "846c920eb5414e88b57126f8943be701",
               "finding_id": "loose-echo"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "7339b7292bad4b5bac15a3bbc28512c0",
+      "sequence": 86,
+      "unit_id": "chapter-000018",
+      "outcome": "PASS",
+      "source_sha256": "1525daad11b1e7b4e58e99807820a788633774b9ef2bf60a5f7da20a1e68b20d",
+      "translation_sha256": "b7c6bf52209f36cc2d650d78f48fe3908354d7637b41dab23e5bb94a18bf6bec",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-018-review-2d703bf5",
+      "reviewed_at": "2026-11-29T17:30:21Z",
+      "state_revision": "d72b1aa625da5c2685cc99363e34a5e11de7d932a924aaa4c4b025b0e190278e",
+      "review_commit": "efe32074eb56588696ba02fbfc3d29d21034ee05",
+      "correction_round": 2,
+      "supersedes_record_id": "2c408d9f8c6746b8be5f184c87a209a3",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "checked-cargo-landed",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлено обозначение выгружаемого груза.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "as they weighed everything landed on them",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "как взвешивали всё, что у них выгружали",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "2c408d9f8c6746b8be5f184c87a209a3",
+              "finding_id": "cargo-landed"
+            }
+          },
+          {
+            "id": "checked-father-leaning",
+            "category": "referent",
+            "severity": "minor",
+            "detail": "Явно указан Ариан как субъект наклона.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "with his father standing back from it in the dark of the door, and leaned over it as far as his father’s voice would let him",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "а отец стоял поодаль в темноте дверного проёма. Ариан перегнулся через край настолько далеко, насколько позволял голос отца",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "2c408d9f8c6746b8be5f184c87a209a3",
+              "finding_id": "father-leaning"
+            }
+          },
+          {
+            "id": "checked-lying-in-gold",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Золото передано как свет.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a long way south, lying in the gold",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "далеко на юге, в золотом свете лежал принц",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "2c408d9f8c6746b8be5f184c87a209a3",
+              "finding_id": "lying-in-gold"
+            }
+          },
+          {
+            "id": "checked-brandt-verbosity",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлена шутка о необычной многословности дварфа.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "It was as much as a dwarf of the Seventh Chamber had ever said about anything.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Так пространно ещё ни один дварф Седьмой палаты ни о чём не высказывался.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "2c408d9f8c6746b8be5f184c87a209a3",
+              "finding_id": "brandt-verbosity"
+            }
+          },
+          {
+            "id": "checked-chosen-pair",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено управление.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "save between two who have chosen one another",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "кроме как между двумя, которые выбрали друг друга",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "2c408d9f8c6746b8be5f184c87a209a3",
+              "finding_id": "chosen-pair"
+            }
+          },
+          {
+            "id": "checked-primer-consistency",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Сохранена отсылка к медицинскому учебнику.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a primer stained along its lower edge by a flooded ford",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "учебник с пятном вдоль нижнего края от разлившегося брода",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "2c408d9f8c6746b8be5f184c87a209a3",
+              "finding_id": "primer-consistency"
+            }
+          },
+          {
+            "id": "checked-coldest-place-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Разделены холод и характеристика помещения.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the cold of it was deep and old and still, the coldest place he had yet found in all that cold fortress",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "а холод её был глубоким, старым и неподвижным; это было самое холодное место",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "2c408d9f8c6746b8be5f184c87a209a3",
+              "finding_id": "coldest-place-syntax"
+            }
+          },
+          {
+            "id": "checked-auction-bidding",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлен аукционный смысл.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "there is nothing in the Seventh Chamber for anybody to bid on but a casket and a number",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "в Седьмой палате на торги можно выставить лишь ларец и номер",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "2c408d9f8c6746b8be5f184c87a209a3",
+              "finding_id": "auction-bidding"
             }
           }
         ]
