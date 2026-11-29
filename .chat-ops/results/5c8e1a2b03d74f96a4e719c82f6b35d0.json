@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "request_id": "5c8e1a2b03d74f96a4e719c82f6b35d0",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "ca23aa145d8ccf96acf77571460c4d5c674df365acb2f96c2b2266f0fb84ada3",
+    "record": {
+      "correction_round": 3,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Повторно подтверждён дефект пунктуации и ритма. Нужен новый исходно-ориентированный вариант с независимым контролем: «Сквозь чёрный шёлк и рубашку, от которой оторвали подол для ноги мальчика, Ариан чувствовал у своей руки сердце крепко спящего принца: оно билось медленно и ровно, как не билось за весь день». Вариант не принят и не прошёл независимое вето.",
+            "id": "sleep-deep-recheck-next",
+            "resolved": false,
+            "resolves": {
+              "finding_id": "sleep-deep-recheck",
+              "record_id": "8e88822ff57c439aae8f09894f6182ca"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "slow and even and deep in sleep"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "медленно, ровно — принц крепко спал —, как не билось за весь день"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Естественно выражена временная граница; движение к пещере согласовано с предыдущей главой.",
+            "id": "since-road-next",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "since-road",
+              "record_id": "8e88822ff57c439aae8f09894f6182ca"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Arian had not spoken since the road."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ариан не проронил ни слова с тех пор, как они свернули с дороги."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлены смысл отсрочки и сознательное невмешательство.",
+            "id": "heard-let-lie-next",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "heard-let-lie",
+              "record_id": "8e88822ff57c439aae8f09894f6182ca"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and Caleb heard it so and let it lie."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и Калеб именно так его понял и не стал настаивать."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Союз оформлен правильно.",
+            "id": "before-comma-next",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "before-comma",
+              "record_id": "8e88822ff57c439aae8f09894f6182ca"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I learned them before I learned to dance"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я выучил их, прежде чем научился танцевать."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранено неестественное обособление, сохранён образ ранее виденного действия.",
+            "id": "animal-hand-next",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "animal-hand",
+              "record_id": "8e88822ff57c439aae8f09894f6182ca"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as he had seen the physicians lay a hand"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как на его глазах лекари клали руку на испуганное животное."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Числа однозначно обозначают счёт, повтор движения сохранён.",
+            "id": "heartbeat-count-next",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "heartbeat-count",
+              "record_id": "8e88822ff57c439aae8f09894f6182ca"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "On eight it moved again. On nine it move"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "На счёт «восемь» оно шевельнулось снова. На счёт «девять» — ещё раз."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Название напитка соответствует глоссарию.",
+            "id": "blood-wine-term-next",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "blood-wine-term",
+              "record_id": "8e88822ff57c439aae8f09894f6182ca"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "while he could not keep blood-wine down"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "пока тот не мог удержать в себе кровяное вино"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Предметная деталь согласована с принятой главой 11.",
+            "id": "door-bars-continuity-next",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "door-bars-continuity",
+              "record_id": "8e88822ff57c439aae8f09894f6182ca"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "behind the door with seven iron bars"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "за дверью с семью железными перекладинами"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Референт уточнён: нарушение ритма сердца, а не задвижка.",
+            "id": "sergeant-catch-next",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "sergeant-catch",
+              "record_id": "8e88822ff57c439aae8f09894f6182ca"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with a catch in it like a gate that stic"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Об этой заминке Ариан ему ни разу не говорил и никогда не скажет."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Outside — снаружи, у дверей, а не за дверью изнутри. Сохранить роль Пола, ожидающего у дверей.",
+            "id": "outside-doors",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as he had sat outside every door in the east wing"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как сидел за каждой дверью в восточном крыле"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Vault-masons — мастера каменных сводов; оригинал не называет их жителями Твердынь. Не добавлять принадлежность.",
+            "id": "vault-masons",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as the vault-masons read a slab of stone"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как каменщики Твердынь читают каменную плиту"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Seven относится к отсчёту ударов, а не времени суток. Уточнить обе фразы после семи в следующем абзаце, согласовать с уже исправленными восьмым и девятым счётом.",
+            "id": "count-seven",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It had begun somewhere after seven."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Оно началось где-то после семи."
+            }
+          }
+        ]
+      },
+      "record_id": "3e14d7947803487783f0fbddf72fce8d",
+      "review_commit": "677173f25907d16f1fc3a83982110b30de305854",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T10:15:15Z",
+      "reviewer_session_id": "chatops-shadow-012-review-f3a705d8",
+      "sequence": 45,
+      "source_sha256": "ce63599ede45229cc29af5d4d7e349a247b2755b97b556fc01a13d5d2397dc0a",
+      "state_revision": "816c1b19fe8d615724aa07b84cc77450a70380339bd15afe35b7a0ad4710fbc2",
+      "supersedes_record_id": "8e88822ff57c439aae8f09894f6182ca",
+      "translation_sha256": "09fab897fd6a19db13dbbd9fdf67c3a00939f4ffd0f324368814a70ba80ae65c",
+      "unit_id": "chapter-000012",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
