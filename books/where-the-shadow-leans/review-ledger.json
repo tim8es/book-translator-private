@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 39,
+  "next_sequence": 40,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -10877,6 +10877,150 @@
       "shared_state_revisions": {
         "glossary": "278e54d3650aedfc992f517ea198924966d35be817d0d4ade4b0a9228d92dc15",
         "style_guide": "321044c1fa335f5d6459715a531d5d5094c7cdc7d133167bea969142ffffca45"
+      }
+    },
+    {
+      "record_id": "ee358fcf18f44e07984324228456da88",
+      "sequence": 39,
+      "unit_id": "chapter-000007",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "ed8763e0ed4a5da84630766284d993276ecab7fc9482418bd4f8335b4f6000dc",
+      "translation_sha256": "3f7f1f64f936ebde2b4300c061959e8243e309cf77b519807ecfd565b2b24801",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-review-9ab6a713ee2d",
+      "reviewed_at": "2026-11-29T09:32:04Z",
+      "state_revision": "b870a2c4e8de97bc52035c42a0b27265b98214f8ef4be79d6a7c0387343efc5d",
+      "review_commit": "e6b48c6a8e6ec37211547d4ec64623784e80568b",
+      "correction_round": 5,
+      "supersedes_record_id": "f4d78a91c09842a09aefc387fe0a1b85",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "sensory-deafness-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Передано не отвлечённое значение, а потеря особого чувства; слуховая метафора и отсутствие у героя названия сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "deafened in some sense he had no word for",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "словно в нём оглохло какое-то чувство, названия которого он не знал",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "f4d78a91c09842a09aefc387fe0a1b85",
+              "finding_id": "sensory-deafness"
+            }
+          },
+          {
+            "id": "face-gaze",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Буквальная калька нарушает естественный русский синтаксис. Сохранить образ лица, целиком выражающего сосредоточенность на ребёнке, например: «а на её лице было написано лишь одно: она смотрела на младенца у него на руках».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "she was looking at the baby in his arms with her whole face",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "она всем своим лицом смотрела на младенца у него на руках",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "half-expected",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька half expected; речь о не вполне уверенном ожидании отказа. «словно уже отчасти готовилась к отказу» или «словно почти ожидала отказа».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "as if she half expected to be refused.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "словно наполовину ожидала отказа.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "laid-pens",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "В оригинале перья лежат рядом, а не стоят. Развести чернила и положение перьев: «стояли чернила, рядом лежали три пера, выровненные кончиками».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "three pens laid side by side with their nibs aligned",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "стояли чернила и три пера рядом, выровненные кончиками",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "fine-boned",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Fine-boned описывает тонкие черты лица, а не анатомическую толщину костей. «Лицо гладкое, с тонкими чертами, бледное, как церковная свеча».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "His face was smooth and fine-boned and pale as a church candle",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Лицо гладкое, с тонкими костями, бледное, как церковная свеча",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "handbreadth-distance",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«В ладони от» не выражает расстояние идиоматически; также важно сохранить направление above. «казалось, висело на ширину ладони над снастями».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "it seemed to hang a hand’s breadth above the rigging",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "казалось, висело в ладони от снастей",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "mother-well",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Well означает благополучное самочувствие, а не установленное полное здоровье (кашель лишь ослаб). Into it отсылает к тишине предыдущего абзаца. «Твоя мать чувствует себя хорошо, — произнёс Эндрю в эту тишину».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Your mother is well,” Andrew said, into it.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Твоя мать здорова, — сказал Эндрю в кристалл.",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
       }
     }
   ]

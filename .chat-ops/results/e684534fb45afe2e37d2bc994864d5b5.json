@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "request_id": "e684534fb45afe2e37d2bc994864d5b5",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "9e347a01b68000fd557feb9b7c012d4b0715e1320002d3bd208a53c74c9aa231",
+    "record": {
+      "correction_round": 5,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Передано не отвлечённое значение, а потеря особого чувства; слуховая метафора и отсутствие у героя названия сохранены.",
+            "id": "sensory-deafness-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "sensory-deafness",
+              "record_id": "f4d78a91c09842a09aefc387fe0a1b85"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "deafened in some sense he had no word for"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "словно в нём оглохло какое-то чувство, названия которого он не знал"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Буквальная калька нарушает естественный русский синтаксис. Сохранить образ лица, целиком выражающего сосредоточенность на ребёнке, например: «а на её лице было написано лишь одно: она смотрела на младенца у него на руках».",
+            "id": "face-gaze",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "she was looking at the baby in his arms with her whole face"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "она всем своим лицом смотрела на младенца у него на руках"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Калька half expected; речь о не вполне уверенном ожидании отказа. «словно уже отчасти готовилась к отказу» или «словно почти ожидала отказа».",
+            "id": "half-expected",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as if she half expected to be refused."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "словно наполовину ожидала отказа."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В оригинале перья лежат рядом, а не стоят. Развести чернила и положение перьев: «стояли чернила, рядом лежали три пера, выровненные кончиками».",
+            "id": "laid-pens",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "three pens laid side by side with their nibs aligned"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "стояли чернила и три пера рядом, выровненные кончиками"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Fine-boned описывает тонкие черты лица, а не анатомическую толщину костей. «Лицо гладкое, с тонкими чертами, бледное, как церковная свеча».",
+            "id": "fine-boned",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "His face was smooth and fine-boned and pale as a church candle"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Лицо гладкое, с тонкими костями, бледное, как церковная свеча"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«В ладони от» не выражает расстояние идиоматически; также важно сохранить направление above. «казалось, висело на ширину ладони над снастями».",
+            "id": "handbreadth-distance",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "it seemed to hang a hand’s breadth above the rigging"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "казалось, висело в ладони от снастей"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Well означает благополучное самочувствие, а не установленное полное здоровье (кашель лишь ослаб). Into it отсылает к тишине предыдущего абзаца. «Твоя мать чувствует себя хорошо, — произнёс Эндрю в эту тишину».",
+            "id": "mother-well",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Your mother is well,” Andrew said, into it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Твоя мать здорова, — сказал Эндрю в кристалл."
+            }
+          }
+        ]
+      },
+      "record_id": "ee358fcf18f44e07984324228456da88",
+      "review_commit": "e6b48c6a8e6ec37211547d4ec64623784e80568b",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T09:32:04Z",
+      "reviewer_session_id": "chatops-shadow-review-9ab6a713ee2d",
+      "sequence": 39,
+      "source_sha256": "ed8763e0ed4a5da84630766284d993276ecab7fc9482418bd4f8335b4f6000dc",
+      "state_revision": "b870a2c4e8de97bc52035c42a0b27265b98214f8ef4be79d6a7c0387343efc5d",
+      "supersedes_record_id": "f4d78a91c09842a09aefc387fe0a1b85",
+      "translation_sha256": "3f7f1f64f936ebde2b4300c061959e8243e309cf77b519807ecfd565b2b24801",
+      "unit_id": "chapter-000007",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
