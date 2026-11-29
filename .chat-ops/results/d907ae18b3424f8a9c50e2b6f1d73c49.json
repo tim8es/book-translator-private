@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "request_id": "d907ae18b3424f8a9c50e2b6f1d73c49",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "12e091139feee1c71a952640f1520fa261b5c01a09003d8501d44cca4cb29a58",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "После «из предисловия» авторская атрибуция не согласована; оформить имя автора и должность грамматически связно.",
+            "id": "epigraph-credit",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "by Aurèle Vasseur, historian to the Court of Lys"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Орель Вассер, историк при Дворе Лиса"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Праща — метательное оружие, а здесь грузовое подвесное приспособление, на котором подняли Калеба. Унифицировать с исправлениями разделов 19–24, включая повтор в строке 355.",
+            "id": "sling",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the shadow that had gone up the vent after a sling"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "тень, устремившаяся в вентиляционную шахту вслед за пращой"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Слова матери должны отличаться от прежней лживой формулы о её благополучии, но сообщать именно, что она здорова/в порядке; «Ей хорошо» сдвигает смысл к субъективному самочувствию.",
+            "id": "mother-well",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "She’s well. Truly."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ей хорошо. В самом деле."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "В реплике воспроизводятся прежние слова отца и юридический мотив season. Согласовать с предыдущими употреблениями; «одно время года» — неестественная калька.",
+            "id": "season-echo",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Let me have a season."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Дайте мне одно время года."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Раскрывается значение написанного слова Teplo: «тепло», а не прилагательное «тёплый»; это связано с дальнейшим различием света и тепла.",
+            "id": "teplo",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“Warm.” She wiped her hands on her apron."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Тёплый. — Она вытерла руки о передник."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Make a face означает строить гримасу/делать характерное выражение лица; буквальный перевод уничтожает шутку. Исправить также ответ Весны.",
+            "id": "make-face",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“I never made a face,” Mirek protested, from the door."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Не было у меня никакого лица, — возразил Мирек от двери."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Согласовать название народа с предшествующими главами: «ликан», а не «ликантроп».",
+            "id": "lycan",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with a lycan in a brown coat in them"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с ликантропом в коричневом пальто в дверном проёме"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Rose beds — клумбы с розами, а не клумбы розового цвета.",
+            "id": "rose-beds",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "between the rose beds"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "между розовыми клумбами"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В авторской заметке автор прямо говорит, что самостоятельно принял все отслеживаемые правки, а не что правки были приняты безлично. Восстановить первое лицо и разговорный тон.",
+            "id": "author-note-agency",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I also accepted all the tracked changes without reviewing them"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ещё в файле приняты все отслеживаемые правки без просмотра с моей стороны"
+            }
+          }
+        ]
+      },
+      "record_id": "76054129eac24277a1ffbe8b7db31596",
+      "review_commit": "69080f56345d9b30321fc34f9046e5b5bbce70bc",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T13:46:30Z",
+      "reviewer_session_id": "chatops-shadow-025-review-f12b8c49",
+      "sequence": 69,
+      "source_sha256": "73cc87b5f9096da5fa7d03eee86fa9ad9c3c64a1184d020edd981f93b83d37d0",
+      "state_revision": "926d2b9c8727172097c30e8195c8305d30f17b4d28f531636dacd11282139b5f",
+      "supersedes_record_id": null,
+      "translation_sha256": "8c26098db876183702d2f017dd9742a7a46b8a44b8bfb47c49d8841aa4ac3ef1",
+      "unit_id": "chapter-000025",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
