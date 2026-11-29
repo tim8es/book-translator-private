@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "request_id": "7d61c4f0a38e4b21a90d65fe72c83b19",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "a99b25367676b1b0f53189e30aa7b5a376e0b6fd78111c8dceaecd78b0740224",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Неграмматичная конструкция «чтобы преклонять колено казалось». Использовать существительное или придаточное, сохранив контраст привилегии и единственного достойного занятия.",
+            "id": "kneeling-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "to make kneeling feel like a privilege"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "чтобы преклонять колено казалось привилегией"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "The Treasury’s own — уже раскрытый в предыдущей главе порошок собственного изготовления Казначейства, а не неопределённое имущество. Уточнить референт, сохранив повтор.",
+            "id": "treasury-dose",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He had taken the Treasury’s own that morning."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Этим утром он принял то, что у самого Казначейства."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Quarter здесь отчётный период, а не городской квартал. Уточнить финансовый смысл: голос, которым читают ведомости за неудачный квартал.",
+            "id": "financial-quarter",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the voice for the returns of a quarter that has gone badly wrong."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "голосом для ведомостей квартала, в котором всё пошло очень дурно."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«В мою дверь» обозначает движение внутрь; carry out здесь означает вынести наружу через дверь. Исправить направление, сохранив обещание Сесили.",
+            "id": "laboratory-door",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "nobody will carry the twenty out of my door"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "никто не вынесет эти двадцать в мою дверь"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Sling в сцене похищения — грузовой подвес/подъёмная люлька, а не перевязь. Согласовать два упоминания с решениями разделов 19 и 21.",
+            "id": "sling-recurrence",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "from a sling of white silk going up past a lit doorway"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "из перевязи из белого шёлка, поднимавшейся мимо освещённой двери"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Third finger — безымянный палец в повторяющемся мотиве отсутствующей печатки. Исправить оба обозначения третьего пальца согласно предшествующим главам.",
+            "id": "signet-finger",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the third finger, bare."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "третий палец, голый."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Seven drafts — те же семь платёжных поручений из раздела 12. Устранить расхождение «переводные векселя»/«векселя» в обоих местах реплики, сохранив арифметический шифр.",
+            "id": "drafts-recurrence",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I paid it in seven drafts."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я заплатил семью переводными векселями."
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Реплика Willing завершает буквенно-числовой шифр семи платежей, объяснённый ранее. Перевод только русского значения скрывает связь с английской последовательностью букв. Сохранить оригинальное WILLING/Willing вместе с русским значением согласно глоссарию.",
+            "id": "willing-cipher",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“Willing,” said Caleb."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Согласен по своей воле, — сказал Калеб."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Незавершённое «он позволил им» без действия. Передать, что Калеб не стал сдерживать выступившие слёзы, не усиливая эмоциональную реакцию.",
+            "id": "eyes-stinging",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "his own eyes stung, and he let them."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "у самого Калеба защипало глаза, и он позволил им."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Weather здесь погода/явление природы, о котором Ариан слышал всю жизнь, не обязательно непогода. Сохранить нейтральную метафору впервые увиденного полудня.",
+            "id": "weather-neutral",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "weather he has heard of all his life and never stood out in"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "непогоде, о которой слышал всю жизнь, но под которой ни разу не стоял"
+            }
+          }
+        ]
+      },
+      "record_id": "b39ce472c9df434294d8f9757599b004",
+      "review_commit": "492cdae8fcb51cd84f9fc5309fc77a7f76031c2a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T13:36:18Z",
+      "reviewer_session_id": "chatops-shadow-022-review-c42bf109",
+      "sequence": 66,
+      "source_sha256": "28c1071d1fd9e9b5d5123a1bf88d1273ad1ae259902c8969fe617cf5896aec41",
+      "state_revision": "926d2b9c8727172097c30e8195c8305d30f17b4d28f531636dacd11282139b5f",
+      "supersedes_record_id": null,
+      "translation_sha256": "da117ba7e09425193049598ad720ec44a973c8f05b3bf4c09cdd7a7e3a411273",
+      "unit_id": "chapter-000022",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
