@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 44,
+  "next_sequence": 45,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -12263,6 +12263,149 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "e420e34c3c13485b8612d20bff2db124",
+      "sequence": 44,
+      "unit_id": "chapter-000011",
+      "outcome": "PASS",
+      "source_sha256": "f6ceb16a54ade85f3890e6313fcdefd8d6f8bc15ecc03dd1c8ad837e72b99a5f",
+      "translation_sha256": "55b93a5de93e342a9e0512c003e37adb24867a7c77378be48080f88d4715391e",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-011-review-c601d2b9",
+      "reviewed_at": "2026-11-29T10:11:39Z",
+      "state_revision": "3497c709063ff2cc16706136d312ad57e2f41ac1ed099985ce5fa880037b2a06",
+      "review_commit": "ccdc478d4c0cd343aed38cf1fb6c5a7c4697ccba",
+      "correction_round": 4,
+      "supersedes_record_id": "3595193dbbf54214bcb63609f79a9427",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "before-comma-blood-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Составной союз оформлен правильно; противопоставление крови и разума сохранено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "knew them, in the blood, before he knew them in his head.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "узнал их кровью, прежде чем узнал разумом.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "3595193dbbf54214bcb63609f79a9427",
+              "finding_id": "before-comma-blood"
+            }
+          },
+          {
+            "id": "before-comma-hands-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлена пунктуация, непроизвольность движения сохранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Caleb’s hands went to it before he could stop them.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Руки Калеба потянулись к ней, прежде чем он успел их остановить.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "3595193dbbf54214bcb63609f79a9427",
+              "finding_id": "before-comma-hands"
+            }
+          },
+          {
+            "id": "sword-gerund-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Деепричастие обособлено, последовательность восприятия не изменилась.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "with his sword spinning out of his hand",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "как меч, вращаясь, вылетает у него из руки",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "3595193dbbf54214bcb63609f79a9427",
+              "finding_id": "sword-gerund"
+            }
+          },
+          {
+            "id": "front-cold-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Устранена калька, сохранены внезапность, перемена положения и фрагментарный ритм.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "all down his front instead of his back",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Только внезапный холод по всему телу спереди, а не по спине",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "3595193dbbf54214bcb63609f79a9427",
+              "finding_id": "front-cold"
+            }
+          },
+          {
+            "id": "gold-let-it-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Устранено незавершённое управление; повтор образа склоняющегося золота и сознательное сопротивление сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "and he held himself upright and did not let it.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "а он удерживал себя прямо, не давая золоту клониться к клинку.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "3595193dbbf54214bcb63609f79a9427",
+              "finding_id": "gold-let-it"
+            }
+          },
+          {
+            "id": "primer-memory-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлено обстоятельство запоминания, контекст медицинского знания сохранён.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He had the primer by heart from the dark of the east wing",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он выучил учебник наизусть в темноте восточного крыла",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "3595193dbbf54214bcb63609f79a9427",
+              "finding_id": "primer-memory"
+            }
           }
         ]
       }

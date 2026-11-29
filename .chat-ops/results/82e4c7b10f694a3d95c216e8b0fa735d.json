@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "request_id": "82e4c7b10f694a3d95c216e8b0fa735d",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "06e16d1c9c41a983ba23670cff59bf8fc23931540567acd815ae6bba41547bb0",
+    "record": {
+      "correction_round": 4,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Составной союз оформлен правильно; противопоставление крови и разума сохранено.",
+            "id": "before-comma-blood-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "before-comma-blood",
+              "record_id": "3595193dbbf54214bcb63609f79a9427"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "knew them, in the blood, before he knew them in his head."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "узнал их кровью, прежде чем узнал разумом."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправлена пунктуация, непроизвольность движения сохранена.",
+            "id": "before-comma-hands-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "before-comma-hands",
+              "record_id": "3595193dbbf54214bcb63609f79a9427"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb’s hands went to it before he could stop them."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Руки Калеба потянулись к ней, прежде чем он успел их остановить."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Деепричастие обособлено, последовательность восприятия не изменилась.",
+            "id": "sword-gerund-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "sword-gerund",
+              "record_id": "3595193dbbf54214bcb63609f79a9427"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with his sword spinning out of his hand"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как меч, вращаясь, вылетает у него из руки"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранена калька, сохранены внезапность, перемена положения и фрагментарный ритм.",
+            "id": "front-cold-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "front-cold",
+              "record_id": "3595193dbbf54214bcb63609f79a9427"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "all down his front instead of his back"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Только внезапный холод по всему телу спереди, а не по спине"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранено незавершённое управление; повтор образа склоняющегося золота и сознательное сопротивление сохранены.",
+            "id": "gold-let-it-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "gold-let-it",
+              "record_id": "3595193dbbf54214bcb63609f79a9427"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and he held himself upright and did not let it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "а он удерживал себя прямо, не давая золоту клониться к клинку."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлено обстоятельство запоминания, контекст медицинского знания сохранён.",
+            "id": "primer-memory-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "primer-memory",
+              "record_id": "3595193dbbf54214bcb63609f79a9427"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He had the primer by heart from the dark of the east wing"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он выучил учебник наизусть в темноте восточного крыла"
+            }
+          }
+        ]
+      },
+      "record_id": "e420e34c3c13485b8612d20bff2db124",
+      "review_commit": "ccdc478d4c0cd343aed38cf1fb6c5a7c4697ccba",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T10:11:39Z",
+      "reviewer_session_id": "chatops-shadow-011-review-c601d2b9",
+      "sequence": 44,
+      "source_sha256": "f6ceb16a54ade85f3890e6313fcdefd8d6f8bc15ecc03dd1c8ad837e72b99a5f",
+      "state_revision": "3497c709063ff2cc16706136d312ad57e2f41ac1ed099985ce5fa880037b2a06",
+      "supersedes_record_id": "3595193dbbf54214bcb63609f79a9427",
+      "translation_sha256": "55b93a5de93e342a9e0512c003e37adb24867a7c77378be48080f88d4715391e",
+      "unit_id": "chapter-000011",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
