@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "where-the-shadow-leans",
-  "next_sequence": 64,
+  "next_sequence": 65,
   "records": [
     {
       "record_id": "077f125bfedf43d6ad100bf1826c6ad5",
@@ -17437,6 +17437,195 @@
             },
             "translation_anchor": {
               "quote": "пока восьмилетний мальчик не опустился на колени среди роз и не отсчитал его туда",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "c73f04109c354787b91600be5574efc7",
+      "sequence": 64,
+      "unit_id": "chapter-000020",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "7c65b4262af02de189faeacdcee89810ed9bb466ee62182c0a70ed835f7700e6",
+      "translation_sha256": "9c575d89e2887e7b822019b456d8554f4847bcc46b92134f022975c8220755d1",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewer_session_id": "chatops-shadow-020-review-a8206f4b",
+      "reviewed_at": "2026-11-29T13:27:57Z",
+      "state_revision": "926d2b9c8727172097c30e8195c8305d30f17b4d28f531636dacd11282139b5f",
+      "review_commit": "e69fc68367effb6d30f932dab8615684506707ac",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "duplicate-pronoun",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Устранить случайный повтор местоимения «ему». Калебу нечего сказать Полу.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "and found that he had nothing at all to say to it.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "и обнаружил, что ему совершенно нечего ему сказать.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "pressed-mouth",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Буквальное «против чего-то» неестественно для описания сдерживаемой реакции. Передать сжатые губы и попытку что-то удержать, сохранив неопределённость.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "with her mouth pressed shut against something.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "с губами, плотно сжатыми против чего-то.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "awake",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неестественное «поедешь ли ты не спящим». Сохранить выбор матери между отправлением сына в сознании и усыплением.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "except whether you went awake.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "кроме того, поедешь ли ты не спящим.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "second-choice",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправить управление: мать второй раз приняла решение, чтобы сын проспал самое страшное.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "That I have chosen you should sleep through the worst of it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Когда я выбирала, чтобы ты проспал самое страшное",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "distinction",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Смешаны конструкции «различить одно и другое» и «отличить одно от другого». Исправить грамматику.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "he could no longer tell the difference.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "больше не может различить одно от другого.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "missing-cargo",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Кристаллы были удержаны от отправки, поэтому корабли шли с половинным грузом; русский текст утверждает обратное — будто эти кристаллы находились на кораблях. Восстановить причинно-следственное раскрытие.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "They had been the half-weight ships.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Вот что было на кораблях с половиной груза.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "pre-vineyard",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Неверная конструкция с «прежде, чем были и виноградник»: удержание кристаллов предшествовало событиям на винограднике, смерти женщины и кольцу в её кулаке. Выразить временную связь ясно.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "before ever there was a vineyard or a dead woman or a ring in her fist",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "прежде, чем были и виноградник, и мёртвая женщина, и кольцо в её кулаке",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "coat-kind",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Речь о типе/назначении камзола, а не о его владельце. Сесили понимает, что это не одежда пленника, но ещё не понимает, что именно она означает.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "and not know what kind of coat it was.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "и не знает, чей это камзол.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "prayer-note",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неестественное «не может доверить голосу произнести»; смысл в том, что Калеб боится, что голос подведёт его, если он произнесёт имя.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "he could not trust his voice to say her name.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "не может доверить голосу произнести её имя.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "count-light",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька «при золоте собственной руки» затемняет источник освещения: он пишет при золотом свете, исходящем от собственной руки.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "by the gold of his own hand",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "при золоте собственной руки",
               "occurrence": 0
             },
             "resolves": null

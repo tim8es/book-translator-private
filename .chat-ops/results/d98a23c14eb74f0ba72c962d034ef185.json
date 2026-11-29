@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "request_id": "d98a23c14eb74f0ba72c962d034ef185",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "913c03e90788ed669c4083508f019cc98b9bc03b135a5de46c7105160f33d304",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Устранить случайный повтор местоимения «ему». Калебу нечего сказать Полу.",
+            "id": "duplicate-pronoun",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and found that he had nothing at all to say to it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и обнаружил, что ему совершенно нечего ему сказать."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Буквальное «против чего-то» неестественно для описания сдерживаемой реакции. Передать сжатые губы и попытку что-то удержать, сохранив неопределённость.",
+            "id": "pressed-mouth",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with her mouth pressed shut against something."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с губами, плотно сжатыми против чего-то."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественное «поедешь ли ты не спящим». Сохранить выбор матери между отправлением сына в сознании и усыплением.",
+            "id": "awake",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "except whether you went awake."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "кроме того, поедешь ли ты не спящим."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправить управление: мать второй раз приняла решение, чтобы сын проспал самое страшное.",
+            "id": "second-choice",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "That I have chosen you should sleep through the worst of it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Когда я выбирала, чтобы ты проспал самое страшное"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Смешаны конструкции «различить одно и другое» и «отличить одно от другого». Исправить грамматику.",
+            "id": "distinction",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "he could no longer tell the difference."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "больше не может различить одно от другого."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Кристаллы были удержаны от отправки, поэтому корабли шли с половинным грузом; русский текст утверждает обратное — будто эти кристаллы находились на кораблях. Восстановить причинно-следственное раскрытие.",
+            "id": "missing-cargo",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "They had been the half-weight ships."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Вот что было на кораблях с половиной груза."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Неверная конструкция с «прежде, чем были и виноградник»: удержание кристаллов предшествовало событиям на винограднике, смерти женщины и кольцу в её кулаке. Выразить временную связь ясно.",
+            "id": "pre-vineyard",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "before ever there was a vineyard or a dead woman or a ring in her fist"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "прежде, чем были и виноградник, и мёртвая женщина, и кольцо в её кулаке"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Речь о типе/назначении камзола, а не о его владельце. Сесили понимает, что это не одежда пленника, но ещё не понимает, что именно она означает.",
+            "id": "coat-kind",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and not know what kind of coat it was."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и не знает, чей это камзол."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественное «не может доверить голосу произнести»; смысл в том, что Калеб боится, что голос подведёт его, если он произнесёт имя.",
+            "id": "prayer-note",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "he could not trust his voice to say her name."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "не может доверить голосу произнести её имя."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Калька «при золоте собственной руки» затемняет источник освещения: он пишет при золотом свете, исходящем от собственной руки.",
+            "id": "count-light",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "by the gold of his own hand"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "при золоте собственной руки"
+            }
+          }
+        ]
+      },
+      "record_id": "c73f04109c354787b91600be5574efc7",
+      "review_commit": "e69fc68367effb6d30f932dab8615684506707ac",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T13:27:57Z",
+      "reviewer_session_id": "chatops-shadow-020-review-a8206f4b",
+      "sequence": 64,
+      "source_sha256": "7c65b4262af02de189faeacdcee89810ed9bb466ee62182c0a70ed835f7700e6",
+      "state_revision": "926d2b9c8727172097c30e8195c8305d30f17b4d28f531636dacd11282139b5f",
+      "supersedes_record_id": null,
+      "translation_sha256": "9c575d89e2887e7b822019b456d8554f4847bcc46b92134f022975c8220755d1",
+      "unit_id": "chapter-000020",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
