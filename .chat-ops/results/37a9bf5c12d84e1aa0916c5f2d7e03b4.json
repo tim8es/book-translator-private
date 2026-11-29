@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "request_id": "37a9bf5c12d84e1aa0916c5f2d7e03b4",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "6c7f2b1b668c8ff16470e385f03346735a77272f493d7933266f3ebec545f8d1",
+    "record": {
+      "correction_round": 1,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Исправлены оба употребления образа пепла.",
+            "id": "checked-ash-flake",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ash-flake",
+              "record_id": "6468eb90495c4957a70ed47ab12d8d04"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "every flake that passed a crystal took fire at its edges"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "каждая крупинка пепла, пролетая мимо кристалла, вспыхивала по краям"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Сохранён согласованный термин во всех повторениях.",
+            "id": "checked-sling-recurrence",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "sling-recurrence",
+              "record_id": "6468eb90495c4957a70ed47ab12d8d04"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "trodden flat where the sling had come down among them"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "вытоптанные там, куда опустилась подъёмная люлька"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Передано направление движения тени.",
+            "id": "checked-shadow-following-ring",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "shadow-following-ring",
+              "record_id": "6468eb90495c4957a70ed47ab12d8d04"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It had gone after the breast of the prince’s coat"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Она потянулась вслед за грудью камзола принца"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлено освобождение от обязательств принца.",
+            "id": "checked-accord-loosed",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "accord-loosed",
+              "record_id": "6468eb90495c4957a70ed47ab12d8d04"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The Accord has been loosed for him since the gala"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "С бала принц свободен от своих обязательств по Соглашению"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Передана процедура вынесения спора на рассмотрение.",
+            "id": "checked-council-contest",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "council-contest",
+              "record_id": "6468eb90495c4957a70ed47ab12d8d04"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "any of the Nine may contest, and lay it upon the table."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "любой из Девяти может это оспорить и вынести на рассмотрение Совета."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправлена калька метафоры.",
+            "id": "checked-ledger-purpose",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ledger-purpose",
+              "record_id": "6468eb90495c4957a70ed47ab12d8d04"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "for whatever it had been built to hide."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "отыскивая то, что книга должна была скрывать."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлена естественная формула вопроса.",
+            "id": "checked-price-question",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "price-question",
+              "record_id": "6468eb90495c4957a70ed47ab12d8d04"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "What does it cost?"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Какова цена?"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлено завершённое сравнение, согласованное с контекстом старения.",
+            "id": "checked-glove-fitting",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "glove-fitting",
+              "record_id": "6468eb90495c4957a70ed47ab12d8d04"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a glove that has always fitted and has that moment ceased to"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "перчатку, которая всегда была ему впору, а в этот миг стала велика"
+            }
+          }
+        ]
+      },
+      "record_id": "5c134d9e131c4f0cb11f2ed8a396dd4d",
+      "review_commit": "55cad4769fa029ffc030ac1ea335386dcd559e32",
+      "review_contract_revision": "docs/TRANSLATION.md@61bb656dd1d16165466c1e034542d87a32de637a",
+      "reviewed_at": "2026-11-29T18:05:22Z",
+      "reviewer_session_id": "chatops-shadow-021-review-9a3f0b32",
+      "sequence": 95,
+      "source_sha256": "fdcfceef1b3851a6a3366e53796e82eecc687f1f8fa82e7efaa91705fe41e974",
+      "state_revision": "cfab88d174d1bae576f31c7095d08ae113df8933b003d4baaea56ddbd0e6cd41",
+      "supersedes_record_id": "6468eb90495c4957a70ed47ab12d8d04",
+      "translation_sha256": "62ced1447857c8731e0e6b0912a7b26f711fc62735bca1f6452a5db731bfa91a",
+      "unit_id": "chapter-000021",
+      "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a"
+    }
+  },
+  "error": null
+}
