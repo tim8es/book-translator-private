@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "request_id": "9ca59a8a2e7e4be49af6ed39b23d7a01",
+  "book_slug": "where-the-shadow-leans",
+  "workflow_revision": "61bb656dd1d16165466c1e034542d87a32de637a",
+  "operation": "review-record",
+  "chapter": 12,
+  "session_id": "chatops-shadow-review-25a9cb1788ac",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "bounded_context",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "sleep-deep-recheck-next-recheck",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Дефект сохраняется дословно: сочетание закрывающего тире и запятой, вставка разрывает ритм. Не повторять отклонённый патч. Нужна исходно-ориентированная перестройка всего первого предложения абзаца, например «Сквозь чёрный шёлк и рубашку, от которой оторвали подол для ноги мальчика, Ариан чувствовал у своей руки сердце крепко спящего принца: оно билось медленно и ровно, как не билось за весь день». Это предложение — рекомендация, не независимо одобренный кандидат.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "slow and even and deep in sleep",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "медленно, ровно — принц крепко спал —, как не билось за весь день",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "3e14d7947803487783f0fbddf72fce8d",
+          "finding_id": "sleep-deep-recheck-next"
+        }
+      },
+      {
+        "id": "outside-doors-recheck",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Восстановлено ожидание у двери снаружи, без смены действующего лица.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "as he had sat outside every door in the east wing",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "как сидел у каждой двери в восточном крыле",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "3e14d7947803487783f0fbddf72fce8d",
+          "finding_id": "outside-doors"
+        }
+      },
+      {
+        "id": "vault-masons-recheck",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Передана ремесленная специализация без добавления географической принадлежности.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "as the vault-masons read a slab of stone",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "как мастера каменных сводов читают каменную плиту",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "3e14d7947803487783f0fbddf72fce8d",
+          "finding_id": "vault-masons"
+        }
+      },
+      {
+        "id": "count-seven-recheck",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "В обоих последовательных предложениях уточнён отсчёт, а не время суток; «восемь», «девять» и двадцать согласуются с числовым мотивом.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "It had begun somewhere after seven.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Оно началось где-то после счёта «семь».",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "3e14d7947803487783f0fbddf72fce8d",
+          "finding_id": "count-seven"
+        }
+      },
+      {
+        "id": "seven-drafts-echo",
+        "category": "terminology",
+        "severity": "minor",
+        "detail": "В главе 10 seven drafts обозначают семь платёжных поручений, которыми Калеб выкупил кольцо; здесь прямой повтор этой операции, но «векселя» меняют вид банковского документа. Сохранить связь: «Семью платёжными поручениями».",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "In seven drafts.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Семью векселями.",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "ce63599ede45229cc29af5d4d7e349a247b2755b97b556fc01a13d5d2397dc0a",
+  "translation_sha256": "752c246d9bb756b62509c14e168a6b2b029f352fcdbee61fef33079c93e04fc8",
+  "claim_sha256": "54dcede587160bfd457cdf98857830e3b40a69a0bb152a891d2f60b0e291861e"
+}
