@@ -1,0 +1,51 @@
+{
+  "evidence_version": 2,
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "wed-u002-001-recheck",
+      "category": "structure",
+      "severity": "minor",
+      "detail": "Курсив оригинального библиографического названия восстановлен; русский эквивалент и все сведения о правах сохранены.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "Wednesday: A Novelization of Season One",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "*Wednesday: A Novelization of Season One* («Уэнсдэй: новеллизация первого сезона»)",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "04cde6a03e1749199a5eaa679482a54a",
+        "finding_id": "wed-u002-001"
+      }
+    },
+    {
+      "id": "wed-u002-002-recheck",
+      "category": "structure",
+      "severity": "minor",
+      "detail": "Оба назначения внешних ссылок восстановлены в Markdown: http://getunderlined.com/ и http://rhteacherslibrarians.com/. Ссылочные подписи совпадают с прежним текстом; фактический EPUB не собирался.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "Visit us on the Web! GetUnderlined.com",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Посетите наш сайт! [GetUnderlined.com](http://getunderlined.com/)",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "04cde6a03e1749199a5eaa679482a54a",
+        "finding_id": "wed-u002-002"
+      }
+    }
+  ]
+}
