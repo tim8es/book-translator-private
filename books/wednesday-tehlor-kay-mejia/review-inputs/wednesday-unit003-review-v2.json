@@ -1,0 +1,45 @@
+{
+  "evidence_version": 2,
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "wed-u003-001",
+      "category": "structure",
+      "severity": "minor",
+      "detail": "PDF стр. 5–6: предисловие и About the Author набраны курсивом, что отличает их от нумерованных глав и эпилога. Восстановить выделение «От Уэнсдэй Аддамс» и «Об авторе». Список целиком сохранён, 35 пунктов: предисловие, 32 главы, эпилог, об авторе. PDF SHA-256: 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "From the Desk of Wednesday Addams",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "От Уэнсдэй Аддамс",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u003-002",
+      "category": "structure",
+      "severity": "major",
+      "detail": "PDF стр. 5–6 содержит 35 внутренних ссылок, по одной на каждый пункт оглавления (23 и 12 соответственно). В Markdown только текстовые пункты, без назначения. Не считать этот дефект пропуском названий: все 35 присутствуют в правильном порядке. Координатору обеспечить штатную навигацию к соответствующим 35 разделам и проверить её при сборке; если генератор создаёт функциональное оглавление сам, подтвердить это фактической проверкой, не придумывать неподдерживаемые ссылки. PDF SHA-256: 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "Chapter One\r\n\r\nChapter Two",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Глава первая\n\nГлава вторая",
+        "occurrence": 0
+      },
+      "resolves": null
+    }
+  ]
+}
