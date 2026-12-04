@@ -1,0 +1,29 @@
+{
+  "evidence_version": 2,
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "wed-u001-001",
+      "category": "structure",
+      "severity": "major",
+      "detail": "PDF физ. стр. 1 (bbox 0,0,612,792 pt) и 2 (105.75,72,506.25,707.25 pt): две версии изображения обложки с названием WEDNESDAY и подзаголовком A Novelization of Season One. В исходном и переводном Markdown только служебный заголовок, ни изображение, ни его ссылка, ни видимый текст не представлены. Это дефект извлечения/подготовки сборки, не ошибка перевода заголовка. Координатору обеспечить сохранение оригинальной обложки и представление её названия/подзаголовка в русском издании штатным способом; проверить реально собранный артефакт, не добавлять вымышленного автора или иных надписей. PDF SHA-256: 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "# Cover",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "# Обложка",
+        "occurrence": 0
+      },
+      "resolves": null
+    }
+  ]
+}
