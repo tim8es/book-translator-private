@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "wednesday-tehlor-kay-mejia",
-  "next_sequence": 14,
+  "next_sequence": 15,
   "records": [
     {
       "record_id": "c9f39fa85a5745e9b9ed6ca937bc0a84",
@@ -2565,6 +2565,131 @@
             },
             "translation_anchor": {
               "quote": "Что следующее в вашем списке для чтения?",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "8ab1b424c33d4fc1b95a754a173cd8a7",
+      "sequence": 14,
+      "unit_id": "chapter-000008",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "d2dc30e35f63335f61667d9e39698cf396664087a088afb7bd4a0b68a8341282",
+      "translation_sha256": "601cf88937e3462782c3af24a465f7a0f2fbdd2c168f3f792e0295f2e63d2865",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewer_session_id": "wednesday-web-reviewer-6b132e6b",
+      "reviewed_at": "2026-12-04T22:36:33Z",
+      "state_revision": "43a2a423b266514e09f4eb73df19822370dece5983e9ae956817d79cf682ccfd",
+      "review_commit": "ffce687fcc419cf51186fd5fb19a248730d784b2",
+      "correction_round": 2,
+      "supersedes_record_id": "b6606f4222cf493d869bd35f19463cbe",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "wed-u008-s2-014",
+            "category": "structure",
+            "severity": "major",
+            "detail": "Стр. 24–25: виньетка после Great talk, bbox (264.75, 667.5, 347.25, 697.5) pt. Разделитель *** присутствует в обоих актуальных Markdown в правильном месте; историческое замечание wed-u008-014-recheck по существу устранено. PDF SHA-256: 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "***\n\nWhen I arrive at the Fencing Hall for my first class",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "***\n\nКогда я прихожу в фехтовальный зал на своё первое занятие",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-s2-015",
+            "category": "structure",
+            "severity": "major",
+            "detail": "Стр. 29: виньетка после потери сознания, bbox (264.75, 354, 347.25, 384) pt. Разделитель *** присутствует в обоих актуальных Markdown в правильном месте; историческое замечание wed-u008-015-recheck по существу устранено. PDF SHA-256: 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "***\n\nThe next thing I know, I’m awakening in the infirmary",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "***\n\nОчнувшись в медпункте",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-s2-016",
+            "category": "structure",
+            "severity": "major",
+            "detail": "Стр. 31: виньетка перед возвращением в общежитие, bbox (264.75, 561, 347.25, 591) pt. Разделитель *** присутствует в обоих актуальных Markdown в правильном месте; историческое замечание wed-u008-016-recheck по существу устранено. PDF SHA-256: 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "***\n\nOnce I’m finally released from the clutches of the school nurse",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "***\n\nКогда я наконец вырываюсь из лап школьной медсестры",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-s2-022",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 31: курсив I в реплике Ксавье подтверждён по PDF. Ложный акцент в следующем абзаце рассказчицы убран. Все десять смысловых выделений главы восстановлены. Историческое замечание wed-u008-022-recheck устранено. PDF SHA-256: 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I had the inspired idea to hide in her casket",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "*Мне* пришла гениальная мысль спрятаться в её гробу",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-s2-004a",
+            "category": "structure",
+            "severity": "major",
+            "detail": "Стр. 26, x≈102.6, y≈613.6 pt: историческое замечание wed-u008-004-recheck в РУССКОМ тексте устранено — граница перед «Через несколько секунд» соответствует PDF. Однако английский канонический Markdown source-000002 всё ещё объединяет эти два абзаца. Это дефект источника, не перевода; требуется штатная коррекция источника либо отдельное документированное решение координатора по этому структурному расхождению. Не требовать переписывать правильный перевод. PDF SHA-256: 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I’ve always preferred an opponent to a partner, anyway. A few seconds in, I get my first touch",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "В любом случае я всегда предпочитала противника партнёру.\n\nЧерез несколько секунд я наношу первый укол",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-s2-004b",
+            "category": "structure",
+            "severity": "major",
+            "detail": "Стр. 29, x≈102.6, y≈238.6 pt: историческое замечание wed-u008-004-recheck в переводе устранено — граница перед «Времени действовать мало» соответствует PDF. В английском каноническом Markdown source-000002 граница отсутствует. Дефект источника, не перевода; штатно исправить источник или документировать решение координатора. PDF SHA-256: 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "And the fact that I’m directly below it. There’s little time to act",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "И что я нахожусь прямо под ней.\n\nВремени действовать мало",
               "occurrence": 0
             },
             "resolves": null
