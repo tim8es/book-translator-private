@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "request_id": "71d8ca34c9864dcd9bf8e2031a47f562",
+  "book_slug": "one-does-not-monsieur",
+  "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+  "operation": "review-record",
+  "chapter": 5,
+  "session_id": "chatops-odnm-preface-source2-reviewer-20261204-b8e71c29",
+  "outcome": "PASS",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "source2-protest-style-1-recheck",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Калька устранена: «с явным несогласием» передаёт возражение Эндрю, заметное Калебу; принуждение Комитетом и временной акцент сохранены. Фокусное ревью minor/style: проверены смежные абзацы 693–727, хеши, единственная замена в строке 709 (обратная замена побайтно восстанавливает прежний файл), 549 блоков, ссылки, курсив и зачёркивание в строке 711. Других изменений и новых дефектов в проверенном контексте нет. Полный новый литературный проход не выполнялся.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "it had been struck through under protest and not one moment before the Committee made him.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "зачеркнул он её с явным несогласием и ни мгновением раньше, чем его заставил Комитет.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "d6e0a45bbd88433ea0c8f71f321fe33a",
+          "finding_id": "source2-protest-style-1"
+        }
+      }
+    ]
+  },
+  "source_sha256": "b96f1df828fe08e8e2c92ef6b252930eb2d7196a71d6761e3822b568297af319",
+  "translation_sha256": "5cd33012ff26e0f1e305279406454450a93526dcf797c7d470be44eed27d391c",
+  "claim_sha256": "57a7add297f1935ac3d59a4fa01dacaae419a6a93fd27b77f62b7e8182d797e9"
+}
