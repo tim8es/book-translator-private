@@ -1,0 +1,297 @@
+{
+  "outcome": "CORRECTIONS_REQUIRED",
+  "unit_id": "chapter-000017",
+  "reviewer_session_id": "yfl13-private-reviewer-20261204",
+  "workflow_revision": "20521f143dbd0b06e9c10a60428cf6c0e02d330a",
+  "source_sha256": "290e8264987bedaa7fc28f50fefba186852327e28ffc88d074b5e4c6f1166532",
+  "translation_sha256": "b6415b27f0294fcbef40b205d3be4cae38aef6828d4f07b52cf3e39f403a2119",
+  "reviewed_commit": "57ebad963b2e39cd175a407016710c5ea0afed81",
+  "coverage": {
+    "complete": true,
+    "method": "sequential source-to-translation comparison by paragraph and semantic block; sentence-level comparison of difficult passages; target-language literary polish assessment",
+    "source_lines": 477,
+    "translation_lines": 498,
+    "source_paragraph_blocks": 238,
+    "translation_paragraph_blocks": 238,
+    "sha256_verified": true,
+    "ranges": [
+      {
+        "source_lines": [
+          1,
+          143
+        ],
+        "translation_lines": [
+          1,
+          144
+        ],
+        "scope": "heading, opening notes/link, medical-wing vigil, flashback, Paul, first scene boundary"
+      },
+      {
+        "source_lines": [
+          144,
+          283
+        ],
+        "translation_lines": [
+          145,
+          299
+        ],
+        "scope": "Arian waking, doctor, Rowan's account, medical-wing departure, second scene boundary"
+      },
+      {
+        "source_lines": [
+          284,
+          317
+        ],
+        "translation_lines": [
+          300,
+          333
+        ],
+        "scope": "Arian observes sleeping Caleb, internal reflection, third scene boundary"
+      },
+      {
+        "source_lines": [
+          318,
+          471
+        ],
+        "translation_lines": [
+          334,
+          492
+        ],
+        "scope": "Caleb wakes, reunion, conversation and meal, ending"
+      },
+      {
+        "source_lines": [
+          472,
+          477
+        ],
+        "translation_lines": [
+          493,
+          498
+        ],
+        "scope": "author's chapter end notes and final newline"
+      }
+    ],
+    "notes": "No missing narrative blocks detected in the sequential comparison. All three bt-scene-break markers, opening notes link, flashback italics, emphasized name, dialogue convention and both end-note paragraphs retained. Glossary/style-guide read at reviewed_commit; no mandatory terminology change found. HTML canonical source; chapter-only staging, not canonical acceptance. Source and translation hashes independently computed from complete UTF-8 contents. The different line counts are primarily dialogue formatting, not missing text."
+  },
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "meaning-01",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Утрачена степень медикаментозного подавления сознания: речь не просто о невозможности очнуться, а о глубоком бессознательном состоянии. Сохранить глубину седации и связь с восстановлением после операции.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "the sedatives are keeping him deeply unconscious while he recovers from surgery",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "седативные препараты не дают ему прийти в сознание, пока он восстанавливается после операции",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "style-01",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Противоположный рукав» — буквальная пространственная конструкция, неестественная при описании скрещённых рук. Передать, что одной рукой он сжимает рукав на другой руке.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "one hand clutching onto the opposite sleeve",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "одной рукой вцепился в противоположный рукав",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "meaning-02",
+        "category": "meaning",
+        "severity": "major",
+        "detail": "Reassurance в контексте незавершённого разговора означает потребность в ободрении, успокоении со стороны партнёра, а не абстрактную уверенность самого Калеба. Это существенная для их конфликта эмоциональная мотивация; вернуть межличностный оттенок, не добавляя новой реплики или обещания.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "there was nothing wrong with wanting a little reassurance",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "нет ничего плохого в том, чтобы хотеть хоть немного уверенности",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "style-02",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Сморила его беспокойным сном» — нарушенная сочетаемость: усталость сморила его, после чего он погрузился в беспокойный сон. Сохранить причинность и характер сна в естественной русской конструкции.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "exhaustion finally pulled him into an uneasy sleep",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "усталость наконец не сморила его беспокойным сном",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "style-03",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Ослабляет скрещённые на груди руки» — механическая калька, не описывающая естественного движения тела. Передать постепенное расслабление рук и хватки, не превращая его в резкое движение.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "his arms loosen around himself",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "ослабляет скрещённые на груди руки",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "meaning-03",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Back of his hand — тыльная сторона кисти, не ладони; ладонь обозначает внутреннюю поверхность кисти. Исправить анатомическое обозначение места введения катетера.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "an intravenous line running into the back of his hand",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "капельницу, подведённую к тыльной стороне ладони",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "style-04",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Один из оставшихся под конец людей» — неестественная синтаксическая калька в кратком оперативном докладе Роуэна. Нужна ясная формулировка об одном из последних оставшихся нападавших, без добавления количества или новых обстоятельств.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "One of the last men got behind you",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Один из оставшихся под конец людей оказался у тебя за спиной",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "meaning-04",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Distracted здесь — ситуативная потеря сосредоточенности из-за ссоры, а «был рассеян» звучит как общая характеристика. Сохранить причинную связь с мыслями о Калебе и неспособностью сосредоточиться на происходящем.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "he had been distracted",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "он был рассеян",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "style-05",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Неплотно придерживает» — калька loosely holding, неестественная для описания расслабленной руки спящего. Передать, что он едва придерживает книгу рукой или пальцами без усиления.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "one hand loosely holding its edge",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "одной рукой он неплотно придерживает её за край",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "style-06",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Относительное придаточное грамматически примыкает к рабочему столу, хотя конденсат находится на стакане. Перестроить фразу, явно сохранив расположение стакана и испарину на его стенках.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "the glass of water, sitting on the work table, a faint film of condensation gathering along its sides",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "стакан воды на рабочем столе, на стенках которого выступает лёгкая испарина",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "style-07",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«С тем же ошеломлённым узнаванием» — калька абстрактного существительного, тяжёлая в эмоциональной сцене узнавания. Передать взаимное ошеломление и момент узнавания через естественную конструкцию, сохраняя наблюдаемую реакцию, а не объясняя мысли Ариана.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "Arian looks at him with the same stunned recognition",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Ариан смотрит на него с тем же ошеломлённым узнаванием",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "style-08",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Слишком уж опекающий меня» звучит книжно и громоздко в поддразнивании Калеба. Сохранить шутливое обращение, чрезмерную опеку и титул из глоссария, например через естественную разговорную характеристику сверхзаботливости, без изменения отношения персонажа.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "My over protective Godfather.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Мой слишком уж опекающий меня Крёстный отец.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "style-09",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Присматривать за делами» здесь смещает реплику к надзору за задачами, хотя Ариан иронически говорит о наблюдении за несколькими аспектами жизни Калеба. Вернуть естественный разговорный оборот «Это только одно из того, за чем я попросил их следить» (или равноценный), сохранив неопределённость остальных аспектов.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "That's only one of several things I've asked them to keep an eye on",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Это лишь одно из нескольких дел, за которыми я попросил их присматривать",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  }
+}
