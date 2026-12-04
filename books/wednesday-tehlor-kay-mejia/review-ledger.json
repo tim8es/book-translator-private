@@ -1,6 +1,68 @@
 {
   "schema_version": 1,
   "book_slug": "wednesday-tehlor-kay-mejia",
-  "next_sequence": 1,
-  "records": []
+  "next_sequence": 2,
+  "records": [
+    {
+      "record_id": "c9f39fa85a5745e9b9ed6ca937bc0a84",
+      "sequence": 1,
+      "unit_id": "chapter-000006",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "dc1791a34a5862a4621cb45703e3a7d290d5cdcb078d2be0f00a0d3f63ccdc3f",
+      "translation_sha256": "164f33e1cc08da1bd81f51ade3a35e89effadc1f14897caa3aae9a418fde989b",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewer_session_id": "wednesday-web-reviewer-6b132e6b",
+      "reviewed_at": "2026-12-04T21:40:23Z",
+      "state_revision": "c04821acf78f92091023a4ab9626497316de428c949372b56b4f067071357955",
+      "review_commit": "a803b007b518d3c083705d248007994f495c8091",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "wed-003",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 10. Прежнее замечание устранено частично. Сохраняется неестественная сочетаемость «раздражают нервы». Рекомендуется: «Эти слова действуют мне на нервы, и без того натянутые до предела».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "These words grate against my already frayed nerves.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Эти слова ещё сильнее раздражают мои и без того натянутые нервы.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-009",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 10. Синтаксическая калька нарушает естественность русской литературной речи. Рекомендуется заменить «что для меня хорошо» на «что мне пойдёт на пользу».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "what’s good for me",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "что для меня хорошо",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    }
+  ]
 }
