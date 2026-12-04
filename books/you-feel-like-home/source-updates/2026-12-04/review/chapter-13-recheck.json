@@ -1,0 +1,405 @@
+{
+  "outcome": "PASS",
+  "unit_id": "chapter-000017",
+  "reviewer_session_id": "yfl13-private-reviewer-20261204",
+  "workflow_revision": "20521f143dbd0b06e9c10a60428cf6c0e02d330a",
+  "source_sha256": "290e8264987bedaa7fc28f50fefba186852327e28ffc88d074b5e4c6f1166532",
+  "translation_sha256": "ea6fb827a500663cae65e86de60ac4da2507b1bfac84dfd3cc7c1391a4c6e5df",
+  "reviewed_commit": "38efd798fee15d80746a070f8ff1a0f3dd724ca6",
+  "coverage": {
+    "complete": true,
+    "method": "full sequential re-comparison of all aligned paragraph blocks at exact commit, sentence-level recheck of changed blocks, comparison with rejected translation and Git diff",
+    "source_lines": 477,
+    "translation_lines": 498,
+    "source_paragraph_blocks": 238,
+    "translation_paragraph_blocks": 238,
+    "sha256_verified": true,
+    "previous_translation_sha256_verified": true,
+    "changed_blocks": 13,
+    "unchanged_blocks": 225,
+    "changed_block_numbers": [
+      6,
+      9,
+      55,
+      58,
+      66,
+      76,
+      112,
+      117,
+      145,
+      162,
+      174,
+      207,
+      210
+    ],
+    "ranges": [
+      {
+        "source_lines": [
+          1,
+          143
+        ],
+        "translation_lines": [
+          1,
+          144
+        ],
+        "scope": "heading, opening notes/link, medical-wing vigil, flashback, Paul, first scene boundary"
+      },
+      {
+        "source_lines": [
+          144,
+          283
+        ],
+        "translation_lines": [
+          145,
+          299
+        ],
+        "scope": "Arian waking, doctor, Rowan's account, medical-wing departure, second scene boundary"
+      },
+      {
+        "source_lines": [
+          284,
+          317
+        ],
+        "translation_lines": [
+          300,
+          333
+        ],
+        "scope": "Arian observes sleeping Caleb, internal reflection, third scene boundary"
+      },
+      {
+        "source_lines": [
+          318,
+          471
+        ],
+        "translation_lines": [
+          334,
+          492
+        ],
+        "scope": "Caleb wakes, reunion, conversation and meal, ending"
+      },
+      {
+        "source_lines": [
+          472,
+          477
+        ],
+        "translation_lines": [
+          493,
+          498
+        ],
+        "scope": "author's chapter end notes and final newline"
+      }
+    ],
+    "notes": "All 238 source/target blocks were reopened and compared in order, including all changed passages and 225 byte-identical unchanged blocks. Git comparison to the first review commit showed exactly one modified translation file, 13 additions/13 deletions. All 13 prior findings independently rechecked and closed. No mandatory new defects or regressions detected. Three scene markers, heading, opening notes link, flashback italics, emphasized name, dialogue convention and both final notes preserved. Glossary and style guide checked; no required shared changes. Literary outcome only; not canonical acceptance."
+  },
+  "staging_lineage": {
+    "prior_report_path": "books/you-feel-like-home/source-updates/2026-12-04/review/chapter-13-review.json",
+    "prior_report_commit": "2b57bad4ebb1a9d1834a23d26392573680e197b6",
+    "prior_report_blob_sha": "25c5031610858a16fc310623907b69bf5a349bad",
+    "prior_reviewed_commit": "57ebad963b2e39cd175a407016710c5ea0afed81",
+    "prior_translation_sha256": "b6415b27f0294fcbef40b205d3be4cae38aef6828d4f07b52cf3e39f403a2119",
+    "prior_outcome": "CORRECTIONS_REQUIRED",
+    "canonical_record_id": null,
+    "notes": "The previous report is an append-only staging artifact with no canonical 32-hex review ledger record_id. Do not invent such an ID. The quality report uses null resolves fields and this separate exact Git-bound staging lineage maps every recheck to the prior finding. Canonical ledger recheck requires coordinator reconciliation with a real ledger record, if applicable; this file is not a ledger import or acceptance.",
+    "rechecks": [
+      {
+        "finding_id": "recheck-meaning-01",
+        "prior_finding_id": "meaning-01",
+        "block": 9,
+        "resolved": true
+      },
+      {
+        "finding_id": "recheck-style-01",
+        "prior_finding_id": "style-01",
+        "block": 6,
+        "resolved": true
+      },
+      {
+        "finding_id": "recheck-meaning-02",
+        "prior_finding_id": "meaning-02",
+        "block": 55,
+        "resolved": true
+      },
+      {
+        "finding_id": "recheck-style-02",
+        "prior_finding_id": "style-02",
+        "block": 58,
+        "resolved": true
+      },
+      {
+        "finding_id": "recheck-style-03",
+        "prior_finding_id": "style-03",
+        "block": 66,
+        "resolved": true
+      },
+      {
+        "finding_id": "recheck-meaning-03",
+        "prior_finding_id": "meaning-03",
+        "block": 76,
+        "resolved": true
+      },
+      {
+        "finding_id": "recheck-style-04",
+        "prior_finding_id": "style-04",
+        "block": 112,
+        "resolved": true
+      },
+      {
+        "finding_id": "recheck-meaning-04",
+        "prior_finding_id": "meaning-04",
+        "block": 117,
+        "resolved": true
+      },
+      {
+        "finding_id": "recheck-style-05",
+        "prior_finding_id": "style-05",
+        "block": 145,
+        "resolved": true
+      },
+      {
+        "finding_id": "recheck-style-06",
+        "prior_finding_id": "style-06",
+        "block": 162,
+        "resolved": true
+      },
+      {
+        "finding_id": "recheck-style-07",
+        "prior_finding_id": "style-07",
+        "block": 174,
+        "resolved": true
+      },
+      {
+        "finding_id": "recheck-style-08",
+        "prior_finding_id": "style-08",
+        "block": 210,
+        "resolved": true
+      },
+      {
+        "finding_id": "recheck-style-09",
+        "prior_finding_id": "style-09",
+        "block": 207,
+        "resolved": true
+      }
+    ]
+  },
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "recheck-meaning-01",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Степень бессознательного состояния и причинная связь с седацией и восстановлением восстановлены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "the sedatives are keeping him deeply unconscious while he recovers from surgery",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "седативные препараты поддерживают его в глубоком бессознательном состоянии, пока он восстанавливается после операции",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "recheck-style-01",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Естественная эллиптическая конструкция; положение рук и сила хватки сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "one hand clutching onto the opposite sleeve",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "одной рукой крепко сжал рукав на другой",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "recheck-meaning-02",
+        "category": "meaning",
+        "severity": "major",
+        "detail": "Восстановлена потребность в успокоении со стороны партнёра; контекст последующего ожидания и тревоги подтверждает адресата, нового обещания или объяснения не добавлено. Major закрыт.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "there was nothing wrong with wanting a little reassurance",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "нет ничего плохого в том, что ему хочется, чтобы Ариан хоть немного его успокоил",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "recheck-style-02",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Сочетаемость исправлена, причинность, длительность плача и беспокойный характер сна сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "exhaustion finally pulled him into an uneasy sleep",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "от усталости он наконец не провалился в беспокойный сон",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "recheck-style-03",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Движение передано понятно; постепенность поддержана словами «очень медленно» в том же предложении.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "his arms loosen around himself",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "расслабляет скрещённые на груди руки и разжимает пальцы, державшие рукава",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "recheck-meaning-03",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Место введения соответствует оригиналу, анатомическое противоречие устранено.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "an intravenous line running into the back of his hand",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "капельницу, подведённую к тыльной стороне кисти",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "recheck-style-04",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Устранена синтаксическая калька; принадлежность и последовательность событий не изменены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "One of the last men got behind you",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Один из последних оставшихся нападавших оказался у тебя за спиной",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "recheck-meaning-04",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Ситуативная потеря концентрации передана, связь со ссорой в предыдущей части предложения сохранена.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "he had been distracted",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "он не мог сосредоточиться",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "recheck-style-05",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Естественное описание расслабленной хватки спящего, без изменения положения книги.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "one hand loosely holding its edge",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "одной рукой он едва придерживает её за край",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "recheck-style-06",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Придаточное однозначно относится к стакану; место и визуальная деталь сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "the glass of water, sitting on the work table, a faint film of condensation gathering along its sides",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "стоящий на рабочем столе стакан воды, на стенках которого выступает лёгкая испарина",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "recheck-style-07",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Калька устранена, узнавание и взаимное ошеломление переданы без добавления внутреннего объяснения.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Arian looks at him with the same stunned recognition",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Ариан, узнав его, смотрит на него с таким же ошеломлением",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "recheck-style-08",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Поддразнивание звучит естественнее; чрезмерная забота и титул сохранены, ирония поддержана контекстом.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "My over protective Godfather.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Мой чересчур заботливый Крёстный отец.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "recheck-style-09",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Надзор за аспектами жизни Калеба передан вместо присмотра за делами; неопределённость прочих аспектов сохранена. Вариант несколько буквальный, но понятный в устной реплике и не требует обязательной правки.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "That's only one of several things I've asked them to keep an eye on",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Это лишь одна из нескольких вещей, за которыми я попросил их следить",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  }
+}
