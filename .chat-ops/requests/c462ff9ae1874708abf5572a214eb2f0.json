@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "request_id": "c462ff9ae1874708abf5572a214eb2f0",
+  "book_slug": "one-does-not-monsieur",
+  "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+  "operation": "review-record",
+  "chapter": 5,
+  "session_id": "chatops-odnm-preface-source2-reviewer-20261204-b8e71c29",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "source2-protest-style-1",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Под протестом» — неидиоматичная калька under protest. Передать несогласие Эндрю: «зачеркнул он её с явным несогласием и ни мгновением раньше, чем его заставил Комитет». Дефект старый. Единственный дифф обеих версий — 4 тильды в строке 711, курсив и зачёркивание верны. Исторические хеши и 26 закрытых привязок подтверждены. Объём: полный побайтовый дифф и литературная проверка смежного контекста, не полный новый проход главы. Исторический PASS не перенесён.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "it had been struck through under protest and not one moment before the Committee made him.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "зачеркнул он её под протестом и ни мгновением раньше, чем его заставил Комитет.",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "b96f1df828fe08e8e2c92ef6b252930eb2d7196a71d6761e3822b568297af319",
+  "translation_sha256": "7f393b17e22bfe771c24b4e8bf31d426775e137ea2b2a89469b3155aa0ba3837",
+  "claim_sha256": "91f83ed175695cac6bd5d6bb2be7110cc1b1bb80fdf8e36e655c8dc16f36254c"
+}
