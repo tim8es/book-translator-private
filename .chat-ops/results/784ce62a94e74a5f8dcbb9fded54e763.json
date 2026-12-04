@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "request_id": "784ce62a94e74a5f8dcbb9fded54e763",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "cbf0cca18ab060bf30f6e8c1367a80e1ded7de131d06d16310f98cca0bf38feb",
+    "record": {
+      "correction_round": 1,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Калька устранена: новая формулировка передаёт воспринимаемый Арианом знак продолжать ухаживания, сохраняя ограничительное only и шутливую интонацию третьего правила. В контексте соседних предложений смысл не расширен и не сужен.",
+            "id": "encouragement-1-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "encouragement-1",
+              "record_id": "ac49953435dc483fbbaaa73fe6516175"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He will only take it as encouragement."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он лишь примет это за знак, что можно продолжать."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неидиоматичная сочетаемость устранена. «Очаровывает всех, но ни с кем не близок» естественно передаёт контраст всеобщего обаяния и отсутствия близости, не добавляя намеренного обольщения в данном контексте.",
+            "id": "charming-1-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "charming-1",
+              "record_id": "ac49953435dc483fbbaaa73fe6516175"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb de Blanchemer is charming to everyone and close to no one."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб де Бланшмер очаровывает всех, но ни с кем не близок."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Цель авторского выбора национальностей теперь выражена прямо, без оценочного оттенка «под стать». Соседнее объяснение английской фамилии и переименования подтверждает именно эту связь; пол автора не добавлен. Полное повторное сравнение метаданных, аннотации и примечаний с исходником не выявило дополнительных обязательных исправлений; порядок 57 ссылок, 35 текстовых блоков, смысловое выделение и статистика сохранены.",
+            "id": "school-fit-1-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "school-fit-1",
+              "record_id": "ac49953435dc483fbbaaa73fe6516175"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "to suit their schools."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "чтобы их национальности соответствовали школам."
+            }
+          }
+        ]
+      },
+      "record_id": "171588a27e8640eaade8959c812a7db1",
+      "review_commit": "94fc574fc0d9e1707bf9f13ef9c7fe94f66c1a7e",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewed_at": "2026-12-04T14:59:58Z",
+      "reviewer_session_id": "chatops-odnm-preface-source2-reviewer-20261204-b8e71c29",
+      "sequence": 19,
+      "source_sha256": "2c6c7fa11ff34f9ae2fefc080c4e098d6297ff7c7c859945b1b95e99060a2109",
+      "state_revision": "8cb629ff18b1880d59e1cb240fe5abe3665048020242765e2b2ac7f7cbc0f2e9",
+      "supersedes_record_id": "ac49953435dc483fbbaaa73fe6516175",
+      "translation_sha256": "4c0d5626b70ed69cd2ae28cece04fc29f6756fcc775f18e25f18d7950aaeb777",
+      "unit_id": "chapter-000001",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d"
+    }
+  },
+  "error": null
+}
