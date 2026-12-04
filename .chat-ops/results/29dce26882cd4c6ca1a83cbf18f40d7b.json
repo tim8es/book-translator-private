@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "request_id": "29dce26882cd4c6ca1a83cbf18f40d7b",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "aab1a10c1f1a9645765ae0e8bfd9bff5dcaa91a418e303ff0cdab0383cd6f157",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "В контексте флирта encouragement — знак, что ухаживания можно продолжать, а не формальное поощрение. Существительное «поощрение» создаёт несвойственный авторской шутке канцелярский оттенок. Исправить, например: «Он лишь примет это за знак, что можно продолжать».",
+            "id": "encouragement-1",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He will only take it as encouragement."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он только воспримет это как поощрение."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неидиоматичная сочетаемость «обаятелен со всеми»; обаятельным можно быть в чьих-либо глазах, а не со всеми. Сохранить противопоставление всеобщего обаяния и отсутствия близости: «Калеб де Бланшмер очаровывает всех, но ни с кем не близок».",
+            "id": "charming-1",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb de Blanchemer is charming to everyone and close to no one."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб де Бланшмер обаятелен со всеми и ни с кем не близок."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Автор объясняет, что национальности персонажей были выбраны с учётом их школ. «Под стать их школам» привносит оттенок соответствия по достоинствам/характеру вместо мотивировки авторского выбора. Передать причинно-целевую связь, например: «…а Ариан — русский и учится в Дурмстранге: я выбрала им национальности соответственно их школам» (избегать указания пола автора, если он не установлен: «…чтобы их национальности соответствовали школам»).",
+            "id": "school-fit-1",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "to suit their schools."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "под стать их школам."
+            }
+          }
+        ]
+      },
+      "record_id": "ac49953435dc483fbbaaa73fe6516175",
+      "review_commit": "72dc76ae9f63886d107e7d98a800528859015919",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewed_at": "2026-12-04T14:50:13Z",
+      "reviewer_session_id": "chatops-odnm-preface-source2-reviewer-20261204-b8e71c29",
+      "sequence": 18,
+      "source_sha256": "2c6c7fa11ff34f9ae2fefc080c4e098d6297ff7c7c859945b1b95e99060a2109",
+      "state_revision": "37c487a9fb113fa3a95d6cba74a350c2df6e21f53930b2aaf2474cbf8afc7190",
+      "supersedes_record_id": "c4b03697d25541ea8d3070ad34e8c878",
+      "translation_sha256": "c2d4db9cc47c20f7adc654e49e600e34375f7bf10662308c59e08b287bb36a2e",
+      "unit_id": "chapter-000001",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d"
+    }
+  },
+  "error": null
+}
