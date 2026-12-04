@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "request_id": "71d8ca34c9864dcd9bf8e2031a47f562",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "617e471de6b178651bc7aa3bd914253e71cee89b7a753f04517e2d3bc05f8a71",
+    "record": {
+      "correction_round": 3,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Калька устранена: «с явным несогласием» передаёт возражение Эндрю, заметное Калебу; принуждение Комитетом и временной акцент сохранены. Фокусное ревью minor/style: проверены смежные абзацы 693–727, хеши, единственная замена в строке 709 (обратная замена побайтно восстанавливает прежний файл), 549 блоков, ссылки, курсив и зачёркивание в строке 711. Других изменений и новых дефектов в проверенном контексте нет. Полный новый литературный проход не выполнялся.",
+            "id": "source2-protest-style-1-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "source2-protest-style-1",
+              "record_id": "d6e0a45bbd88433ea0c8f71f321fe33a"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "it had been struck through under protest and not one moment before the Committee made him."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "зачеркнул он её с явным несогласием и ни мгновением раньше, чем его заставил Комитет."
+            }
+          }
+        ]
+      },
+      "record_id": "544c8352bc3f420dbc1e83e00d8348c2",
+      "review_commit": "107ec62fb849cb36c51296fa4abae1420071a3a4",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewed_at": "2026-12-04T15:21:14Z",
+      "reviewer_session_id": "chatops-odnm-preface-source2-reviewer-20261204-b8e71c29",
+      "sequence": 21,
+      "source_sha256": "b96f1df828fe08e8e2c92ef6b252930eb2d7196a71d6761e3822b568297af319",
+      "state_revision": "1505801fcd43b3432caaf1623e82796dc8179fc0259346822cc956138e91c609",
+      "supersedes_record_id": "d6e0a45bbd88433ea0c8f71f321fe33a",
+      "translation_sha256": "5cd33012ff26e0f1e305279406454450a93526dcf797c7d470be44eed27d391c",
+      "unit_id": "chapter-000005",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d"
+    }
+  },
+  "error": null
+}
