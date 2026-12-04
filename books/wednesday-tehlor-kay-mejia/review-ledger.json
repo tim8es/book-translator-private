@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "wednesday-tehlor-kay-mejia",
-  "next_sequence": 5,
+  "next_sequence": 7,
   "records": [
     {
       "record_id": "c9f39fa85a5745e9b9ed6ca937bc0a84",
@@ -405,6 +405,896 @@
             },
             "translation_anchor": {
               "quote": "перерасти каждый из этих ярлыков",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "b6606f4222cf493d869bd35f19463cbe",
+      "sequence": 5,
+      "unit_id": "chapter-000008",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "e440347b560887258b4da37f37e88633e71ee7b37ee207496cc13aeba9bcd124",
+      "translation_sha256": "de13cf3b6b8755d30ec79cbb9e0850bb4950051d3034c4f22109d62b1dffa495",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewer_session_id": "wednesday-web-reviewer-6b132e6b",
+      "reviewed_at": "2026-12-04T22:05:20Z",
+      "state_revision": "d9461349d16d613281935d7d9e1de3efa566c4f0c9a7c8dbde9f8ebe414e5387",
+      "review_commit": "d3ce4c83142f66b1df48f49896685274f6377496",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "wed-u008-001",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Стр. 26, 28. Имя отличается от принятых unit 005–006 («Уэнсдэй»). Исправить оба употребления Уэнсдей (также «Ты Уэнсдей, да?»).",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Point to Wednesday",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Очко Уэнсдей",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-002",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Стр. 25, 28, 30. В unit 007 в проверенной версии фамилия Баркли, здесь Барклай. Согласовать единое написание с координатором и распространить решение на все употребления; это дефект согласованности, а не утверждение об ошибочности одной транслитерации самой по себе.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I recognize Bianca Barclay immediately",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Бьянку Барклай",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-003",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Стр. 23–33. В принятых unit 005–006 используется «Невермор» в кавычках. В unit 008 название оформляется без кавычек. Восстановить согласованное оформление названия с учётом падежа.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Nevermore Academy",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "академии Невермор",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-004",
+            "category": "structure",
+            "severity": "major",
+            "detail": "Стр. 23. PDF отделяет действие Энид от реплики Торнхилл отдельным абзацем. В переводе они слиты, из-за чего реплика может быть приписана Энид. Вынести реплику в отдельный Markdown-абзац. Аналогично восстановить самостоятельные абзацы при смене говорящего и авторского плана во всём разделе: одиночный LF не гарантирует отдельный абзац при сборке (например, обмен репликами с Роуэном на стр. 28, с Ксавье на стр. 30). Сверять с PDF, не с дефектной разбивкой извлечённого исходника.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Enid retracts her claws with a glare. “I’m Ms. Thornhill.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Энид с гневным взглядом втягивает когти. — Я мисс Торнхилл.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-005",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Стр. 24. Указано время выключения света, не обязательно отхода ко сну. Предлагается «Свет гасим в десять».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Lights off at ten",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Отбой в десять",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-006",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 24. Английская калька. Предлагается «Я говорю это в качестве комплимента».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I mean it as a compliment",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я имею в виду комплимент",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-007",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 24. «Улыбаться с рвением» — неестественная сочетаемость. Предлагается «с улыбкой, в которой столько энтузиазма, что становится неловко».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "smiling with an embarrassing amount of eagerness",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "улыбаясь с таким рвением, что становится неловко",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-008",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 26. Буквальное «ложатся перед ней» смешивается с русским фразеологизмом. Предлагается «обычно люди покорно позволяют ей вытирать о себя ноги».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "people usually lie down and let her trample all over them",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "обычно люди ложатся перед ней и позволяют ей вытирать о себя ноги",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-009",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 26. Неестественный оборот. Предлагается «насколько она оглядывается на свою публику».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "how aware she is of her audience",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "насколько она держит в уме свою публику",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-010",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 29. Случайная тавтология. Предлагается «Я быстро сажусь, понимая, что лёжа оказываюсь в невыгодном положении».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I sit up quickly, aware that my prone position leaves me at a disadvantage.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я быстро сажусь, сознавая, что лежачее положение ставит меня в невыгодное положение.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-011",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Стр. 30. Введена конкретная неизвестная причина вместо общей загадочности обстоятельств. Предлагается «загадочным образом разорвал отношения»; сохранить отличие от общего описания расставания в unit 007.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the boy who mysteriously ended his relationship",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "мальчик, который по загадочной причине разорвал отношения",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-012",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Стр. 32. Неясно, что Уэнсдэй считывает жесты Вещи, а не сама произносит или показывает слово. Предлагается «Успеваю разобрать слово *беспокоятся* и закатываю глаза».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I get as far as the word worried before I roll my eyes.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Дойдя до слова «беспокоятся», я закатываю глаза.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-013",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 33. Тяжёлая конструкция нарушает сжатую образность. Предлагается «На неизменной шахматной доске в моём сознании меняется расклад»; сохранить новую фигуру рядом с ферзём.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "The perpetual chessboard in my mind reorients",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Шахматная доска, неизменно присутствующая у меня в голове, перестраивается",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-014",
+            "category": "structure",
+            "severity": "major",
+            "detail": "Стр. 24–25. В PDF после «Great talk» изображение летучих мышей обозначает переход к новой сцене. В переводе отсутствует разделитель. Вставить отдельный канонический Markdown-разделитель сцен перед этим абзацем.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "When I arrive at the Fencing Hall for my first class",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Когда я прихожу в фехтовальный зал на своё первое занятие",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-015",
+            "category": "structure",
+            "severity": "major",
+            "detail": "Стр. 29. В PDF виньетка летучих мышей после потери сознания отделяет следующую сцену. Восстановить отдельный Markdown-разделитель перед этим абзацем.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "The next thing I know, I’m awakening in the infirmary",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Очнувшись в медпункте",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-016",
+            "category": "structure",
+            "severity": "major",
+            "detail": "Стр. 31. В PDF виньетка летучих мышей отделяет возвращение в общежитие. Восстановить отдельный Markdown-разделитель перед этим абзацем.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Once I’m finally released from the clutches of the school nurse",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Когда я наконец вырываюсь из лап школьной медсестры",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-017",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 24. В PDF выделено smothering; восстановить курсив «душит», подчёркивающий переход от метафоры к буквальной угрозе.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "She’s been smothering me with hospitality",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она душит меня своим гостеприимством",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-018",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 25. В PDF выделено else. Восстановить акцент на «Ещё».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Anyone else want to challenge me?",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ещё кто-нибудь хочет бросить мне вызов?",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-019",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 27. В PDF выделено knows. Восстановить курсив «знает».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "She knows her weakness",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она знает своё слабое место",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-020",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 28. Воображаемая надпись выделена курсивом. Сохранить выделение; написание фамилии согласовать с unit 007.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Bianca Barclay Was Here",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Здесь была Бьянка Барклай",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-021",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 30. В PDF выделено you. Восстановить курсив «ты».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "which means you tackled me out of the way",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "а значит, ты сбил меня с ног",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-022",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 31. В PDF выделено I. Восстановить акцент на «Мне».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I loved the scent of a decaying rose wreath",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мне нравился запах увядающего венка из роз",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-023",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 32. В PDF выделено Thing при первом обращении. Восстановить курсив имени «Вещь».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Hello, Thing,",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Здравствуй, Вещь,",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-024",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 32. В PDF worried выделено курсивом; восстановить выделение одновременно со смысловой правкой.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the word worried",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "слова «беспокоятся»",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-025",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 32. В PDF повторно выделено worried. Восстановить акцент на «беспокоятся».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "My parents aren’t worried about me",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мои родители обо мне не беспокоятся",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u008-026",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 33. В PDF course выделено курсивом. Восстановить смысловой акцент «Конечно».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Of course I have a plan",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Конечно, у меня есть план",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "6bcb98b84b38467095c3905247e61108",
+      "sequence": 6,
+      "unit_id": "chapter-000009",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "c8a24ceb8bff04b370fa8ca3bab4d78e8b33a109ebd32b45032ad82d6c20645d",
+      "translation_sha256": "47f6730ea3624134e943de09e45679a422dc37a8e4e4248b832a077c3515acdf",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewer_session_id": "wednesday-web-reviewer-6b132e6b",
+      "reviewed_at": "2026-12-04T22:05:20Z",
+      "state_revision": "d9461349d16d613281935d7d9e1de3efa566c4f0c9a7c8dbde9f8ebe414e5387",
+      "review_commit": "d3ce4c83142f66b1df48f49896685274f6377496",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "wed-u009-001",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 34. Смешаны образы больного места и подставления под удар, «вступительная светская беседа» звучит канцелярски. Предлагается: «Бить по больным местам, которые они сами выдают в первые минуты непринуждённой беседы».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Prey on the obvious wounds they offer up along with the introductory small talk.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Бить по очевидным больным местам, которые они сами подставляют под удар во время вступительной светской беседы.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-002",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Стр. 34. Неясная отсылка «это» в сочетании с «испытывала на психологах» заслоняет проверенную тактику. Предлагается «с которыми я прежде проделывала этот трюк».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I’ve tried it on in the past",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "на которых я прежде это испытывала",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-003",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 35. Контрфактическое презрение выражено как вопрос будущей способности. Предлагается «Как будто я вообще способна уважать человека, который подбирает ремешок часов в тон мокасинам».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "As if I could ever respect someone who coordinates her watch band and loafers.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Как будто я когда-нибудь смогу уважать человека, который подбирает ремешок часов в тон мокасинам.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-004",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 35. Канцелярское «пребывание в котором» ломает лаконичный афоризм. Предлагается «Мир — это место, которое приходится терпеть» или «Мир нужно просто терпеть»; одновременно сохранить курсив «Мир».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "The world is a place that must be endured.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мир — это место, пребывание в котором надо перетерпеть.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-005",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Стр. 36. Идиома выражает именно сильное отвращение или неприятие; нейтральные «мурашки» допускают приятное волнение. Предлагается «От этой оценки меня передёргивает».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "This assessment makes my skin crawl.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "От этой оценки у меня мурашки по коже.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-006",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 37. Синтаксически неверно оформлена внутренняя речь, а «думаю я, не сказать ли» нарушает естественность. Предлагается «*Ты умрёшь*, — едва не говорю я ему» либо «Я подумываю сказать ему: *Ты умрёшь*»; второй вариант точнее сохраняет стадию обдумывания.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "You’re going to die, I think about telling him.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ты умрёшь, — думаю я, не сказать ли ему об этом.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-007",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Стр. 38. Источник не говорит, что Тайлер сам способен устранить неисправность. Предлагается «Пока её не починят, четверной не сделаю».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Can’t do a quad until it’s fixed.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Пока не починю, четверной не сделаю.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-008",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 38. Буквальное «предстаёт перед ними в миниатюрной упаковке» перегружает шутку. Предлагается «Люди не ценят эффективность по достоинству. Особенно в миниатюрной упаковке с косичками»; сохранить самоироничную метафору.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "People don’t value efficiency as much as they should. Especially when it comes in diminutive packages with pigtails.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Люди не ценят эффективность так, как следовало бы. Особенно когда она предстаёт перед ними в миниатюрной упаковке с косичками.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-009",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Стр. 39. Storefronts — фасады торговых заведений, а не только остеклённые витрины; frontier обозначает историческую границу освоения. Предлагается «обшарпанных фасадов лавок, стилизованных под поселения колониального фронтира».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "shabby, colonial frontier–themed storefronts",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "обшарпанных витрин, стилизованных под колониальное пограничье",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-010",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 40. Случайная синтаксическая громоздкость «облегчает задачу превратить» и повтор «силу». Предлагается «Зачем тратить собственные силы, когда противник сам позволяет так легко обратить его силу против него?».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "No need to use my own force when your opponent makes theirs so easy to weaponize.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Незачем использовать собственную силу, когда противник так облегчает задачу превратить его силу в оружие.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-011",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Стр. 41. Сочетание должностей без необходимого синтаксического оформления затрудняет чтение. Предлагается «моя достопочтенная директриса, она же шофёр» или «моя достопочтенная директор, она же шофёр»; сохранить сарказм.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "my esteemed principal-slash-chauffeur",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "моя достопочтенная директор по совместительству шофёр",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-012",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 35. В PDF мысль Really reinventing the wheel here выделена курсивом. Восстановить курсив «Ну прямо изобретает велосипед».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Really reinventing the wheel here, I think.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ну прямо изобретает велосипед, думаю я.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-013",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 35. В PDF акцент me. Восстановить курсив «меня».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I hope you don’t think of me as your adversary",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "надеюсь, ты не считаешь меня своим противником",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-014",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 35. В PDF выделено think, подхватывающее реплику психолога о мыслях. Восстановить акцент «считаю» либо «думаю».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I think this is a waste of time.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я считаю это пустой тратой времени.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-015",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 35. В PDF выделено The world. Восстановить курсив «Мир», одновременно с литературной правкой.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "The world is a place that must be endured.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мир — это место, пребывание в котором надо перетерпеть.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-016",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 35. В PDF выделено personal philosophy. Восстановить курсив «личная философия».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "And my personal philosophy is kill or be killed.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "А моя личная философия — убей или будешь убит.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-017",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 36. В PDF выделено Dalton. Восстановить курсив имени «Далтон».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "People like Dalton shouldn’t procreate.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Таким, как Далтон, не следует размножаться.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-018",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 37. В PDF выделено hot chocolate. Восстановить курсив «горячим шоколадом».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "She offered to take me for hot chocolate after my session.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она предложила после сеанса угостить меня горячим шоколадом.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-019",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 37. В PDF выделено she. Восстановить курсив «она».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Even she wouldn’t expect me to get out within eight minutes",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Но даже она не ожидает, что я выберусь оттуда за восемь минут",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-020",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 37. В PDF выделена внутренняя реплика You’re going to die. Восстановить курсив «Ты умрёшь» одновременно с исправлением синтаксиса.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "You’re going to die, I think about telling him.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ты умрёшь, — думаю я, не сказать ли ему об этом.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-021",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 38. В PDF выделено He’ll do. Восстановить курсив «Сгодится».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "He’ll do, I think.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Сгодится, думаю я.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-022",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 40. В PDF выделено owns. Восстановить акцент на «принадлежит».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "My dad owns Pilgrim World!",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "«Мир пилигримов» принадлежит моему отцу!",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-023",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 41. В PDF выделено A sheriff’s son. Восстановить курсив «Сын шерифа».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "A sheriff’s son, I think.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Сын шерифа, думаю я.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-024",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 41. В PDF выделено maybe in another life. Восстановить курсив «может быть, в другой жизни».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "a maybe in another life look",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "взгляд, означающий «может быть, в другой жизни»",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-025",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 41. В PDF выделено Now. Восстановить курсив «Теперь».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Now he can see me.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Теперь он меня видит.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wed-u009-026",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Стр. 42. В PDF повторённое оскорбление Goddamn weirdo выделено курсивом как эхо предыдущей встречи. Восстановить курсив «Чёртова ненормальная».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "His sour breath in my face. Goddamn weirdo.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Его кислое дыхание мне в лицо. Чёртова ненормальная.",
               "occurrence": 0
             },
             "resolves": null
