@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "request_id": "784ce62a94e74a5f8dcbb9fded54e763",
+  "book_slug": "one-does-not-monsieur",
+  "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+  "operation": "review-record",
+  "chapter": 1,
+  "session_id": "chatops-odnm-preface-source2-reviewer-20261204-b8e71c29",
+  "outcome": "PASS",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "encouragement-1-recheck",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Калька устранена: новая формулировка передаёт воспринимаемый Арианом знак продолжать ухаживания, сохраняя ограничительное only и шутливую интонацию третьего правила. В контексте соседних предложений смысл не расширен и не сужен.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "He will only take it as encouragement.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Он лишь примет это за знак, что можно продолжать.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "ac49953435dc483fbbaaa73fe6516175",
+          "finding_id": "encouragement-1"
+        }
+      },
+      {
+        "id": "charming-1-recheck",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Неидиоматичная сочетаемость устранена. «Очаровывает всех, но ни с кем не близок» естественно передаёт контраст всеобщего обаяния и отсутствия близости, не добавляя намеренного обольщения в данном контексте.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Caleb de Blanchemer is charming to everyone and close to no one.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Калеб де Бланшмер очаровывает всех, но ни с кем не близок.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "ac49953435dc483fbbaaa73fe6516175",
+          "finding_id": "charming-1"
+        }
+      },
+      {
+        "id": "school-fit-1-recheck",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Цель авторского выбора национальностей теперь выражена прямо, без оценочного оттенка «под стать». Соседнее объяснение английской фамилии и переименования подтверждает именно эту связь; пол автора не добавлен. Полное повторное сравнение метаданных, аннотации и примечаний с исходником не выявило дополнительных обязательных исправлений; порядок 57 ссылок, 35 текстовых блоков, смысловое выделение и статистика сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "to suit their schools.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "чтобы их национальности соответствовали школам.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "ac49953435dc483fbbaaa73fe6516175",
+          "finding_id": "school-fit-1"
+        }
+      }
+    ]
+  },
+  "source_sha256": "2c6c7fa11ff34f9ae2fefc080c4e098d6297ff7c7c859945b1b95e99060a2109",
+  "translation_sha256": "4c0d5626b70ed69cd2ae28cece04fc29f6756fcc775f18e25f18d7950aaeb777",
+  "claim_sha256": "ea544baa9ccc045428f4b8ba203d95bc6646349c3a2addf8ef2cef3ee6e4d95c"
+}
