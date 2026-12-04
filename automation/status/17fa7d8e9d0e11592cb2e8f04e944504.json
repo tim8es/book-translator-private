@@ -3,12 +3,12 @@
   "job_id": "17fa7d8e9d0e11592cb2e8f04e944504",
   "book_slug": "the-paper-planet-synthetic-smoke-test",
   "state": "running",
-  "phase": "model-call-reserved",
-  "failures": 1,
+  "phase": "model-retry",
+  "failures": 2,
   "correction_rounds": {},
   "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
   "source_sha256": "bf0e436f560c96c536dfc059eeaa17f297d420820e71f6f3ae03a8fe5be5280a",
-  "updated_at": "2026-12-04T20:52:35.015932+00:00",
+  "updated_at": "2026-12-04T20:52:36.646748+00:00",
   "queue_snapshot": {
     "extracted": 1,
     "reviewed": 0,
@@ -16,12 +16,7 @@
     "correction_candidates": 0,
     "awaiting_promotion": 0
   },
-  "active": {
-    "role": "translator",
-    "chapter": 1,
-    "session_id": "auto-17fa7d8e9d0e-translator-dd14f18e",
-    "unit_id": "chapter-000001"
-  },
+  "active": null,
   "model_calls_started": 2,
   "prompt_context": {
     "role": "translator",
@@ -43,7 +38,7 @@
     "route": "primary",
     "request_chars": 26086,
     "outcome": "model_error",
-    "duration_ms": 134
+    "duration_ms": 73
   },
   "provider_call_metrics": [
     {
@@ -53,6 +48,14 @@
       "request_chars": 26086,
       "outcome": "model_error",
       "duration_ms": 134
+    },
+    {
+      "unit_id": "chapter-000001",
+      "role": "translator",
+      "route": "primary",
+      "request_chars": 26086,
+      "outcome": "model_error",
+      "duration_ms": 73
     }
   ],
   "execution_metrics": {
@@ -60,13 +63,14 @@
     "since": "2026-12-04T20:52:29.087532+00:00",
     "api": {
       "translator": {
-        "completed_calls": 1,
-        "errors": 1,
-        "duration_ms": 134,
-        "request_chars": 26086
+        "completed_calls": 2,
+        "errors": 2,
+        "duration_ms": 207,
+        "request_chars": 52172
       }
     },
     "accepted_operations": {}
   },
-  "blocked_unit_id": "chapter-000001"
+  "blocked_unit_id": "chapter-000001",
+  "last_error": "model HTTP status 404"
 }
