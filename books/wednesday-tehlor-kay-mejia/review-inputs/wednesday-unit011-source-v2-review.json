@@ -1,0 +1,109 @@
+{
+  "evidence_version": 2,
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "wed-u011-s2-001",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "Название школы в принятом переводе оформлено «Невермор». Во всех употреблениях этой главы кавычки отсутствуют; восстановить согласованное оформление с падежными формами.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "the Nevermore students",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "ученикам Невермора",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u011-s2-002",
+      "category": "structure",
+      "severity": "major",
+      "detail": "Разные говорящие соединены одиночным LF внутри Markdown-абзаца, который при стандартной сборке может быть свёрнут в пробел. Разделить пустой строкой; аналогично все одиночные LF между самостоятельными репликами/авторским текстом в главе (встречи с Ксавье и Тайлером, разговор с Роуэном). Не разрывать реплику и её авторскую ремарку. Границы английского извлечения также не считать точным образцом.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "“Are you sure you can trust this normie?” Enid asks skeptically. “I trust that I can handle myself,”",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "— Ты уверена, что этому нормису можно доверять? — скептически спрашивает Энид.\n— Я уверена, что могу за себя постоять,",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u011-s2-003",
+      "category": "meaning",
+      "severity": "minor",
+      "detail": "Оборот catching fire в оригинале допускает отнесение к фонтану/сцене в целом; перевод однозначно утверждает, что вспыхивает труп. Сохранить неопределённость видения: «Фонтан с плавающим в нём трупом — эффектная вспышка пламени» либо иной вариант без необоснованного уточнения.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "A fountain with a corpse floating in it, catching fire in dramatic fashion.",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Фонтан с плавающим в нём трупом, который эффектно вспыхивает.",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u011-s2-004",
+      "category": "structure",
+      "severity": "minor",
+      "detail": "PDF физ. стр. 53, y≈465.1 pt: Rowan выделено курсивом. «Именно» передаёт смысл, но графический акцент утрачен; выделить «Роуэн». PDF SHA-256: 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "why would Rowan be attacking me?",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "почему именно Роуэн на меня нападает?",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u011-s2-005",
+      "category": "structure",
+      "severity": "minor",
+      "detail": "PDF физ. стр. 54, y≈238.6 pt: destiny выделено курсивом. Восстановить акцент «суждено». PDF SHA-256: 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "it was my destiny to stop this girl",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "мне суждено остановить эту девушку",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u011-s2-006",
+      "category": "style",
+      "severity": "minor",
+      "detail": "В русском безличном обороте «меня ударяет затылком» неестественное управление, а воздействующая сила перестаёт быть явной. Предлагается «Невидимая сила с размаху прижимает мой затылок к дереву и всё сильнее сдавливает горло» либо «От напора силы я ударяюсь затылком о дерево, а горло сдавливает всё сильнее»; сохранить удар и воздействие телекинеза.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "The pressure slams my head back into the tree and tightens around my throat.",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Меня с силой ударяет затылком о дерево, а давление на горло усиливается.",
+        "occurrence": 0
+      },
+      "resolves": null
+    }
+  ]
+}
