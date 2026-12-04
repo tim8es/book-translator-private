@@ -1,6 +1,6 @@
 # Авторские права
 
-WEDNESDAY © 2022–2024 MGM Television Entertainment Inc. WEDNESDAY является товарным знаком Tee & Charles Addams Foundation. Wednesday: A Novelization of Season One («Уэнсдэй: новеллизация первого сезона») © 2024 Metro-Goldwyn-Mayer Studios Inc. Все права защищены.
+WEDNESDAY © 2022–2024 MGM Television Entertainment Inc. WEDNESDAY является товарным знаком Tee & Charles Addams Foundation. *Wednesday: A Novelization of Season One* («Уэнсдэй: новеллизация первого сезона») © 2024 Metro-Goldwyn-Mayer Studios Inc. Все права защищены.
 
 METRO-GOLDWYN-MAYER является товарным знаком Metro-Goldwyn-Mayer Lion Corp. © 2024 Metro-Goldwyn-Mayer Studios Inc. Все права защищены.
 
@@ -14,9 +14,9 @@ WEDNESDAY является товарным знаком Tee & Charles Addams Fo
 
 Это художественное произведение. Имена, персонажи, места и события являются либо плодом воображения авторов, либо используются в вымышленном контексте. Любое сходство с реальными людьми, живыми или умершими, событиями или местами совершенно случайно.
 
-Посетите наш сайт! GetUnderlined.com
+Посетите наш сайт! [GetUnderlined.com](http://getunderlined.com/)
 
-Преподаватели и библиотекари, посетите наш сайт RHTeachersLibrarians.com, где представлены разнообразные учебные материалы.
+Преподаватели и библиотекари, посетите наш сайт [RHTeachersLibrarians.com](http://rhteacherslibrarians.com/), где представлены разнообразные учебные материалы.
 
 Данные предварительной каталогизации Библиотеки Конгресса предоставляются по запросу.
 
