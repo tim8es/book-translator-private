@@ -1,0 +1,29 @@
+{
+  "evidence_version": 2,
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "wed-u001-001",
+      "category": "structure",
+      "severity": "major",
+      "detail": "Независимая сверка PDF (Git blob 10b61715c9548acd2d1b13742566b88026088dec, JPEG xref 4) подтверждает прежнее staged-замечание: изображение содержит название и подзаголовок новеллизации первого сезона. Оба Markdown содержат только служебный заголовок; его перевод точен. Нет представления исходного визуального ресурса и смысловых надписей. Это дефект полноты исходного извлечения/подготовки оформления, не ошибка перевода заголовка. Координатору обеспечить исходный ресурс и русское представление названия/подзаголовка штатным способом; проверка итоговой обложки относится к отдельной сборке, которая не выполнялась. В ledger по unit001 записи нет, поэтому resolves=null.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "# Cover",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "# Обложка",
+        "occurrence": 0
+      },
+      "resolves": null
+    }
+  ]
+}
