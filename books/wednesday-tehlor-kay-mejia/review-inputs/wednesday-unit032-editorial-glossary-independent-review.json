@@ -1,0 +1,45 @@
+{
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "u032-editorial-1",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "Уимс опасается обвинения всей категории Outcast; прописная обоснована контрастом с нормис и хайдами. Предварительная проверка кандидата, не официальный PASS: база 0f36d43884960962e26f44ae9279e49588fc9286; SHA-256 исходника 55103299b1436a65306aa37860f4bad55f8b9a1eaab8fab8baf1a97b58428623, канона 9968eadc5a2a433359adce74014e4df89dcae3232fe84183c0e601a1eb486e99, кандидата 30903f500c19714c7103f1f1b6a72a28d65e5835af861e5d5f30e1473e84d41a. Только 2 ожидаемых замен регистра, прочие байты совпадают; структура и разделители 4/4/4 сохранены. Закрытые anchors seq80 сохранены. Rave’N/Dark Prom отсутствуют. Глоссарий в базе пуст; PDF не переоткрывался. Перед регистрацией сверить принятый SHA кандидата.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "an Outcast is responsible for a killing spree",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "виновником серии убийств оказался Изгой",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u032-editorial-2",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "В обвинении Кинботт речь о молодых представителях категории, а не обычных отверженных. Все 13 употреблений Hyde/Hydes в исходнике обозначают вид или его представителей, не фамилию; строчные формы хайд сохранены.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "troubled young Outcast minds",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "сознании юных Изгоев с душевными проблемами",
+        "occurrence": 0
+      },
+      "resolves": null
+    }
+  ],
+  "evidence_version": 2
+}
