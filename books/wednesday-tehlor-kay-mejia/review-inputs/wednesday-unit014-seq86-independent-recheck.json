@@ -1,0 +1,32 @@
+{
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "u014-seq86-r1",
+      "category": "style",
+      "severity": "minor",
+      "detail": "Запятая после «связанном крючком» восстановлена: причастный оборот закрыт перед союзом, перечисляющим одежду. Иронический смысл сохранён. SHA-256 исходника, перевода и baseline сверены; единственное изменение — эта запятая. Все 5 закрытых находок seq86 и 20 ранее закрытых seq48 проверены по сохранённым привязкам (одна обновлена запятой). PDF из GitHub, SHA-256 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1: непосредственно разобраны текстовые потоки и шрифт TimesNewRomanPS-ItalicMT. Подтверждены все 14 выделений на физ. стр. 77, 78, 81–84, соответствующие переводу (seq48, пункты 007–020); на стр. 75–84 аннотаций ссылок нет. Снимки страниц и графические элементы не проверены; проверка типографики по объектам PDF, не по изображениям.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "in a crocheted floral cardigan and what she clearly considers to be her signature red boots",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "в кардигане с цветочным узором, связанном крючком, и красных сапогах",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "a5842d7ef6fb49ccaeb3f54ab11c4851",
+        "finding_id": "u014-seq48-new01"
+      }
+    }
+  ],
+  "evidence_version": 2
+}
