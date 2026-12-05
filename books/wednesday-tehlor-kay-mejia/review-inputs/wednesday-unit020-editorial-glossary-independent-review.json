@@ -1,0 +1,61 @@
+{
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "u020-rave-intro",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "Первое упоминание: название мероприятия и родовое слово сохранены; суббота и интонация преподавателя не изменены. Только строки 53, 151, 163; 4/4 Rave’N, три строки. Разделители 4/4/4; 296 строк target/staged, пустые строки совпадают. Это название школьного бала, не Dark Prom; других терминов из задания в unit нет. База 0f36d438; SHA-256 пересчитаны: source ee86b7283c561949f10b30add6ac4df07b9620b7708f98cc7dc371e90128c5d6; canonical b19b1a157fad4f669204df55daed3f673a9c99175795c909e04e7a771e200b36; staged 5307577a7b6df045ee83ce16ae14052f33b79eefa2de78fdd8129ebaac5cf449. Source/canonical совпали с progress.json, три blob совпали с main. Конвенция подтверждена пользователем; glossary.md ещё пуст. Предварительная независимая проверка только изменений и терминов, не полное литературное ревью/официальный PASS; CLI не запускался.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "you’re all excited about the Rave’N Saturday night",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "вы все ждёте субботнего бала «Рейв’Н»",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u020-rave-invite",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "Приглашение на тот же бал; многоточия, неловкая речь и синтаксис сохранены.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "consider going to the Rave’N…with…a certain",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "согласился пойти на «Рейв’Н»… с… определённым",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u020-rave-repeat",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "Оба повторения имени в одной фразе сохранены; комическая настойчивость и смысл не изменены.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "accidentally asking Xavier to the Rave’N is telling Enid I asked Xavier to the Rave’N",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "случайно пригласить Ксавье на «Рейв’Н», — сообщить Энид, что я пригласила Ксавье на «Рейв’Н»",
+        "occurrence": 0
+      },
+      "resolves": null
+    }
+  ],
+  "evidence_version": 2
+}
