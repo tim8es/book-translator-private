@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "wednesday-tehlor-kay-mejia",
-  "next_sequence": 98,
+  "next_sequence": 102,
   "records": [
     {
       "record_id": "c9f39fa85a5745e9b9ed6ca937bc0a84",
@@ -18199,6 +18199,436 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "59939563c0cd4ff2ac11045167dad917",
+      "sequence": 98,
+      "unit_id": "chapter-000014",
+      "outcome": "PASS",
+      "source_sha256": "c5170dc8c0d7783ff5927df26ee02ff9e167453be6c77bbdc9d633685a09fb81",
+      "translation_sha256": "bb5bec8a7238860bd04cc568c181fff9b5d59c3c57c39c9d219ee65af6d3cf9a",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewer_session_id": "wednesday-web-reviewer1-6b13614c",
+      "reviewed_at": "2026-12-05T02:13:58Z",
+      "state_revision": "8e378a00799c613449f9934a156f50404efeedf1d8023f2481d34eed4beb58e0",
+      "review_commit": "521bea6ea4ef0b3c19cca6588c1354ffb81e6af1",
+      "correction_round": 3,
+      "supersedes_record_id": "a5842d7ef6fb49ccaeb3f54ab11c4851",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "u014-seq86-r1",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Запятая после «связанном крючком» восстановлена: причастный оборот закрыт перед союзом, перечисляющим одежду. Иронический смысл сохранён. SHA-256 исходника, перевода и baseline сверены; единственное изменение — эта запятая. Все 5 закрытых находок seq86 и 20 ранее закрытых seq48 проверены по сохранённым привязкам (одна обновлена запятой). PDF из GitHub, SHA-256 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1: непосредственно разобраны текстовые потоки и шрифт TimesNewRomanPS-ItalicMT. Подтверждены все 14 выделений на физ. стр. 77, 78, 81–84, соответствующие переводу (seq48, пункты 007–020); на стр. 75–84 аннотаций ссылок нет. Снимки страниц и графические элементы не проверены; проверка типографики по объектам PDF, не по изображениям.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "in a crocheted floral cardigan and what she clearly considers to be her signature red boots",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "в кардигане с цветочным узором, связанном крючком, и красных сапогах",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a5842d7ef6fb49ccaeb3f54ab11c4851",
+              "finding_id": "u014-seq48-new01"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "69376913ab1c4015b8ef4df5163e1520",
+      "sequence": 99,
+      "unit_id": "chapter-000018",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "680d00bf8f86b3ce10f8992adab9196452eb18ce0a67e8cf42a0c2d3731108a7",
+      "translation_sha256": "7522d597153ed40c180dc5e8f6618fa20573d1972d601fc97c10c843ae56028b",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewer_session_id": "wednesday-web-reviewer2-6b136167",
+      "reviewed_at": "2026-12-05T02:13:59Z",
+      "state_revision": "3456872b496a69d264e77da906e1c2231b2c9c248d894418a20e65dd0022bb1b",
+      "review_commit": "aa4d2a2bb669df3bd78eb38932feec2ea94a061f",
+      "correction_round": 2,
+      "supersedes_record_id": "da7a07dd614e49bd97da0b3b7eff57c5",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "u018-seq29-independent-01",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Угрожающее рычание восстановлено; сохранена последовательность: мужчина отвечает раньше Вещи.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a voice growls in answer before Thing can respond",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "раздаётся чей-то рык:",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "da7a07dd614e49bd97da0b3b7eff57c5",
+              "finding_id": "u18-01"
+            }
+          },
+          {
+            "id": "u018-seq29-independent-02",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Грубое перебрасывание девушки между людьми выражено прямо, сохраняются насилие, крики и насмешки.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The villagers are tossing her back and forth through the crowd, violently, yelling and jeering at her.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Жители деревни грубо перебрасывают её из рук в руки в толпе, кричат и глумятся над ней.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "da7a07dd614e49bd97da0b3b7eff57c5",
+              "finding_id": "u18-02"
+            }
+          },
+          {
+            "id": "u018-seq29-independent-03",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Эллипсис теперь грамматически продолжает предшествующее предложение о запахе страха; образ близкой смерти сохранён.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Of fast-approaching death.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Запахом скорой смерти.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "da7a07dd614e49bd97da0b3b7eff57c5",
+              "finding_id": "u18-03"
+            }
+          },
+          {
+            "id": "u018-seq29-independent-04",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Угрожающая решимость выражена естественно, без прежнего оттенка положительной целеустремлённости; направление движения сохранено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He strides toward Goody with menacing purpose.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он с угрожающей решимостью направляется к Гуди.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "da7a07dd614e49bd97da0b3b7eff57c5",
+              "finding_id": "u18-04"
+            }
+          },
+          {
+            "id": "u018-seq29-independent-05",
+            "category": "referent",
+            "severity": "minor",
+            "detail": "Причина сожаления теперь явно связана с тем, что героиня увидела девушку, а не с местом наблюдения. Смысловое замечание устранено. Выполнена полная последовательная сверка от прибытия к руинам до падения в конце видения. В исходнике остались ложные абзацные разрывы внутри предложений и пробел в self- righteous; перевод не воспроизводит их. PDF повторно не открывался. Принятый перевод принадлежит отдельной сессии wednesday-web-translator-6b13345f, этим рецензентом не редактировался.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Only, when I see her, I almost wish I hadn’t.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Но когда я вижу её, я почти жалею, что увидела её.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "da7a07dd614e49bd97da0b3b7eff57c5",
+              "finding_id": "u18-05"
+            }
+          },
+          {
+            "id": "u018-seq29-independent-new-1",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Утрачена сквозная электрическая метафора: перед видением рассказчица ощущает ток в позвоночнике, затем A new kind of electricity передаёт уже иной характер того же образа, а при восхищении Гуди снова ощущает себя electrified. Абстрактное «возбуждение» в средней точке разрывает эту связь. Восстановить образ электрического импульса и его новую эмоциональную природу.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "A new kind of electricity fills me now.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Меня охватывает возбуждение совсем иного рода.",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "8bfbed84c8064d4fbbd8d72945f3a954",
+      "sequence": 100,
+      "unit_id": "chapter-000021",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "53508fbe349425ef6d8550f511b979908dd652c05f65083b18f41cd94d826ddf",
+      "translation_sha256": "852a0814201b4ab429d2f68f0c6b821eac9098978436baa5a297f767f40a56c2",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewer_session_id": "wednesday-web-reviewer2-6b136167",
+      "reviewed_at": "2026-12-05T02:14:00Z",
+      "state_revision": "3456872b496a69d264e77da906e1c2231b2c9c248d894418a20e65dd0022bb1b",
+      "review_commit": "2202a3ae8088ff77a18e8146432164741449d7d6",
+      "correction_round": 2,
+      "supersedes_record_id": "d0212026120523591700000000000001",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "u021-seq31-independent-01",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлено значение сознательного преувеличения; Юджин невольно обнаруживает противоречие между рассуждениями Уэнсдэй и её собственным участием в бале.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "he points out an obvious flaw in my hyperbole without knowing he’s doing it.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "он, сам того не подозревая, указывает на очевидный изъян в моём преувеличении.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d0212026120523591700000000000001",
+              "finding_id": "u21-01"
+            }
+          },
+          {
+            "id": "u021-seq31-independent-02",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Глубина и характер ран на шее Ксавье восстановлены, а связь с найденным когтем сохранена. Не следует менять его собственное последующее обозначение injuries как царапин: там исходник использует scratches.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Gashes along his neck.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Глубокие рваные раны на его шее.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d0212026120523591700000000000001",
+              "finding_id": "u21-02"
+            }
+          },
+          {
+            "id": "u021-seq31-independent-03",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька устранена; выражение лица Юджина теперь естественно показывает надежду, противоречащую признанию им почти нулевых шансов.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "though the hope in his chubby face belies this reasonable sentiment.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "хотя по его пухлому лицу видно, что он всё ещё надеется.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d0212026120523591700000000000001",
+              "finding_id": "u21-03"
+            }
+          },
+          {
+            "id": "u021-seq31-independent-04",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлена идиома готовности пойти на всё ради истины. Самооправдание рассказчицы и его контекст сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a brilliant investigator goes to any lengths to get to the truth.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "блестящий сыщик готов на всё, чтобы добраться до истины.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d0212026120523591700000000000001",
+              "finding_id": "u21-04"
+            }
+          },
+          {
+            "id": "u021-seq31-independent-05",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Вопрос о костях построен грамматически и сохраняет паузу и испуг Юджина. Выполнена полная последовательная сверка от встречи с Тайлером до последней реплики о вкусе победы; три разделителя сцен сохранены. Исходник содержит отдельные ложные разрывы строк/абзацев и пробел в self- portraits; перевод их не воспроизводит. PDF повторно не открывался. Автор принятого перевода — отдельная сессия wednesday-web-translator-6b13345f, этим рецензентом текст не редактировался.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Are these…human?",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "— Они… человеческие?",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d0212026120523591700000000000001",
+              "finding_id": "u21-05"
+            }
+          },
+          {
+            "id": "u021-seq31-independent-new-1",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Momentary означает кратковременную, недолго продержавшуюся уверенность, а не мгновенно возникшую. В контексте Юджин успел ободриться во время речи, но тут же разочарован признанием героини. Сохранить именно краткость этого состояния.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Eugene’s momentary confidence disappears",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "мгновенная уверенность Юджина исчезает",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "u021-seq31-independent-new-2",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Вопрос шерифа грамматически повреждён: конструкция «какого чёрта» не заменяет вопросительное наречие how. Восстановить вопрос о способе получения улики с сохранением раздражённого разговорного регистра, например «Как, чёрт возьми, вы это достали?»",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "How the hell did you get that?",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Какого чёрта вы это достали?",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "700dc838fa24416e889b70ceed03f634",
+      "sequence": 101,
+      "unit_id": "chapter-000039",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "e6f55c512a0785d9b230afceef24388d7438c7e76f156f71a157a953d5d63f94",
+      "translation_sha256": "285825ec44a32b5933618b7a05e0c544f1a6692f6e99496c2d1f5993c47e3237",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewer_session_id": "wednesday-web-reviewer1-6b13614c",
+      "reviewed_at": "2026-12-05T02:14:01Z",
+      "state_revision": "3456872b496a69d264e77da906e1c2231b2c9c248d894418a20e65dd0022bb1b",
+      "review_commit": "521bea6ea4ef0b3c19cca6588c1354ffb81e6af1",
+      "correction_round": 3,
+      "supersedes_record_id": "46cd435e857b44ea8fb9092bed97316d",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "u039-seq20-r1",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Курсив подтверждён непосредственно в оригинальном PDF (SHA-256 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1): физ. стр. 332, объект страницы 348 0 R, поток 2998 0 R, шрифт F7 /CAAAAA+TimesNewRomanPS-ItalicMT (2997 0 R), карта ToUnicode 3019 0 R. Декодированный курсивный фрагмент — полное английское название романа. В русском Markdown выделены оба названия. Полная сверка краткого раздела выполнена, ранее закрытый вопрос сохранён. SHA-256 исходника, перевода и baseline сверены; main совпадает с 521bea6e. Проверка по объектам PDF, без рендеринга страниц и проверки изображений.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "We Set the Dark on Fire",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "«*Мы поджигаем тьму*» (*We Set the Dark on Fire*)",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "46cd435e857b44ea8fb9092bed97316d",
+              "finding_id": "wed-u039-final-002"
+            }
+          },
+          {
+            "id": "u039-seq20-r2",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Назначение первой ссылки подтверждено непосредственно в PDF, физ. стр. 333, объект страницы 349 0 R, аннотация 3031 0 R: /Subtype/Link, /A /S/URI, точный URL с окончанием /display/1. /Rect [218.25 422.25 393.75 458.25] в координатах PDF снизу; соответствует y 333.75–369.75 сверху. Текстовый поток 3033 0 R подтверждает рекламную фразу. В переводе восстановлена активная Markdown-ссылка с точным URL. Замечание к переводу закрыто. Отсутствие URL в английском Markdown отмечено в следующей находке; EPUB не собирался.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Discover your next\r\n\r\ngreat read!",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "[Откройте для себя следующую замечательную книгу!](http://links.penguinrandomhouse.com/type/prhebooklanding/isbn/9780593896679/display/1)",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "46cd435e857b44ea8fb9092bed97316d",
+              "finding_id": "wed-u039-final-003"
+            }
+          },
+          {
+            "id": "u039-seq20-r3",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "PDF, физ. стр. 333, аннотация 3032 0 R: /Subtype/Link, /A /S/URI, точный URL с окончанием /display/2. /Rect [248.25 323.25 363.75 341.25] (PDF снизу; y 450.75–468.75 сверху); текстовый поток 3033 0 R подтверждает подпись Sign up now. В русском Markdown назначение восстановлено точно. Однако оба URL по-прежнему отсутствуют в каноническом английском Markdown. Прежнее требование seq20 о восстановлении назначения в исходнике и переводе либо подтверждении при сборке выполнено не полностью. Оставляю открытым только источник/сборку; перевод ссылок менять не требуется. Нужны штатное восстановление обоих назначений в исходнике либо проверка итогового EPUB. Сборка не запускалась.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Sign up now.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "[Зарегистрируйтесь прямо сейчас.](http://links.penguinrandomhouse.com/type/prhebooklanding/isbn/9780593896679/display/2)",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "46cd435e857b44ea8fb9092bed97316d",
+              "finding_id": "wed-u039-final-004"
+            }
           }
         ]
       }
