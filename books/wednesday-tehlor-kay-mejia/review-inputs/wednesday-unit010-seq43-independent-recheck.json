@@ -1,0 +1,89 @@
+{
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "u010-seq43-independent-05",
+      "category": "style",
+      "severity": "minor",
+      "detail": "Неестественная сочетаемость устранена: усиленное «ужасно плохо умеешь» грамматически и идиоматически передаёт разговорный упрёк Энид в неспособности подбадривать; адресат и эмоциональная резкость сохранены.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "you really suck at cheering people up",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "ты просто ужасно плохо умеешь подбадривать людей",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "f7f73d8a102740f9a5f4b02af6a04ff0",
+        "finding_id": "u010-r3-v3-05"
+      }
+    },
+    {
+      "id": "u010-seq43-independent-06",
+      "category": "style",
+      "severity": "minor",
+      "detail": "Частица «и» относится к указательному местоимению, а не к сравнительному предикату. Сохранён вопрос о демонстративном превосходстве над плачущими людьми.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "Or are you above that too?",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Или ты и этого выше?",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "f7f73d8a102740f9a5f4b02af6a04ff0",
+        "finding_id": "u010-r3-v3-06"
+      }
+    },
+    {
+      "id": "u010-seq43-independent-07",
+      "category": "style",
+      "severity": "minor",
+      "detail": "Ошибочный дефис удалён; сочетание наречия с прилагательным нормативно и передаёт отталкивающую мрачность реплики.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "an off-putting, morbid comment",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "отталкивающе мрачную реплику",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "f7f73d8a102740f9a5f4b02af6a04ff0",
+        "finding_id": "u010-r3-v3-07"
+      }
+    },
+    {
+      "id": "u010-seq43-independent-08",
+      "category": "style",
+      "severity": "minor",
+      "detail": "Грубый разговорный усилитель восстановлен, не добавляет отдельного оскорбления, сохраняет контраст с обещанием хранить тайну. Полная сверка исходника и перевода от виолончели до последней реплики Тайлера выполнена. Все четыре ранее закрытые структурные находки seq43 проверены вновь по текущим якорям, включая пять границ из u010-r3-v3-01, регрессий нет. Новых обязательных исправлений перевода не обнаружено. Отдельно о source-000003: в английском сочетании ever- present остался лишний пробел после дефиса (технический дефект извлечения, смысл перевода не затронут); рекомендуется сверить с PDF перед возможной нормализацией источника. PDF повторно не открывался, исходник не изменялся.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "weird as shit",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Хотя я всё равно считаю тебя пиздец какой странной.",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "f7f73d8a102740f9a5f4b02af6a04ff0",
+        "finding_id": "u010-r3-v3-08"
+      }
+    }
+  ],
+  "evidence_version": 2
+}
