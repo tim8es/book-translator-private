@@ -1,0 +1,51 @@
+{
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "u030-seq78-independent-1",
+      "category": "style",
+      "severity": "minor",
+      "detail": "Согласование восстановлено в женском роде, значение одержимости и насмешливый оттенок little сохранены. Остальные семь ранее закрытых находок seq78 повторно проверены, включая добровольность служения, личность чудовища, парковку, перспективу рассказчицы и природу существа; регрессий нет.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "your little drawing obsession",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "твоя маленькая одержимость рисунками",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "bce86428eae84d919accf232cf54ff7a",
+        "finding_id": "u030-seq40-independent-new-1"
+      }
+    },
+    {
+      "id": "u030-seq78-independent-2",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "Название Outreach Day приведено к совпадающему варианту в reviewed units016/024 (Git blobs 2ea5ef08b2f6b587d1a264a8b26a39f9ef996dd9 и 50f2ea9373fea3267d892745b0874209828113c7). Полная последовательная сверка текущего исходника и перевода от библиотеки до финального узнавания водителя выполнена; новых обязательных локальных исправлений перевода не выявлено. Отдельная межглавная проблема регистра Хайд/Изгои остаётся в evidence unit036; при пустом глоссарии и разных вариантах в reviewed units029/032 не объявляю строчный вариант ошибочным сам по себе и не дублирую открытое межглавное замечание. Отдельно об исходнике: два ложных разрыва абзаца внутри предложений (после he перед says и после It перед becomes) в английском Markdown сохранены, русский текст их не воспроизводит. Рекомендуется сверить эти границы с PDF и при необходимости исправить извлечение отдельно; PDF не переоткрывался. Нестандартное inscrutable impression также стоит сверить с PDF, не предполагая автоматически ошибки автора. Исходник и перевод не менялись.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "On Outreach Day, you showed up at the ruins of the Meeting House",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "В День взаимодействия ты появился у руин Дома собраний",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "bce86428eae84d919accf232cf54ff7a",
+        "finding_id": "u030-seq40-independent-new-2"
+      }
+    }
+  ],
+  "evidence_version": 2
+}
