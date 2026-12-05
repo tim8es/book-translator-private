@@ -1,0 +1,141 @@
+{
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "u010-r3-v3-01",
+      "category": "structure",
+      "severity": "major",
+      "detail": "Повторная проверка seq15, wed-u010-s2-012a: в актуальном source-000003 проверены все пять перечисленных границ: после вопроса Вещи, перед вопросом о превращении, перед описанием рычания и воя, внутри drawing of a girl и centrally located digit. Ложные разрывы отсутствуют, нужные границы восстановлены в каноническом английском и русском Markdown. Это проверка новой редакции источника, а не утверждение о повторном чтении PDF; resolves не применяется, поскольку исходный SHA изменился.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "Enid sighs, but for once she doesn’t immediately begin to speak.\n\n“Why aren’t you wolfing out?”",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Энид вздыхает, но на сей раз не спешит заговорить.\n\n— Почему ты не превращаешься в волка?",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u010-r3-v3-02",
+      "category": "structure",
+      "severity": "minor",
+      "detail": "Повторная проверка seq15, wed-u010-s2-012b: отдельный абзац реакции Уэнсдэй восстановлен в обеих канонических версиях; прежнее замечание устранено на новом источнике.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "Thing waves to Enid.\n\nI’m glad not to have underestimated Enid",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Вещь машет Энид.\n\nЯ рада, что не недооценила Энид",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u010-r3-v3-03",
+      "category": "structure",
+      "severity": "minor",
+      "detail": "Повторная проверка seq15, wed-u010-s2-012c: жест Уэнсдэй отделён от вопроса Тайлера; отдельное оформление жеста в переводе допустимо и не меняет принадлежность действия.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "he asks.\n\nI shrug.",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "— спрашивает он.\n\nЯ пожимаю плечами.",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u010-r3-v3-04",
+      "category": "structure",
+      "severity": "minor",
+      "detail": "Повторная проверка seq15, wed-u010-s2-012d: короткий вопрос и следующая реакция Тайлера разделены в обоих артефактах.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "“Why?” I ask.\n\nHe looks a little wistful for a moment.",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "— Почему? — спрашиваю я.\n\nНа миг он приобретает несколько тоскливый вид.",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u010-r3-v3-05",
+      "category": "style",
+      "severity": "minor",
+      "detail": "Неестественная сочетаемость «отвратительно умеешь»: реплика Энид означает, что собеседница очень плохо умеет утешать или подбадривать людей. Передать разговорный упрёк идиоматичной конструкцией, сохранив резкость.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "you really suck at cheering people up",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "ты просто отвратительно умеешь подбадривать людей",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u010-r3-v3-06",
+      "category": "style",
+      "severity": "minor",
+      "detail": "Нарушена естественная позиция фокусной частицы «и»: в вопросе Энид она должна относиться к «этому» (плачу), а не к сравнительному предикату «выше». Сохранить обвинение в демонстративном превосходстве.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "Or are you above that too?",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Или ты и выше этого?",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u010-r3-v3-07",
+      "category": "style",
+      "severity": "minor",
+      "detail": "Орфографическая ошибка: наречие «отталкивающе» определяет прилагательное «мрачную», а не образует с ним сложное прилагательное с равноправными основами. Раздельное написание или естественная синтаксическая перестройка без изменения смысла.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "an off-putting, morbid comment",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "отталкивающе-мрачную реплику",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u010-r3-v3-08",
+      "category": "style",
+      "severity": "minor",
+      "detail": "Ослаблен грубо-разговорный регистр признания Энид: as shit — намеренно вульгарный усилитель, тогда как «чертовски» заметно мягче. Сохранить контраст между обещанием хранить тайну и фамильярно-грубым поддразниванием, не добавляя оскорбления от переводчика.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "weird as shit",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "чертовски странной",
+        "occurrence": 0
+      },
+      "resolves": null
+    }
+  ],
+  "evidence_version": 2
+}
