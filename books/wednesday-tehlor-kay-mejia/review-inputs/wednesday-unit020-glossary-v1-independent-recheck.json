@@ -1,0 +1,61 @@
+{
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "u020-glossary-v1-1",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "Все четыре Rave’N переданы единообразно: объявление Торнхилл, приглашение Ксавье и два упоминания в разговоре с Энид. Три изменённые строки из 296 относительно точного текста seq90; остальные неизменны. Название в новой форме допустимо, согласовано со staged units021/024; формальное утверждение решения координатором ещё необходимо. Разделители сцен 4/4. Staged SHA-256 5307577a7b6df045ee83ce16ae14052f33b79eefa2de78fdd8129ebaac5cf449; на момент сверки progress.json содержит другую принятую SHA-256 b19b1a157fad4f669204df55daed3f673a9c99175795c909e04e7a771e200b36; перед регистрацией повторно сверить. Утверждённый glossary.md пока пуст; новая терминология проверена по staged, не утверждена. PDF не переоткрывался. Рецензент перевод не редактировал.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "the Rave’N Saturday night",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "субботнего бала «Рейв’Н»",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u020-glossary-v1-preserved-u020-seq70-r1",
+      "category": "meaning",
+      "severity": "minor",
+      "detail": "Подтверждение seq90 сохранено: u020-seq70-r1. Исходный и целевой якоря неизменны; ранее проверенное исправление не регрессировало.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "A high collar sits above a mesh neckline",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Высокий воротник возвышается над сетчатым вырезом, украшенным чёрным кружевом с оборками.",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u020-glossary-v1-preserved-u020-seq70-r2",
+      "category": "structure",
+      "severity": "major",
+      "detail": "Подтверждение seq90 сохранено: u020-seq70-r2. Исходный и целевой якоря неизменны; ранее проверенное исправление не регрессировало.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "I don’t tell her I can still feel the welcome chill",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Не говорю ей, что до сих пор ощущаю приятную прохладу выдвижного ящика для тел, в котором спряталась от коронера.",
+        "occurrence": 0
+      },
+      "resolves": null
+    }
+  ],
+  "evidence_version": 2
+}
