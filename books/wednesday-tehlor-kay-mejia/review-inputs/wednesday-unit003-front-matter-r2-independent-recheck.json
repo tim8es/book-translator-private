@@ -1,0 +1,32 @@
+{
+  "evidence_version": 2,
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "wed-u003-002-r2",
+      "category": "structure",
+      "severity": "major",
+      "detail": "Независимая повторная проверка seq116; канонический GitHub commit 81fa3f979fa09b96aec4a7ccd251ce6a79203453, source-000006, workflow cdf05a5582542c754abc411873a733b46e915c6d. Source Git blob e87a0b08050f7623d9f4ae8e6e6ecf2d1a2af6c6, target Git blob 98ac0c53e742305a6e46778152d52b4009725ab2; acceptance source SHA-256 70c65968f2cb7e847ff37c7123ae2f157ed9d61e96473b872ac134cbd51faa45, target SHA-256 ccfafb0d93e86abcecff3dedcbe137667fb112a3ae0313fb603342ca17412a90. PDF Git blob 10b61715c9548acd2d1b13742566b88026088dec, SHA-256 по сохранённой карте 458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1. Предыдущая запись относится к прежней ревизии исходника; lineage указан по запросу для staged evidence, не утверждение допустимости автоматического переноса ledger через смену источника. Полная повторная сверка всех 35 пунктов обеих канонических Markdown-версий с сохранённой картой review-inputs/wednesday-unit003-front-matter-link-map.json (blob bf9e229a08736cd346e9a0cc31f91ef926e47df0), progress.json и pdf-source-map.json (blob f82fdbc952d82c4f1fae1c04f56ed38be6dd48bc). 35/35: точное совпадение исходных и русских подписей с картой, последовательности, unit_id и назначения #bt-unit-chapter-000005..000039, без пропусков и дублей; сохранён курсив двух специальных русских подписей. Все 35 записей карты сопоставлены с названием целевого unit и первой физической страницей PDF; raw /Dest согласованы с xref, XYZ, координатами и масштабом; исходные аннотации 385–407 (xref страницы 21) и 409–420 (xref страницы 22), outline xrefs 3153–3221 с шагом 2. Карта документирует прямую проверку PDF-аннотаций и outline для того же неизменного Git blob PDF, не новую выгрузку PDF в этой сессии. Структурный дефект отсутствующих Markdown-назначений seq116 устранён на уровне текста и логической адресации. Проверка текста и назначений не проверяет клики в ещё не собранном EPUB; remapping, итоговые XHTML href, фактические 35 переходов и системный nav отдельно не проверялись.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "[Chapter One](#bt-unit-chapter-000006)\r\n\r\n[Chapter Two](#bt-unit-chapter-000007)",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "[Глава первая](#bt-unit-chapter-000006)\n\n[Глава вторая](#bt-unit-chapter-000007)",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "b208cb9ff4ac46ab9b43b8815b638da7",
+        "finding_id": "wed-u003-002-recheck2"
+      }
+    }
+  ]
+}
