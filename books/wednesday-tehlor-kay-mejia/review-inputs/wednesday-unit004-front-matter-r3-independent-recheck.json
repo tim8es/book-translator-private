@@ -1,0 +1,32 @@
+{
+  "evidence_version": 2,
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "wed-u004-001-r2",
+      "category": "omission",
+      "severity": "major",
+      "detail": "Seq117; commit 81fa3f979fa09b96aec4a7ccd251ce6a79203453, source-000006. По сохранённой визуальной транскрипции JPEG xref 451 (стр. 7 PDF, blob 10b61715c9548acd2d1b13742566b88026088dec; packaging-spec и assets.json) проверены все надписи: название, подзаголовок, адаптация, сезон, четыре группы сценарных кредитов, эпизоды 101–108 ровно по одному разу, создатели сериала и персонажей, издатель и город. Перевод точен, порядок и курсив сохранены; новых пропусков нет. Повторной загрузки PDF не было. Текстовый пропуск устранён; виньетка, эмблема, графический титул и его отображение в EPUB не проверены. Lineage к прежней ревизии сохранён как staged evidence.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "Alfred Gough & Miles Millar (episodes 101, 102, 108)\n\nKayla Alpert (episodes 103, 104)\n\nApril Blair (episodes 105, 106)\n\nAlfred Gough & Miles Millar and Matt Lambert (episode 107)",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Альфред Гоф и Майлз Миллар (эпизоды 101, 102, 108)\n\nКейла Алперт (эпизоды 103, 104)\n\nЭйприл Блэр (эпизоды 105, 106)\n\nАльфред Гоф и Майлз Миллар, а также Мэтт Ламберт (эпизод 107)",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "34004b1f3845484eb1df45f475a1039d",
+        "finding_id": "wed-u004-001"
+      }
+    }
+  ]
+}

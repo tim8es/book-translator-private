@@ -1,0 +1,32 @@
+{
+  "evidence_version": 2,
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "wed-u003-002-r2",
+      "category": "structure",
+      "severity": "major",
+      "detail": "Seq116; commit 81fa3f979fa09b96aec4a7ccd251ce6a79203453, source-000006. По wednesday-unit003-front-matter-link-map.json, progress.json и pdf-source-map.json сверены 35/35 подписей, порядок, уникальные адреса #bt-unit-chapter-000005..000039, целевые unit_id и страницы PDF; курсив двух русских подписей сохранён. Raw /Dest, xref, XYZ и координаты согласованы с сохранённой картой аннотаций/outline того же PDF (blob 10b61715c9548acd2d1b13742566b88026088dec). Повторной загрузки PDF не было. Дефект Markdown-назначений устранён. Проверка текста и назначений не проверяет клики в ещё не собранном EPUB; remapping, XHTML href и системный nav не проверены. Lineage к прежней ревизии сохранён как staged evidence.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "[Chapter One](#bt-unit-chapter-000006)\r\n\r\n[Chapter Two](#bt-unit-chapter-000007)",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "[Глава первая](#bt-unit-chapter-000006)\n\n[Глава вторая](#bt-unit-chapter-000007)",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "b208cb9ff4ac46ab9b43b8815b638da7",
+        "finding_id": "wed-u003-002-recheck2"
+      }
+    }
+  ]
+}
