@@ -1,0 +1,89 @@
+{
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "u034-seq94-independent-1",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "МЕЖГЛАВНОЙ ТЕРМИН — Rave’N. Замена не выполнена: якорь в unit034 неизменен. На b5a1530d reviewed units020/024 используют «Тёмный бал» (blobs 629303904474dcb79ea4883ca13841dd5c1cabda, 50f2ea9373fea3267d892745b0874209828113c7), reviewed unit031 — «Рейв’Н» (aa443e9f37601c15c0d781061668707eed2af89c). Unit021 также использует «Тёмный бал». Глоссарий пуст. Требуется единое решение для всего корпуса, а не произвольная замена в одной главе. Оба варианта сами по себе допустимы; замечание о несогласованности остаётся открытым.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "And the night of the Rave’N",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "И в ночь бала «Рейв’Н»",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "bb6cea5d24044e878e8577af9c809ae7",
+        "finding_id": "u034-seq81-independent-3"
+      }
+    },
+    {
+      "id": "u034-seq94-independent-2",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "Outreach Day теперь передан как «День взаимодействия», совпадает с reviewed units016/024/030 на b5a1530d. Ссылка на то же событие и последовательность обвинения сохранены.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "“Outreach Day,” I interrupt",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "День взаимодействия, — перебиваю я.",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "bb6cea5d24044e878e8577af9c809ae7",
+        "finding_id": "u034-seq81-independent-new-1"
+      }
+    },
+    {
+      "id": "u034-seq94-independent-3",
+      "category": "meaning",
+      "severity": "minor",
+      "detail": "Восстановлен болезненный землистый цвет лица вместо осунувшихся черт. Усталость и налитые кровью глаза сохранены; визуальная деталь соответствует sallow.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "his eyes bloodshot and his face sallow",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "глаза налиты кровью, лицо землистого цвета.",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "bb6cea5d24044e878e8577af9c809ae7",
+        "finding_id": "u034-seq81-independent-new-2"
+      }
+    },
+    {
+      "id": "u034-seq94-independent-4",
+      "category": "meaning",
+      "severity": "minor",
+      "detail": "Убрано добавленное ограничение количества изменений. Связь с признанием наличия друзей сохранена. Полная последовательная сверка текущих Markdown от размышлений героини до последней фразы проведена; изменены ровно три строки, остальной текст совпадает с проверенной версией seq94. Ранее закрытые локальные находки seq94 не регрессировали; новых обязательных локальных исправлений не выявлено. Два разделителя сцен сохранены. Дефекты извлечения исходника отмечены в предыдущем evidence; PDF повторно не открыт. Автор принятого перевода — отдельная сессия wednesday-web-translator-6b136149; рецензент его не редактировал.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "That’s one thing that happened to me here.",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Это одно из изменений, которые произошли со мной здесь.",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "bb6cea5d24044e878e8577af9c809ae7",
+        "finding_id": "u034-seq81-independent-new-3"
+      }
+    }
+  ],
+  "evidence_version": 2
+}
