@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "wednesday-tehlor-kay-mejia",
-  "next_sequence": 115,
+  "next_sequence": 118,
   "records": [
     {
       "record_id": "c9f39fa85a5745e9b9ed6ca937bc0a84",
@@ -19530,6 +19530,144 @@
               "record_id": "feba277099614d838acea45cbe7d27e4",
               "finding_id": "u021-glossary-v1-3"
             }
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "1dd24b01ebec475bb0c5fe0cb2e704f7",
+      "sequence": 115,
+      "unit_id": "chapter-000001",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "d8cc300054d6cc3e663e9b852672b703a0674957041708964cd3a9234c614488",
+      "translation_sha256": "e7065d6b125c38f51cb08b8e0a22e40076432974533b40ec76839d5ff2485cd3",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewer_session_id": "wednesday-web-reviewer-6b137842",
+      "reviewed_at": "2026-12-05T02:41:40Z",
+      "state_revision": "e063c770a9c45c8c49711832480627194467e606635b60f9e07f453d7dfa2e12",
+      "review_commit": "c439966b16e7e2ea29bf7621d4eec8cd1aeedcdb",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "wed-u001-001",
+            "category": "structure",
+            "severity": "major",
+            "detail": "Независимая сверка PDF (Git blob 10b61715c9548acd2d1b13742566b88026088dec, JPEG xref 4) подтверждает прежнее staged-замечание: изображение содержит название и подзаголовок новеллизации первого сезона. Оба Markdown содержат только служебный заголовок; его перевод точен. Нет представления исходного визуального ресурса и смысловых надписей. Это дефект полноты исходного извлечения/подготовки оформления, не ошибка перевода заголовка. Координатору обеспечить исходный ресурс и русское представление названия/подзаголовка штатным способом; проверка итоговой обложки относится к отдельной сборке, которая не выполнялась. В ledger по unit001 записи нет, поэтому resolves=null.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "# Cover",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "# Обложка",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "b208cb9ff4ac46ab9b43b8815b638da7",
+      "sequence": 116,
+      "unit_id": "chapter-000003",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "e56f6c5869b6ec6dec63433b4d1f4654586de2b6bec59be538fb0f54da617182",
+      "translation_sha256": "3fc2f20f61424f7f64775876b062600ceffb59110449d03f1346986200bd18d9",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewer_session_id": "wednesday-web-reviewer-6b137842",
+      "reviewed_at": "2026-12-05T02:41:41Z",
+      "state_revision": "e063c770a9c45c8c49711832480627194467e606635b60f9e07f453d7dfa2e12",
+      "review_commit": "ffce687fcc419cf51186fd5fb19a248730d784b2",
+      "correction_round": 3,
+      "supersedes_record_id": "276ec9d4f1f243839a34cc353d519686",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "wed-u003-002-recheck2",
+            "category": "structure",
+            "severity": "major",
+            "detail": "Все 35 текстовых позиций сопоставлены по порядку: предисловие, главы 1–32, эпилог, сведения об авторе; перевод подписей точен, курсив крайних специальных пунктов сохранён. По оригинальному PDF подтверждены 23 и 12 ссылочных аннотаций на страницах оглавления. В текущем Markdown назначения ссылок отсутствуют, как и в предыдущем отклонённом артефакте. Это открытый структурный дефект, не пропуск названий и не литературная ошибка. Не требовать произвольных Markdown-ссылок: координатору обеспечить штатное отображение/навигацию и проверить 35 назначений отдельно от системного EPUB nav на готовом артефакте. Сборку не запускали. Ранее закрытое замечание о курсиве не переоткрывается.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Chapter One\r\n\r\nChapter Two",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Глава первая\n\nГлава вторая",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "276ec9d4f1f243839a34cc353d519686",
+              "finding_id": "wed-u003-002-recheck"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "34004b1f3845484eb1df45f475a1039d",
+      "sequence": 117,
+      "unit_id": "chapter-000004",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "f7cf71794756693d3b83db3b65be6d06767047cd87784d2801427fa383583023",
+      "translation_sha256": "82d982abc2694a38aedecef2c9c700f01cc9d76d274c59533fd696a08387341f",
+      "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+      "review_contract_revision": "docs/TRANSLATION.md@cdf05a5582542c754abc411873a733b46e915c6d",
+      "reviewer_session_id": "wednesday-web-reviewer-6b137842",
+      "reviewed_at": "2026-12-05T02:41:42Z",
+      "state_revision": "e063c770a9c45c8c49711832480627194467e606635b60f9e07f453d7dfa2e12",
+      "review_commit": "c439966b16e7e2ea29bf7621d4eec8cd1aeedcdb",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "wed-u004-001",
+            "category": "omission",
+            "severity": "major",
+            "detail": "Независимая визуальная сверка PDF (Git blob 10b61715c9548acd2d1b13742566b88026088dec, JPEG xref 451) подтверждает прежнее staged-замечание: в обоих Markdown вместо титула только служебный заголовок, переведённый верно. Выпали название, подзаголовок, кредит адаптации, сведения об эпизодах первого сезона, распределение сценарных кредитов по эпизодам 101–108, создатели сериала и персонажей, исходный издатель и место издания. Восстановить полный смысловой состав по оригиналу, не смешивать авторство и издательские данные перевода; графический титул и его фактическое отображение проверить при отдельной сборке. Якоря указывают место пропуска в извлечённом исходнике и переводе. Категория omission вместо неподдерживаемой coverage в предыдущем staged-отчёте; записи ledger по unit004 нет, resolves=null.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "# Title Page",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "# Титульный лист",
+              "occurrence": 0
+            },
+            "resolves": null
           }
         ]
       }
