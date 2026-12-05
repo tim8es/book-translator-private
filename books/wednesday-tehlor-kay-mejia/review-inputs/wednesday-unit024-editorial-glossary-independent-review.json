@@ -1,0 +1,61 @@
+{
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "u024-rave-history",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "Рассказ отца об историческом бале: источник прямо называет Rave’N, не Dark Prom. Родовое слово, хронология и речевой контекст сохранены. Одна замена строки 71; 402 строки target/staged, пустые строки совпадают; разделители 3/3/3. Outreach Day и две формы Outcast не изменены. База 0f36d438; SHA-256 пересчитаны: source 27f2db0c42793ee3a82f38d0b3ba4290dc5d498a2a8903ee515142c220efe330; canonical 8948a4036927ef435ab78070c10f4876495d8cc0716d10aa86ef6aec98ca43b1; staged 92385c8055d5a4be2a79869679294cf49b533c49607a661b378af1dfb46fa164. Source/canonical совпали с progress.json, три blob совпали с main. Конвенция подтверждена пользователем; glossary.md ещё пуст. Предварительная независимая проверка только изменений и терминов, не полное литературное ревью/официальный PASS; CLI не запускался.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "It all came to a head the night of the Rave’N dance",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Всё достигло предела в ночь бала «Рейв’Н»",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u024-outcast-family",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "Обозначена сверхъестественная общность; прописная соответствует согласованной конвенции. Текст не изменён.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "all the happy Outcast families",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "все счастливые семьи Изгоев",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u024-outcast-protect",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "Историческая миссия общества относится к категории Outcast, не к обычным отверженным; форма сохранена.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "to protect Outcasts from harm and prejudice",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "защищать Изгоев от бед и предрассудков",
+        "occurrence": 0
+      },
+      "resolves": null
+    }
+  ],
+  "evidence_version": 2
+}
