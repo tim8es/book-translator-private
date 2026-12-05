@@ -1,0 +1,203 @@
+{
+  "evidence_version": 2,
+  "context": "independent_session",
+  "reviewer_session_id": "wednesday-reviewer2-20261205-0326-7c4f91a2",
+  "unit_id": "chapter-000008",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "state_revision": "109beaf6fdc025a9179a4cadf8af4f4be7e336aa",
+  "workflow_revision": "cdf05a5582542c754abc411873a733b46e915c6d",
+  "source_revision": "source-000003",
+  "source_sha256": "44d568f849daabb21001531d46cd51b83d7c50e98ca0745c798a7ccf804d0a5a",
+  "translation_sha256": "601cf88937e3462782c3af24a465f7a0f2fbdd2c168f3f792e0295f2e63d2865",
+  "source_git_blob_sha": "065e2b19381464b7672e9252aae4679a269899e1",
+  "translation_git_blob_sha": "d1541443741e381c5c17ae7d7fafedd3dbc71624",
+  "prior_review_sequence": 14,
+  "prior_source_sha256": "d2dc30e35f63335f61667d9e39698cf396664087a088afb7bd4a0b68a8341282",
+  "prior_translation_sha256": "601cf88937e3462782c3af24a465f7a0f2fbdd2c168f3f792e0295f2e63d2865",
+  "lineage_note": "Two unresolved seq14 findings concern source-000002 paragraph boundaries; both fixed in source-000003, target unchanged and already correct. resolves links document independent cross-source rechecks, not same-source target-byte correction. Four already-resolved findings independently confirmed, without re-resolving them. No ledger mutation or claim of validator acceptance.",
+  "pdf_evidence": {
+    "path": "source/Tehlor_Kay_Mejia_-_Wednesday.pdf",
+    "git_blob_sha": "10b61715c9548acd2d1b13742566b88026088dec",
+    "sha256": "458b5e0e83909b48e5af741d776d32641254ac00207d8ad5f60d77c395f96aa1",
+    "physical_pages": [
+      23,
+      33
+    ],
+    "method": "Direct base64 GitHub PDF read, FlateDecode and ToUnicode text/font operators decoded on 11 physical pages. Heading Th ligature not decoded correctly by custom reader, so no claim of fully identical normalized string. Text sequences inspected; both indented paragraph starts verified; 3 repeated vignette image-object invocations located at scene boundaries. 10 semantic italic spans verified (one split across two text operators/lines). No raster visual rendering. SHA-256 from source map and canonical acceptance; Git blob identities verified on supplied ref and current main."
+  },
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "wed-u008-s2-004a-r2",
+      "category": "structure",
+      "severity": "major",
+      "detail": "PDF physical p26: A few seconds in begins at x=40.84375 in text coordinates (paragraph indent). Source-000003 now preserves the blank line, and accepted Russian already did. Source SHA changed; target SHA unchanged. This is source-revision reconciliation, not a claim of target correction.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "I’ve always preferred an opponent to a partner, anyway.\n\nA few seconds in, I get my first touch",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "В любом случае я всегда предпочитала противника партнёру.\n\nЧерез несколько секунд я наношу первый укол",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "8ab1b424c33d4fc1b95a754a173cd8a7",
+        "finding_id": "wed-u008-s2-004a"
+      }
+    },
+    {
+      "id": "wed-u008-s2-004b-r2",
+      "category": "structure",
+      "severity": "major",
+      "detail": "PDF physical p29: There’s little time to act begins at x=40.84375 in text coordinates. Source-000003 now preserves the blank line, and accepted Russian already did. Source SHA changed; target SHA unchanged. This is source-revision reconciliation, not a claim of target correction.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "And the fact that I’m directly below it.\n\nThere’s little time to act",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "И что я нахожусь прямо под ней.\n\nВремени действовать мало",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "8ab1b424c33d4fc1b95a754a173cd8a7",
+        "finding_id": "wed-u008-s2-004b"
+      }
+    },
+    {
+      "id": "wed-u008-s2-014-confirm",
+      "category": "structure",
+      "severity": "major",
+      "detail": "PDF physical p24: X11 / object 652 after final paragraph; same scene boundary before fencing in both source and translation.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "When I arrive at the Fencing Hall for my first class",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Когда я прихожу в фехтовальный зал на своё первое занятие",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u008-s2-015-confirm",
+      "category": "structure",
+      "severity": "major",
+      "detail": "PDF physical p29: X11 / object 652 between loss of consciousness and infirmary; both Markdown scene separators present.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "The next thing I know, I’m awakening in the infirmary",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Очнувшись в медпункте",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u008-s2-016-confirm",
+      "category": "structure",
+      "severity": "major",
+      "detail": "PDF physical p31: X11 / object 652 before return to dormitory; both Markdown scene separators present.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "Once I’m finally released from the clutches of the school nurse",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Когда я наконец вырываюсь из лап школьной медсестры",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u008-s2-022-confirm",
+      "category": "structure",
+      "severity": "minor",
+      "detail": "PDF physical p31 italic I verified, corresponding Russian emphasis preserved; no extraneous emphasis in next paragraph.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "I had the inspired idea to hide in her casket",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "*Мне* пришла гениальная мысль спрятаться в её гробу",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u008-s3-r2-001",
+      "category": "terminology",
+      "severity": "minor",
+      "detail": "В оригинале Outcasts — именование сообщества; в этой главе последовательно строчная буква, тогда как в других актуальных главах принято «Изгои». Сохранить различие именования и обычного слова, согласовав с общей литературной памятью; глоссарий на проверенной ревизии не заполнен.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "I never thought it was possible to be an Outcast in a school full of Outcasts.",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Никогда не думал, что можно оказаться изгоем в школе, полной изгоев.",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u008-s3-r2-002",
+      "category": "register",
+      "severity": "minor",
+      "detail": "В прямом обращении к одной Уэнсдэй «Простите» и сразу «ты» непоследовательны; исходник однозначно связывает извинение с её приездом. Естественное «Прости» сохраняет выбранное обращение на ты.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "I’m sorry I wasn’t here when you arrived.",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Простите, что меня не было, когда ты приехала.",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u008-s3-r2-003",
+      "category": "style",
+      "severity": "minor",
+      "detail": "«Я вполне привыкла» неестественно для реплики уверенной Уэнсдэй; quite used to выражает привычность и уверенность. Например «Я привыкла сама себя спасать».",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "I’m quite used to saving myself.",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Я вполне привыкла спасать себя сама.",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "wed-u008-s3-r2-004",
+      "category": "meaning",
+      "severity": "minor",
+      "detail": "Decaying — разлагающийся/гниющий, а не просто увядающий: запах распада непосредственно связан с её восприятием смерти. Сохранить оттенок разложения.",
+      "resolved": false,
+      "source_anchor": {
+        "quote": "I loved the scent of a decaying rose wreath.",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "Мне нравился запах увядающего венка из роз.",
+        "occurrence": 0
+      },
+      "resolves": null
+    }
+  ]
+}
