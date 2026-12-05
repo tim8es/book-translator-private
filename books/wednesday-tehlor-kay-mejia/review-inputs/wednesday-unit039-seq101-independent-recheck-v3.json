@@ -1,0 +1,64 @@
+{
+  "context": "independent_session",
+  "checks": {
+    "coverage": true,
+    "meaning": true,
+    "terminology": true,
+    "style": true,
+    "structure": true
+  },
+  "findings": [
+    {
+      "id": "u039-seq101-source-recheck",
+      "category": "structure",
+      "severity": "minor",
+      "detail": "Оба URL теперь присутствуют в активном полном Markdown source-000005 и извлечённом unit039. Подписи и назначения /display/1 и /display/2 в source/target совпадают по смыслу и точным URL, соответствуют PDF-аннотациям 3031/3032, зафиксированным seq101. В старом исходнике URL отсутствовали; иных смысловых изменений нет (перенос первой подписи объединён). Русский blob идентичен seq101 и main. Полная повторная сверка выполнена; источник изменился, поэтому это новое source-bound заключение, не закрытие на прежней паре SHA.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "[Sign up now.](http://links.penguinrandomhouse.com/type/prhebooklanding/isbn/9780593896679/display/2)",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "[Зарегистрируйтесь прямо сейчас.](http://links.penguinrandomhouse.com/type/prhebooklanding/isbn/9780593896679/display/2)",
+        "occurrence": 0
+      },
+      "resolves": {
+        "record_id": "700dc838fa24416e889b70ceed03f634",
+        "finding_id": "u039-seq20-r3"
+      }
+    },
+    {
+      "id": "u039-seq101-first-link-recheck",
+      "category": "structure",
+      "severity": "minor",
+      "detail": "Первая ссылка также восстановлена в английском Markdown; точный URL, порядок, активная Markdown-разметка и русский текст сохранены. Ранее закрытое замечание seq101 не регрессировало.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "[Discover your next great read!](http://links.penguinrandomhouse.com/type/prhebooklanding/isbn/9780593896679/display/1)",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "[Откройте для себя следующую замечательную книгу!](http://links.penguinrandomhouse.com/type/prhebooklanding/isbn/9780593896679/display/1)",
+        "occurrence": 0
+      },
+      "resolves": null
+    },
+    {
+      "id": "u039-seq101-italic-regression",
+      "category": "structure",
+      "severity": "minor",
+      "detail": "Курсив обоих названий в русском тексте сохранён; английский Markdown по-прежнему без курсива, но ранее проверенное оформление оригинального PDF подтверждено evidence seq101. Повторно PDF не открывался. Вся биография сверена: возрастная аудитория, признание критиков, трилогия, издательский импринт, книги для всех возрастов, семья, собаки и Орегон переданы без смысловых потерь; гендерно нейтральные формулировки сохранены. Все четыре элемента рекламного блока на месте, вопрос естественен. Глоссарий и style-guide не содержат утверждённых решений.",
+      "resolved": true,
+      "source_anchor": {
+        "quote": "We Set the Dark on Fire",
+        "occurrence": 0
+      },
+      "translation_anchor": {
+        "quote": "«*Мы поджигаем тьму*» (*We Set the Dark on Fire*)",
+        "occurrence": 0
+      },
+      "resolves": null
+    }
+  ],
+  "evidence_version": 2
+}
