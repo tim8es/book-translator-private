@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "request_id": "8cf426b17de947d7a03bf63192e58c64",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 2,
+  "session_id": "chatops-good-again-waiting-rereview-2f91b36d5a704c8f83e6a1d9b47502ce",
+  "outcome": "PASS",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "re-window-gaze",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Блок 000009 повторно сопоставлен с оригиналом: восстановлено действие взгляда, направленного наружу через окно, а не поворот тела к окну. Последовательность действий и невозмутимый тон персонажа сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "turned her gaze out the window",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "перевела взгляд за окно",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "ce645ffc712249589d2eee69d71a09a6",
+          "finding_id": "window-gaze"
+        }
+      },
+      {
+        "id": "re-unkempt-state",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Блок 000009: исправлена неестественная сочетаемость, сохранено восприятие внешнего состояния героини без добавленной оценки. Полностью перепроверены 22 блока, включая 14 повествовательных абзацев, три авторских примечания и служебные заголовки/ссылку. Изменения относительно принятой предыдущей редакции ограничены двумя замечаниями в блоке 000009; все 27 защищённых маркеров и три смысловых курсива сохранены, новых конкретных дефектов не выявлено.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "taking in my unkempt state",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "отметила мой неопрятный вид",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "ce645ffc712249589d2eee69d71a09a6",
+          "finding_id": "unkempt-state"
+        }
+      }
+    ]
+  },
+  "source_sha256": "7726bf3f271f0287d94c04e8f928dd446a88efc06c48ee3efc4267abd00c7472",
+  "translation_sha256": "e2f2d3959881c1b2bc841c1114cc3f0420f7ddfc284e4b6f24d825910151abca",
+  "claim_sha256": "7fcd3f1a7969d6310c80b35861b63a9fe36011142684b382a48d2a3b33f0ac4c"
+}
