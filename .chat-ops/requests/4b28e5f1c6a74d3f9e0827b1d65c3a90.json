@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "request_id": "4b28e5f1c6a74d3f9e0827b1d65c3a90",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 1,
+  "session_id": "chatops-good-again-preface-v3-reviewer-9d1f6b23c58e4f47a0927d4e8b6c305a",
+  "outcome": "PASS",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "re-age-threshold",
+        "category": "addition",
+        "severity": "minor",
+        "detail": "Повторно проверены все 28 блоков оригинала и перевода. Числовой возрастной порог, отсутствующий в исходном рейтинге, удалён; смысл категории откровенного контента сохранён. Сравнение с предыдущим принятым артефактом подтверждает единственное удаление. Все 10 ранее устранённых дефектов остаются закрытыми; 85 структурных маркеров, порядок блоков, ссылки, выделения, даты, числа и литературный смысл сохранены. Новых конкретных дефектов при полном сравнении не выявлено.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Explicit",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Откровенный контент",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "55708495f858439890883672302704e3",
+          "finding_id": "age-threshold"
+        }
+      }
+    ]
+  },
+  "source_sha256": "14e59d65fef94a4c9ec97983aa30d9ded88c106291c04746493f8e5f108e6fa1",
+  "translation_sha256": "91cef0ec1cb75e0f1063647ccb9da7d25437895e6a725e00eab395ec5a18939e",
+  "claim_sha256": "0092f3863bd3c8e328a72376eb0505b1c1be6ff556d96033f84bee914db8b035"
+}
