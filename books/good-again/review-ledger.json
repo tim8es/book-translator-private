@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 4,
+  "next_sequence": 5,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -473,6 +473,71 @@
             }
           }
         ]
+      }
+    },
+    {
+      "record_id": "ce645ffc712249589d2eee69d71a09a6",
+      "sequence": 4,
+      "unit_id": "chapter-000002",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "7726bf3f271f0287d94c04e8f928dd446a88efc06c48ee3efc4267abd00c7472",
+      "translation_sha256": "77bb6061e86539d995d67fcd166738c861addeb646af0187b877320af064f0c9",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-waiting-reviewer-6fc3cce2db1f471a98a1a52d7c130eab",
+      "reviewed_at": "2026-12-11T21:01:26Z",
+      "state_revision": "9ba35e9b79dfb156453345302d5d1c9061353e152c55d5b32eefc601a0247d18",
+      "review_commit": "563163c0f1e13826de2862e270ad7dee233fa74e",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "window-gaze",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 000009: исходник описывает направление взгляда наружу через окно, а не поворот персонажа к окну. В текущем переводе изменено действие и утрачено направление взгляда. Передать, что Сальная Сэй перевела взгляд за окно/посмотрела в окно, сохранив безразлично-привычный тон сцены.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "turned her gaze out the window",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "повернулась к окну",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "unkempt-state",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000009: сочетание «окинула взглядом мой неопрятный вид» неестественно для русского языка: взглядом окидывают человека, а не его вид; taking in означает восприятие/оценку состояния. Перестроить, например: «Сальная Сэй посмотрела на меня, отметив мой неопрятный вид, и …». Сохранить оба действия и не добавлять оценки героини от переводчика.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "taking in my unkempt state",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "окинула взглядом мой неопрятный вид",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "9dd124e1fb678ee734ec358050dd94b8f911be9c9068b96e3949eac4555fdd05",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
       }
     }
   ]
