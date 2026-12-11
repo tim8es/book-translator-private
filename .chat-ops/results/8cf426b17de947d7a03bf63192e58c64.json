@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "request_id": "8cf426b17de947d7a03bf63192e58c64",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "3901e8d5eb71f453f4e1179a1bd9d5da12716c339805c8e04e204ad48af1fa8e",
+    "record": {
+      "correction_round": 1,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Блок 000009 повторно сопоставлен с оригиналом: восстановлено действие взгляда, направленного наружу через окно, а не поворот тела к окну. Последовательность действий и невозмутимый тон персонажа сохранены.",
+            "id": "re-window-gaze",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "window-gaze",
+              "record_id": "ce645ffc712249589d2eee69d71a09a6"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "turned her gaze out the window"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "перевела взгляд за окно"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000009: исправлена неестественная сочетаемость, сохранено восприятие внешнего состояния героини без добавленной оценки. Полностью перепроверены 22 блока, включая 14 повествовательных абзацев, три авторских примечания и служебные заголовки/ссылку. Изменения относительно принятой предыдущей редакции ограничены двумя замечаниями в блоке 000009; все 27 защищённых маркеров и три смысловых курсива сохранены, новых конкретных дефектов не выявлено.",
+            "id": "re-unkempt-state",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "unkempt-state",
+              "record_id": "ce645ffc712249589d2eee69d71a09a6"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "taking in my unkempt state"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "отметила мой неопрятный вид"
+            }
+          }
+        ]
+      },
+      "record_id": "047703c45e2f4710937399c3d00836cc",
+      "review_commit": "dbb45ec97b3be896d6d2f0f52ed412f2fa4d25f2",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-11T21:21:28Z",
+      "reviewer_session_id": "chatops-good-again-waiting-rereview-2f91b36d5a704c8f83e6a1d9b47502ce",
+      "sequence": 5,
+      "shared_state_revisions": {
+        "glossary": "9dd124e1fb678ee734ec358050dd94b8f911be9c9068b96e3949eac4555fdd05",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "7726bf3f271f0287d94c04e8f928dd446a88efc06c48ee3efc4267abd00c7472",
+      "state_revision": "e90586c4a6b682b883456c9c26837062e85d18641f8775bce0fe441de3e432d5",
+      "supersedes_record_id": "ce645ffc712249589d2eee69d71a09a6",
+      "translation_sha256": "e2f2d3959881c1b2bc841c1114cc3f0420f7ddfc284e4b6f24d825910151abca",
+      "unit_id": "chapter-000002",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
