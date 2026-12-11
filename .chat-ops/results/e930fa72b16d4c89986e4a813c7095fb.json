@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "request_id": "e930fa72b16d4c89986e4a813c7095fb",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "4e9722400ec8f97ded7c22e22dbaf8e88f5bf137f2e2b71ad37602c1ea0c6a00",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "omission",
+            "detail": "Ранее отсутствовавший русский эквивалент Explicit теперь присутствует, смысл откровенного контента передан. Самостоятельное новое добавление возрастного порога выделено в отдельном finding age-threshold.",
+            "id": "re-rating-label",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "rating-label",
+              "record_id": "82ec666f3a594d5883414dbafb2c7b5b"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Explicit"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Откровенный контент (18+)"
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Предупреждение локализовано; сохранено именно решение автора не использовать предупреждения, а не утверждение об отсутствии опасных тем.",
+            "id": "re-archive-warning",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "archive-warning",
+              "record_id": "82ec666f3a594d5883414dbafb2c7b5b"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Creator Chose Not To Use Archive Warnings"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Автор решил не использовать предупреждения архива"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Общая направленность и обозначение джен передают категорию Gen; классификация не подменена.",
+            "id": "re-category-label",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "category-label",
+              "record_id": "82ec666f3a594d5883414dbafb2c7b5b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Gen"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Общая направленность (джен)"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Оба названия фэндомов локализованы; различие трилогии и фильмов, имя автора и обе границы ссылок сохранены.",
+            "id": "re-fandom-descriptors",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "fandom-descriptors",
+              "record_id": "82ec666f3a594d5883414dbafb2c7b5b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Hunger Games Trilogy - Suzanne Collins"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "«Голодные игры» — трилогия Сьюзен Коллинз"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Оба блока 000012 и 000014 локализованы: имена всех четырёх персонажей переданы по-русски, имена пары согласованы с аннотацией; ссылки сохранены.",
+            "id": "re-character-labels",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "character-labels",
+              "record_id": "82ec666f3a594d5883414dbafb2c7b5b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Katniss Everdeen/Peeta Mellark"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Китнисс Эвердин/Пит Мелларк"
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Обе метки хронологии локализованы, события книги и эпилог не смешаны, исходный порядок сохранён.",
+            "id": "re-chronology-tags",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "chronology-tags",
+              "record_id": "82ec666f3a594d5883414dbafb2c7b5b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Post Mockingjay"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "После событий «Сойки-пересмешницы»"
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Все три смысловые метки локализованы: совместное взросление, свободная метка фэндома и романтика. Пейринг everlark оставлен как имя, ссылки и порядок сохранены.",
+            "id": "re-theme-tags",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "theme-tags",
+              "record_id": "82ec666f3a594d5883414dbafb2c7b5b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "growing together"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Совместное взросление"
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Все три предупреждения локализованы; различия между обсуждением, подразумеваемым событием и попыткой сохранены без смягчения.",
+            "id": "re-assault-warnings",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "assault-warnings",
+              "record_id": "82ec666f3a594d5883414dbafb2c7b5b"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "TW: Discussions of sexual assault"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Предупреждение: обсуждение сексуального насилия"
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Все четыре метки локализованы; обсуждение психических расстройств, депрессия, полное название ПТСР и аббревиатура представлены раздельно.",
+            "id": "re-mental-health-tags",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "mental-health-tags",
+              "record_id": "82ec666f3a594d5883414dbafb2c7b5b"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Discussion mental illness"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Обсуждение психических расстройств"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Необоснованное ограничение второй номинации отдельной сценой устранено; первая номинация, второе место и буквальные звёздочки сохранены.",
+            "id": "re-award-scope",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "award-scope",
+              "record_id": "82ec666f3a594d5883414dbafb2c7b5b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Best Mockingjay Smut"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Лучшая откровенная работа по „Сойке-пересмешнице“"
+            }
+          },
+          {
+            "category": "addition",
+            "detail": "В блоке 000004 к переводу рейтинга Explicit добавлен конкретный возрастной порог (18+), которого нет в источнике. Explicit классифицирует откровенность содержания, а не задаёт числовой возрастной порог. Удалить добавленное обозначение возраста, сохранив русский эквивалент категории и исходные inline-маркеры.",
+            "id": "age-threshold",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Explicit"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Откровенный контент (18+)"
+            }
+          }
+        ]
+      },
+      "record_id": "55708495f858439890883672302704e3",
+      "review_commit": "63a46b8fd3026a3965453deb33e3ed142be52638",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-11T19:09:25Z",
+      "reviewer_session_id": "chatops-good-again-preface-rereview-d57a908cf6f04435a16e30b9e4298c71",
+      "sequence": 2,
+      "source_sha256": "14e59d65fef94a4c9ec97983aa30d9ded88c106291c04746493f8e5f108e6fa1",
+      "state_revision": "1aa4804a54b888d49dac224d91c60956cabcbf6e6ec7d890bb55e48e2ccbfdec",
+      "supersedes_record_id": "82ec666f3a594d5883414dbafb2c7b5b",
+      "translation_sha256": "e17243c1fb201f6bb56a5ab2acd1fb433f069f3ff25ad5ba17427a121bfd1152",
+      "unit_id": "chapter-000001",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
