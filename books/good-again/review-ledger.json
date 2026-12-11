@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 3,
+  "next_sequence": 4,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -423,6 +423,54 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "d4bd5b446df341ce8fca07cacb0bc65b",
+      "sequence": 3,
+      "unit_id": "chapter-000001",
+      "outcome": "PASS",
+      "source_sha256": "14e59d65fef94a4c9ec97983aa30d9ded88c106291c04746493f8e5f108e6fa1",
+      "translation_sha256": "91cef0ec1cb75e0f1063647ccb9da7d25437895e6a725e00eab395ec5a18939e",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-preface-v3-reviewer-9d1f6b23c58e4f47a0927d4e8b6c305a",
+      "reviewed_at": "2026-12-11T19:43:32Z",
+      "state_revision": "9447761adc562b7d6702782a6c29c8e78a4d21572128d4e31c411928e3351c73",
+      "review_commit": "fcea5a84ea539029c7dc142ee446cd9408c4d6c6",
+      "correction_round": 2,
+      "supersedes_record_id": "55708495f858439890883672302704e3",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "re-age-threshold",
+            "category": "addition",
+            "severity": "minor",
+            "detail": "Повторно проверены все 28 блоков оригинала и перевода. Числовой возрастной порог, отсутствующий в исходном рейтинге, удалён; смысл категории откровенного контента сохранён. Сравнение с предыдущим принятым артефактом подтверждает единственное удаление. Все 10 ранее устранённых дефектов остаются закрытыми; 85 структурных маркеров, порядок блоков, ссылки, выделения, даты, числа и литературный смысл сохранены. Новых конкретных дефектов при полном сравнении не выявлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Explicit",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Откровенный контент",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "55708495f858439890883672302704e3",
+              "finding_id": "age-threshold"
+            }
           }
         ]
       }

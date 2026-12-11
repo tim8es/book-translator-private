@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "request_id": "4b28e5f1c6a74d3f9e0827b1d65c3a90",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "3d23933647984c067803a426d18f1b59dcb9bbdcc198771d8242303791283e65",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "addition",
+            "detail": "Повторно проверены все 28 блоков оригинала и перевода. Числовой возрастной порог, отсутствующий в исходном рейтинге, удалён; смысл категории откровенного контента сохранён. Сравнение с предыдущим принятым артефактом подтверждает единственное удаление. Все 10 ранее устранённых дефектов остаются закрытыми; 85 структурных маркеров, порядок блоков, ссылки, выделения, даты, числа и литературный смысл сохранены. Новых конкретных дефектов при полном сравнении не выявлено.",
+            "id": "re-age-threshold",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "age-threshold",
+              "record_id": "55708495f858439890883672302704e3"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Explicit"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Откровенный контент"
+            }
+          }
+        ]
+      },
+      "record_id": "d4bd5b446df341ce8fca07cacb0bc65b",
+      "review_commit": "fcea5a84ea539029c7dc142ee446cd9408c4d6c6",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-11T19:43:32Z",
+      "reviewer_session_id": "chatops-good-again-preface-v3-reviewer-9d1f6b23c58e4f47a0927d4e8b6c305a",
+      "sequence": 3,
+      "source_sha256": "14e59d65fef94a4c9ec97983aa30d9ded88c106291c04746493f8e5f108e6fa1",
+      "state_revision": "9447761adc562b7d6702782a6c29c8e78a4d21572128d4e31c411928e3351c73",
+      "supersedes_record_id": "55708495f858439890883672302704e3",
+      "translation_sha256": "91cef0ec1cb75e0f1063647ccb9da7d25437895e6a725e00eab395ec5a18939e",
+      "unit_id": "chapter-000001",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
