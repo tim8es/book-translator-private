@@ -1,6 +1,196 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 1,
-  "records": []
+  "next_sequence": 2,
+  "records": [
+    {
+      "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
+      "sequence": 1,
+      "unit_id": "chapter-000001",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "14e59d65fef94a4c9ec97983aa30d9ded88c106291c04746493f8e5f108e6fa1",
+      "translation_sha256": "8cc6e05f6195df65a93d7ed08eb0fd26ee7db19bf48073e69abbb9a269b1b5d1",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-preface-reviewer-7f6ba953c1e74c48b6c79941e36adf08",
+      "reviewed_at": "2026-12-11T18:20:21Z",
+      "state_revision": "220c5fe2386440007ed83781530ba8f5c8d8c30c2cf129edcc5b41913a838295",
+      "review_commit": "83f0c17cfb835fa7fb6774bb913f9a97931ab875",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "rating-label",
+            "category": "omission",
+            "severity": "major",
+            "detail": "Видимое значение возрастного рейтинга не переведено. Передать смысл категории откровенного контента по-русски, сохранив её исходную ссылку и inline-маркеры.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Explicit",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Explicit",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "archive-warning",
+            "category": "omission",
+            "severity": "major",
+            "detail": "Значимое для читателя предупреждение архива оставлено на английском. Перевести как уведомление о том, что автор решил не использовать архивные предупреждения; не трактовать как отсутствие предупреждаемых тем. Сохранить ссылку и маркеры.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Creator Chose Not To Use Archive Warnings",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Creator Chose Not To Use Archive Warnings",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "category-label",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Видимая категория произведения не локализована. Передать значение категории Gen (общая направленность, не сосредоточенная на романтических/сексуальных отношениях), не изменяя ссылку и не подменяя классификацию другой.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Gen",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Gen",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "fandom-descriptors",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "В блоке 000010 оба видимых обозначения фэндомов оставлены по-английски: не переданы описательные части Trilogy и (Movies). Локализовать названия и различие книжной трилогии и фильмов, сохранив обе исходные ссылки и маркеры.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Hunger Games Trilogy - Suzanne Collins",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Hunger Games Trilogy - Suzanne Collins",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "character-labels",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "В видимых метках отношений и персонажей (000012, 000014) имена оставлены на английском, тогда как в аннотации уже использованы Китнисс и Пит. Согласовать русские отображаемые имена в обоих блоках с литературными решениями книги, сохранив канонические ссылки AO3. Латинские идентификаторы ссылок, ник автора и название площадки не менять.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Katniss Everdeen/Peeta Mellark",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Katniss Everdeen/Peeta Mellark",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "chronology-tags",
+            "category": "omission",
+            "severity": "minor",
+            "detail": "В блоке 000016 не переведены обе метки хронологии Post Mockingjay и Post Epilogue. Передать их значения по-русски, не меняя ссылок и порядка.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Post Mockingjay",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Post Mockingjay",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "theme-tags",
+            "category": "omission",
+            "severity": "minor",
+            "detail": "В блоке 000016 оставлены непереведёнными смысловые метки growing together, the hunger games - Freeform и Romance. Локализовать их видимые описания, сохранив значения, порядок и ссылки; имя пейринга everlark допустимо сохранить.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "growing together",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "growing together",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "assault-warnings",
+            "category": "omission",
+            "severity": "major",
+            "detail": "В блоке 000016 не переведены три самостоятельные метки предупреждения: TW: Discussions of sexual assault, Implied SA, attempted sa. Передать каждую по-русски, сохранив различия между обсуждением, подразумеваемым событием и попыткой, не смягчая предупреждения. Ссылки и маркеры неизменны.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "TW: Discussions of sexual assault",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "TW: Discussions of sexual assault",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "mental-health-tags",
+            "category": "omission",
+            "severity": "major",
+            "detail": "В блоке 000016 не переведены метки Discussion mental illness, Depression, Post Traumatic Stress Disorder и PTSD. Локализовать видимые формулировки, сохраняя отдельные исходные метки и ссылки; не объединять полное название расстройства с аббревиатурой.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Discussion mental illness",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Discussion mental illness",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "award-scope",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Вторая наградная номинация не ограничена сценой: в отличие от Best Shower Scene, исходник называет Best Mockingjay Smut. Устранить необоснованное сужение до одной сцены (например, лучшая откровенная работа по «Сойке-пересмешнице»); оставить второе место и исходную разметку.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Best Mockingjay Smut",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Лучшая откровенная сцена по „Сойке-пересмешнице“",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    }
+  ]
 }
