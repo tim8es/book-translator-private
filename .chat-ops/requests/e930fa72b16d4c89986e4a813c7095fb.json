@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "request_id": "e930fa72b16d4c89986e4a813c7095fb",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 1,
+  "session_id": "chatops-good-again-preface-rereview-d57a908cf6f04435a16e30b9e4298c71",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "re-rating-label",
+        "category": "omission",
+        "severity": "major",
+        "detail": "Ранее отсутствовавший русский эквивалент Explicit теперь присутствует, смысл откровенного контента передан. Самостоятельное новое добавление возрастного порога выделено в отдельном finding age-threshold.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Explicit",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Откровенный контент (18+)",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
+          "finding_id": "rating-label"
+        }
+      },
+      {
+        "id": "re-archive-warning",
+        "category": "omission",
+        "severity": "major",
+        "detail": "Предупреждение локализовано; сохранено именно решение автора не использовать предупреждения, а не утверждение об отсутствии опасных тем.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Creator Chose Not To Use Archive Warnings",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Автор решил не использовать предупреждения архива",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
+          "finding_id": "archive-warning"
+        }
+      },
+      {
+        "id": "re-category-label",
+        "category": "terminology",
+        "severity": "minor",
+        "detail": "Общая направленность и обозначение джен передают категорию Gen; классификация не подменена.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Gen",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Общая направленность (джен)",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
+          "finding_id": "category-label"
+        }
+      },
+      {
+        "id": "re-fandom-descriptors",
+        "category": "terminology",
+        "severity": "minor",
+        "detail": "Оба названия фэндомов локализованы; различие трилогии и фильмов, имя автора и обе границы ссылок сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Hunger Games Trilogy - Suzanne Collins",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "«Голодные игры» — трилогия Сьюзен Коллинз",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
+          "finding_id": "fandom-descriptors"
+        }
+      },
+      {
+        "id": "re-character-labels",
+        "category": "terminology",
+        "severity": "minor",
+        "detail": "Оба блока 000012 и 000014 локализованы: имена всех четырёх персонажей переданы по-русски, имена пары согласованы с аннотацией; ссылки сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Katniss Everdeen/Peeta Mellark",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Китнисс Эвердин/Пит Мелларк",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
+          "finding_id": "character-labels"
+        }
+      },
+      {
+        "id": "re-chronology-tags",
+        "category": "omission",
+        "severity": "minor",
+        "detail": "Обе метки хронологии локализованы, события книги и эпилог не смешаны, исходный порядок сохранён.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Post Mockingjay",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "После событий «Сойки-пересмешницы»",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
+          "finding_id": "chronology-tags"
+        }
+      },
+      {
+        "id": "re-theme-tags",
+        "category": "omission",
+        "severity": "minor",
+        "detail": "Все три смысловые метки локализованы: совместное взросление, свободная метка фэндома и романтика. Пейринг everlark оставлен как имя, ссылки и порядок сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "growing together",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Совместное взросление",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
+          "finding_id": "theme-tags"
+        }
+      },
+      {
+        "id": "re-assault-warnings",
+        "category": "omission",
+        "severity": "major",
+        "detail": "Все три предупреждения локализованы; различия между обсуждением, подразумеваемым событием и попыткой сохранены без смягчения.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "TW: Discussions of sexual assault",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Предупреждение: обсуждение сексуального насилия",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
+          "finding_id": "assault-warnings"
+        }
+      },
+      {
+        "id": "re-mental-health-tags",
+        "category": "omission",
+        "severity": "major",
+        "detail": "Все четыре метки локализованы; обсуждение психических расстройств, депрессия, полное название ПТСР и аббревиатура представлены раздельно.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Discussion mental illness",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Обсуждение психических расстройств",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
+          "finding_id": "mental-health-tags"
+        }
+      },
+      {
+        "id": "re-award-scope",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Необоснованное ограничение второй номинации отдельной сценой устранено; первая номинация, второе место и буквальные звёздочки сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Best Mockingjay Smut",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Лучшая откровенная работа по „Сойке-пересмешнице“",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
+          "finding_id": "award-scope"
+        }
+      },
+      {
+        "id": "age-threshold",
+        "category": "addition",
+        "severity": "minor",
+        "detail": "В блоке 000004 к переводу рейтинга Explicit добавлен конкретный возрастной порог (18+), которого нет в источнике. Explicit классифицирует откровенность содержания, а не задаёт числовой возрастной порог. Удалить добавленное обозначение возраста, сохранив русский эквивалент категории и исходные inline-маркеры.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "Explicit",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Откровенный контент (18+)",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "14e59d65fef94a4c9ec97983aa30d9ded88c106291c04746493f8e5f108e6fa1",
+  "translation_sha256": "e17243c1fb201f6bb56a5ab2acd1fb433f069f3ff25ad5ba17427a121bfd1152",
+  "claim_sha256": "cdcaa971ce92e0d3a8af82b6bf22228be61ccf598323b9f176e26a5ccbca57b5"
+}
