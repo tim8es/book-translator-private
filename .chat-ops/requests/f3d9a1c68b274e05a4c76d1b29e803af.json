@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "request_id": "f3d9a1c68b274e05a4c76d1b29e803af",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 7,
+  "session_id": "chatops-good-again-amends-rereviewer2-round3-20261212-e8b26c71a9f34d50b2c8e4167f903ad5",
+  "outcome": "PASS",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "re-b026-root-repetition",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Блок 26. Однокоренное повторение устранено естественным разграничением движения ног с кровати и быстрого спуска по лестнице. Смысл и последовательность исходных действий сохранены, прежняя ошибка замены ходьбы бегом не возвращена. Проверены весь изменённый блок, соседние блоки 24–28 и непрерывность сцены. Остальные 62 блока побайтно идентичны предыдущей полностью проверенной версии; структурные и встроенные маркеры всех 63 блоков сохранены. Новых регрессий не выявлено.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "I swung my legs out of bed and quickly walked down the stairs.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Я свесила ноги с кровати и быстро спустилась по лестнице.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "27eec2c70e3446d7a89771adbe70f364",
+          "finding_id": "b026-root-repetition"
+        }
+      }
+    ]
+  },
+  "source_sha256": "0a4ce8e6a52a8359089da938826bf302657e0b0888df68abff5b51f14ab4c07e",
+  "translation_sha256": "7d9dafce7046a4629b0a8ed843b5b51054f07353f65693cc651ebf9ee8b33268",
+  "claim_sha256": "c3d78b722340f6e1de5323d1744d78b78a518c17771e6ce8b07f5c65057e4472"
+}
