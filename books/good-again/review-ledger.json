@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 57,
+  "next_sequence": 58,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -8379,6 +8379,77 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "87191db2a8664152a9ca84ab48576c4c",
+      "sequence": 57,
+      "unit_id": "chapter-000031",
+      "outcome": "PASS",
+      "source_sha256": "05dde77c12ae97b36fb7e940abf07230ff95a45e147d35d5ea4f0ceb7dfe2075",
+      "translation_sha256": "a667928267ec0ae827d1af72c790cd992f5728104f4fd2cc2cc0b0cf70435fb3",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-reviewer-22b5713b6c914367b86ddfd835f393c2",
+      "reviewed_at": "2026-12-12T23:09:10Z",
+      "state_revision": "c2b97de1863bda36be5e706d2a979a90e7ecfc8a11f6cf6e787c4bcefd488c6c",
+      "review_commit": "76c6a93a8cad960818d5da5606aa5fda53db7686",
+      "correction_round": 3,
+      "supersedes_record_id": "d88bba0a7d224325aa9ca1cfb430136a",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-b036-reality",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлено различение реального и воображаемого, сохранены необходимость постоянной проверки и связь с последующим действием героя. Повтор смысла отражает повтор в оригинале.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I had to constantly reinforce what was real to keep it all straight",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "мне приходилось постоянно проверять, что же на самом деле реально, чтобы не путать одно с другим",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d88bba0a7d224325aa9ca1cfb430136a",
+              "finding_id": "b036-reality-affirmation"
+            }
+          },
+          {
+            "id": "recheck-b065-dialogue",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Реплика завершена, самостоятельное действие отделено и начинается с прописной буквы. Смущение, говорящий и последовательность сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "she looked over sheepishly at me.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "— Э-э, нет, никаких проблем. — Она смущённо взглянула на меня.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "d88bba0a7d224325aa9ca1cfb430136a",
+              "finding_id": "b065-dialogue-punctuation"
+            }
           }
         ]
       },

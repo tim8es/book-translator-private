@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "request_id": "1866bb2b0f454b19985f10f085547e28",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "b64b2433a4cb0f97c205866a0cf4422e5bb88ccac544e5d203449fc85c51e476",
+    "record": {
+      "correction_round": 3,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Восстановлено различение реального и воображаемого, сохранены необходимость постоянной проверки и связь с последующим действием героя. Повтор смысла отражает повтор в оригинале.",
+            "id": "recheck-b036-reality",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b036-reality-affirmation",
+              "record_id": "d88bba0a7d224325aa9ca1cfb430136a"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I had to constantly reinforce what was real to keep it all straight"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "мне приходилось постоянно проверять, что же на самом деле реально, чтобы не путать одно с другим"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Реплика завершена, самостоятельное действие отделено и начинается с прописной буквы. Смущение, говорящий и последовательность сохранены.",
+            "id": "recheck-b065-dialogue",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b065-dialogue-punctuation",
+              "record_id": "d88bba0a7d224325aa9ca1cfb430136a"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "she looked over sheepishly at me."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Э-э, нет, никаких проблем. — Она смущённо взглянула на меня."
+            }
+          }
+        ]
+      },
+      "record_id": "87191db2a8664152a9ca84ab48576c4c",
+      "review_commit": "76c6a93a8cad960818d5da5606aa5fda53db7686",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T23:09:10Z",
+      "reviewer_session_id": "chatops-reviewer-22b5713b6c914367b86ddfd835f393c2",
+      "sequence": 57,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "05dde77c12ae97b36fb7e940abf07230ff95a45e147d35d5ea4f0ceb7dfe2075",
+      "state_revision": "c2b97de1863bda36be5e706d2a979a90e7ecfc8a11f6cf6e787c4bcefd488c6c",
+      "supersedes_record_id": "d88bba0a7d224325aa9ca1cfb430136a",
+      "translation_sha256": "a667928267ec0ae827d1af72c790cd992f5728104f4fd2cc2cc0b0cf70435fb3",
+      "unit_id": "chapter-000031",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
