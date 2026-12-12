@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "request_id": "c2a6f7e91b034d8eaf5268c31b5d9047",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "7e1be1d2e988855c83a8d073998a8f29c81c7ba0c075a544bfc6dd4fc840ca09",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Исправлено: устранена избыточная конструкция, сохранено отсутствие желания торопиться с уходом.",
+            "id": "recheck-departure-syntax",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "departure-syntax",
+              "record_id": "3ec81b6b3cca4563ba8abcb3b0bfaa5c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I had no urgency leave this spot."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я не спешила отсюда уходить."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Исправлено: пассивная конструкция однозначно передаёт, что ужасы разрывают ночи Пита, сохраняет образ и контраст с его заботой о рассказчице.",
+            "id": "recheck-night-terrors-agent",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "night-terrors-agent",
+              "record_id": "3ec81b6b3cca4563ba8abcb3b0bfaa5c"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "his own nights were surely ripped apart by his own terrors"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "его собственные ночи наверняка были разорваны на части его же ужасами"
+            }
+          },
+          {
+            "category": "referent",
+            "detail": "Исправлено: явно названы территориальные общности, сохранены собственные кулинарные традиции каждой и разговорный регистр.",
+            "id": "recheck-cuisine-referent",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "cuisine-referent",
+              "record_id": "3ec81b6b3cca4563ba8abcb3b0bfaa5c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "They were divided into states and countries and they each had their own type of cooking"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Они были разделены на штаты и страны, и в каждом штате, в каждой стране готовили по-своему"
+            }
+          }
+        ]
+      },
+      "record_id": "5ec5dae1264648e694b10c19bb15c558",
+      "review_commit": "04940c471b413bf4b6addbead640e36f8fc1f4fe",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T07:19:27Z",
+      "reviewer_session_id": "chatops-good-again-things-grow-r3-20261212-21f7c9a6d4e84b30a5c2f61e98b703d4",
+      "sequence": 19,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "8a46366e8585ff8463bc1cf6d8b8c6a515ba1f0839a4a96cf90920dad842dd82",
+      "state_revision": "4c06ea65480b4456cb93770ded1a5f73b19706da981620a9a5041e6acd6fa914",
+      "supersedes_record_id": "3ec81b6b3cca4563ba8abcb3b0bfaa5c",
+      "translation_sha256": "97c10d529e82e2353f91aeaa6a1fe18d5372530ef0b92f391e891fc7cfad1c4d",
+      "unit_id": "chapter-000005",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}

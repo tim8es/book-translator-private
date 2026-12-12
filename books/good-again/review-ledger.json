@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 19,
+  "next_sequence": 20,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -2580,6 +2580,96 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "5ec5dae1264648e694b10c19bb15c558",
+      "sequence": 19,
+      "unit_id": "chapter-000005",
+      "outcome": "PASS",
+      "source_sha256": "8a46366e8585ff8463bc1cf6d8b8c6a515ba1f0839a4a96cf90920dad842dd82",
+      "translation_sha256": "97c10d529e82e2353f91aeaa6a1fe18d5372530ef0b92f391e891fc7cfad1c4d",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-things-grow-r3-20261212-21f7c9a6d4e84b30a5c2f61e98b703d4",
+      "reviewed_at": "2026-12-12T07:19:27Z",
+      "state_revision": "4c06ea65480b4456cb93770ded1a5f73b19706da981620a9a5041e6acd6fa914",
+      "review_commit": "04940c471b413bf4b6addbead640e36f8fc1f4fe",
+      "correction_round": 2,
+      "supersedes_record_id": "3ec81b6b3cca4563ba8abcb3b0bfaa5c",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-departure-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено: устранена избыточная конструкция, сохранено отсутствие желания торопиться с уходом.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I had no urgency leave this spot.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я не спешила отсюда уходить.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "3ec81b6b3cca4563ba8abcb3b0bfaa5c",
+              "finding_id": "departure-syntax"
+            }
+          },
+          {
+            "id": "recheck-night-terrors-agent",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Исправлено: пассивная конструкция однозначно передаёт, что ужасы разрывают ночи Пита, сохраняет образ и контраст с его заботой о рассказчице.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "his own nights were surely ripped apart by his own terrors",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "его собственные ночи наверняка были разорваны на части его же ужасами",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "3ec81b6b3cca4563ba8abcb3b0bfaa5c",
+              "finding_id": "night-terrors-agent"
+            }
+          },
+          {
+            "id": "recheck-cuisine-referent",
+            "category": "referent",
+            "severity": "minor",
+            "detail": "Исправлено: явно названы территориальные общности, сохранены собственные кулинарные традиции каждой и разговорный регистр.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "They were divided into states and countries and they each had their own type of cooking",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Они были разделены на штаты и страны, и в каждом штате, в каждой стране готовили по-своему",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "3ec81b6b3cca4563ba8abcb3b0bfaa5c",
+              "finding_id": "cuisine-referent"
+            }
           }
         ]
       },
