@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "request_id": "ccf90a2d40764ae2b29c2a8cfefbbd17",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "6839a4f1cf209868e627002cec4953735f39c6753bbe0da3d06cc58e10f72fa1",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "referent",
+            "detail": "Блок 000078: сравнение с рассказчиком относится к тому, насколько съёмочная группа увлечена речью. Русский синтаксис приписывает рассказчику также отрицательное движение головой, которого оригинал не сообщает. Развести действие группы и общую реакцию внимания.",
+            "id": "crew-reaction",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The crew unconsciously shook their heads, riveted as I was by her sudden intensity."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Члены съёмочной группы невольно покачали головами, так же как и я, заворожённые её внезапным пылом."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 000085: воспоминание о словах в тренировочном центре в исходнике привязано к другому интервью, а не к моменту после него. Восстановить исходную временную привязку.",
+            "id": "interview-chronology",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "my words in the training center during that other interview"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "мои слова в тренировочном центре после того, другого интервью"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 000073: интервьюер спрашивает о предполагаемых мыслях Прим, а не о том, что она сказала бы. Восстановить форму вопроса, важную для последующей реплики.",
+            "id": "prim-question",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "What do you think Prim would have thought if she were here to see all of this?"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Как вы думаете, что сказала бы Прим, будь она здесь и увидь всё это?"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 000082: нижняя граница числа погибших — двенадцать, а не приблизительно десять. Восстановить точное количество и минимальную границу.",
+            "id": "minimum-quantity",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "at least a dozen people"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как минимум с десяток людей"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000059: ответ о причёске содержит неидиоматичную буквальную конструкцию. Передать отсутствие намерения сделать модное или демонстративное заявление естественной русской репликой, не добавляя мотивов.",
+            "id": "fashion-statement",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I didn’t really mean to make a statement."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я, собственно, не собирался ничего этим заявлять."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000041: сочетание усилительной степени с наречием едва создаёт неестественную конструкцию описания малозаметных движений. Исправить синтаксис с сохранением степени незаметности.",
+            "id": "subtle-movements",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The movements were so subtle"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Движения были столь едва заметными"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000045: нагромождение наречий степени при описании полной неподготовленности неидиоматично. Сохранить усиление исходника без синтаксической тяжеловесности.",
+            "id": "unprepared-emphasis",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "how completely and utterly unprepared we were for all of this"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "насколько совершенно, до последней степени мы были ко всему этому не готовы"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000084: идиоматическое выражение торжествующего удовлетворения превращено в буквальный петушиный крик. Устранить непредусмотренный комический образ, сохранив удовлетворение персонажа.",
+            "id": "crow-idiom",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "who looked like he wanted to crow with satisfaction"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "который выглядел так, словно готов был торжествующе закукарекать"
+            }
+          }
+        ]
+      },
+      "record_id": "1828abb5db0a4cc5a94fd9290b56642b",
+      "review_commit": "76817c2a8c51e9ee10f4df64bb67af406b7935d8",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T15:21:30Z",
+      "reviewer_session_id": "chatops-reviewer-7ac602f50cd8417db943d3b7119b4f26",
+      "sequence": 45,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "fb627db9b1f2ade0eb4c73b6f6eedcc111cce4a447f6015617731c8b8831fcd3",
+      "state_revision": "04cf1d1efb295ce78c8d1a2a9fb4ea462406c3eebdc98d576e329e2284a90721",
+      "supersedes_record_id": null,
+      "translation_sha256": "99a16fc5bd7858a660b171396367a96a5354e5e8945f58a876494de767cead58",
+      "unit_id": "chapter-000028",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
