@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 37,
+  "next_sequence": 38,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -5352,6 +5352,207 @@
             },
             "translation_anchor": {
               "quote": "не для всех это проходит безболезненно.",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "a40c1286e60e4748b7b973a4fd755009",
+      "sequence": 37,
+      "unit_id": "chapter-000017",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "8a399d6531627dc67af21beeed9ed5b0fdae96b692de9d6189b3bee5c7a5a215",
+      "translation_sha256": "21a54f439682a0fa8995857d045853b44838aad4fe05ceb1b690610b598a5b18",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-gravity-rereview-20261212-f6a9e3c18b274d5fa6209c7e41b835d2",
+      "reviewed_at": "2026-12-12T13:13:11Z",
+      "state_revision": "cd5da3b3821b1b438d1337bdfe268d1ea79833ed550f31d10ddc55bcf32dcdf7",
+      "review_commit": "e36d4816b51cccc5b766e50a2a3a83e9cdb46655",
+      "correction_round": 2,
+      "supersedes_record_id": "47cd0324c4b14c92853b73908607747a",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "r2-b072-readiness",
+            "category": "modality",
+            "severity": "minor",
+            "detail": "Исправлено: объяснена необходимость дождаться внутренней готовности, сохранена поддерживающая интонация ответа.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "You had to be ready.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Тебе нужно было дождаться, пока ты будешь к этому готов.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "47cd0324c4b14c92853b73908607747a",
+              "finding_id": "b072-readiness"
+            }
+          },
+          {
+            "id": "r2-b086-parenthetical-p",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено: оборот обособлен с обеих сторон, смысл и ритм сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I had stored it inside of me for this moment without knowing it.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "но я, сама того не зная, хранила её в себе для этого мгновения.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "47cd0324c4b14c92853b73908607747a",
+              "finding_id": "b086-parenthetical-punctuation"
+            }
+          },
+          {
+            "id": "r2-b089-conditional",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено: восстановлена согласованная конструкция и причинное противопоставление, почти наступивший сон не представлен как состоявшийся.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I almost sunk back into sleep but for the insistence of his touch.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я уже почти снова уснула, но мне мешала настойчивость его прикосновений.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "47cd0324c4b14c92853b73908607747a",
+              "finding_id": "b089-conditional"
+            }
+          },
+          {
+            "id": "r2-b093-question-scope",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Исправлено: вопрос о самом воспоминании о пении согласуется с ответом о каждом случае и дальнейшим разговором.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Do you remember when I sing to you?",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ты помнишь, как я тебе пою?",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "47cd0324c4b14c92853b73908607747a",
+              "finding_id": "b093-question-scope"
+            }
+          },
+          {
+            "id": "r2-b106-stomach-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено: появился явный субъект деепричастного оборота, персонификация и громкость урчания сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "My stomach rumbled loudly, protesting out of hunger.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мой живот громко заурчал, протестуя против голода.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "47cd0324c4b14c92853b73908607747a",
+              "finding_id": "b106-stomach-syntax"
+            }
+          },
+          {
+            "id": "r2-b108-episode-intensi",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Исправлено: передана интенсивность самого приступа при сохранении его неполного характера, не добавлено новых медицинских утверждений.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "It was not a full blown episode but it was intense.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Приступ был неполным, но интенсивным.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "47cd0324c4b14c92853b73908607747a",
+              "finding_id": "b108-episode-intensity"
+            }
+          },
+          {
+            "id": "r2-b130-repetition",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено: устранена ненужная лексическая тавтология, сохранены угол обзора и положение надписи.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Looking at the wood from Peeta’s vantage point, I could see the letters printed on the front.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Взглянув на доску под тем же углом, что и Пит, я увидела надпись на её лицевой стороне.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "47cd0324c4b14c92853b73908607747a",
+              "finding_id": "b130-repetition"
+            }
+          },
+          {
+            "id": "r2-b153-curmudgeon",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исходная стилистическая калька устранена: восстановлено описание возврата привычной манеры, а не превращения персонажа в другое лицо. Однако при соединении с последующим глаголом возникла отдельная грамматическая регрессия, зафиксированная новым замечанием.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He recovered his inner curmudgeon",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "К нему вернулась привычная ворчливость",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "47cd0324c4b14c92853b73908607747a",
+              "finding_id": "b153-curmudgeon"
+            }
+          },
+          {
+            "id": "b153-subject-agreement",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 153: новая грамматическая регрессия после правки. В одной конструкции соединены сказуемые с разными субъектами и несовместимым родом; первый субъект — качество характера, второй подразумевает самого Хеймитча. Разграничить предикативные части или восстановить общий субъект, сохранив возвращение привычной манеры и негромкую реплику. Это отдельная ошибка, не повтор прежней кальки.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "He recovered his inner curmudgeon and muttered.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "К нему вернулась привычная ворчливость и пробормотал:",
               "occurrence": 0
             },
             "resolves": null
