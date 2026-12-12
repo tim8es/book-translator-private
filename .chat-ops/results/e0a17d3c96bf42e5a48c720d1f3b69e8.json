@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "request_id": "e0a17d3c96bf42e5a48c720d1f3b69e8",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "a659ca5361845a27afc89f43ab58c4856457aae3cee314c190d249c4be9512a2",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Блок 9: неудачная бессоюзная связь и точка с запятой нарушают синтаксис последовательности действий при снятии протеза. Отделить описание звука от действий персонажа.",
+            "id": "b009-prosthetic-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He released his prosthetic with a gentle hiss of the withdrawing closures"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он снял протез, раздавшийся при размыкании креплений негромкий шипящий звук нарушил тишину;"
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Блок 27: вторая часть признания обобщена, утрачена количественная гипербола и часть исходной конкретики. Это не просто выбор синонимов. Подробности чувствительного содержания здесь не воспроизводятся.",
+            "id": "b027-dialogue-compression",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and now that I have you, I don’t know where to start."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "а теперь, когда ты со мной, я не знаю, с чего начать."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 28: абстрактная канцелярская формулировка о целостности не соответствует лаконичной эмоциональной декларации героини. Сохранить смысл обретённой полноты и простой регистр признания.",
+            "id": "b028-completes-me",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He completes me."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "С ним я обретаю целостность."
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Блок 30: последовательность действий и их конкретные характеристики частично сведены к общему описанию. Зафиксировано сокращение внутри блока; подробности не воспроизводятся.",
+            "id": "b030-compression",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Not losing another moment to doubt"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Не тратя больше ни мгновения на сомнения"
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Блоки 34–36: несколько самостоятельных действий, телесных реакций и их конкретизация в исходнике заменены обобщёнными формулировками либо опущены. Смысловая полнота этих абзацев не подтверждена; подробности не воспроизводятся.",
+            "id": "b034-036-compression",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The path of damaged skin led to his hand"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Полоса повреждённой кожи привела меня к его кисти"
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Блоки 38–42: значительная часть последовательности действий, реплик, пространственных отношений и ощущений отсутствует либо передана в обобщённом виде. В частности, в блоке 38 изменено взаимное положение персонажей. Это содержательное сокращение, а не только стилистическая адаптация. Подробности не воспроизводятся.",
+            "id": "b038-042-compression",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He was almost paralyzed with shyness."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Его словно парализовало от смущения."
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Блоки 43–47: неоднократно сокращены конкретные действия и реакции персонажей; в блоке 47 изменён субъект начала действия. Общая последовательность диалога сохранена, но полнота событий внутри абзацев не обеспечена. Подробности не воспроизводятся.",
+            "id": "b043-047-compression",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He pulled away instantaneously."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он тут же отстранился."
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Блоки 49–50: ряд самостоятельных событий и ощущений, включая заключительную последовательность действий, опущен или существенно обобщён. Сохранение общей эмоциональной развязки не компенсирует потерю исходной информации. Подробности не воспроизводятся.",
+            "id": "b049-050-compression",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I marveled at having been lost in him for such an amazing moment."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я дивилась тому, как смогла потеряться в нём в это удивительное мгновение."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 56: тяжеловесная конструкция с творительным падежом и калькой о лишении таинственности затрудняет чтение; исходник говорит о приобретённом благодаря наблюдению за практикой матери понимании. Сохранить причинную связь и повествовательный регистр.",
+            "id": "b056-healer-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "through her patient treatments, demystified the entire reproductive process"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "лечением своих пациентов лишила всякой таинственности весь процесс размножения"
+            }
+          }
+        ]
+      },
+      "record_id": "d40dcef914f549c9bf6aa7c06684b509",
+      "review_commit": "b66c3ca60c1b2a79e9e3d5f262b0f3a00c711a27",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T09:21:53Z",
+      "reviewer_session_id": "chatops-good-again-ch12-reviewer-20261212-8e32ac15f0b74a6e9d1c3b8f276045ad",
+      "sequence": 32,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "aeddae84c8af6d12c72cdcfcddc5278668c4ee6808ca0f6f6fc83627ec8d8872",
+      "state_revision": "9e6956ca2c69ee003a67c5907afe12984fb5c72dfd081eaaadde0e8edf215606",
+      "supersedes_record_id": null,
+      "translation_sha256": "40e1a7bf379dc548e76f34f2b6519a6abb186bb19e8a1851d3cc0db8d03fbfef",
+      "unit_id": "chapter-000013",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
