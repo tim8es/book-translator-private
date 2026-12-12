@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "request_id": "e14a2c9b50e74ad9891a01b974320f69",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "ceb28bbfae2e806412893d66cfc71c34b38f126cd541bd11b66e541f7397907d",
+    "record": {
+      "correction_round": 1,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "addition",
+            "detail": "Убрано добавленное оскорбление; обвинение во лжи и интенсивность крика сохранены.",
+            "id": "recheck-liar-added-insult",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "liar-added-insult",
+              "record_id": "142461c27aef4e5cbdc9ad2af95de38c"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "LIAR!!"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ЛГУНЬЯ!!"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлена акустическая характеристика голоса.",
+            "id": "recheck-hissing-whisper",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "hissing-whisper",
+              "record_id": "142461c27aef4e5cbdc9ad2af95de38c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a hissing whisper"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "шипящего шёпота"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранена калька, сохранена интенсивность ярости.",
+            "id": "recheck-anger-face-calque",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "anger-face-calque",
+              "record_id": "142461c27aef4e5cbdc9ad2af95de38c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "his face completely lost to his anger"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "всё его лицо исказила ярость"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлен естественный образ физической слабости без буквального размягчения суставов.",
+            "id": "recheck-joint-melting-idiom",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "joint-melting-idiom",
+              "record_id": "142461c27aef4e5cbdc9ad2af95de38c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "one of his joint-melting kisses"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "одним из тех своих поцелуев, от которых обмякаешь всем телом"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранены невыносимая вина и условность; калька устранена.",
+            "id": "recheck-live-with-self",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "live-with-self",
+              "record_id": "142461c27aef4e5cbdc9ad2af95de38c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I told you I would never be able to live with myself if I hurt you"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я же говорил тебе, что никогда себе этого не прощу, если причиню тебе боль"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Образ исчерпания слёз и ассоциация с кровотечением сохранены в естественной конструкции.",
+            "id": "recheck-tears-bleeding-syntax",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "tears-bleeding-syntax",
+              "record_id": "142461c27aef4e5cbdc9ad2af95de38c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as every tear I possessed bled out onto my face"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "пока по моему лицу, словно кровь, не стекли все мои слёзы до последней капли"
+            }
+          },
+          {
+            "category": "register",
+            "detail": "Восстановлено нарастание утраты самообладания без снижения регистра.",
+            "id": "recheck-undone-register",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "undone-register",
+              "record_id": "142461c27aef4e5cbdc9ad2af95de38c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I became more undone"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я всё больше теряла над собой контроль"
+            }
+          },
+          {
+            "category": "modality",
+            "detail": "Восстановлено категорическое требование, а не пожелание приложить усилия.",
+            "id": "recheck-ensure-not-try",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ensure-not-try",
+              "record_id": "142461c27aef4e5cbdc9ad2af95de38c"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "make sure you are never responsible for letting me see her like this again"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "смотри, чтобы я больше никогда по твоей вине не увидел её такой"
+            }
+          }
+        ]
+      },
+      "record_id": "939fe5d6b9f44d8787a6a5ff4f7e4b70",
+      "review_commit": "365c8484e3dac49ef022f7ec945cce014887b564",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T17:02:43Z",
+      "reviewer_session_id": "chatops-reviewer-d8bfb423c9f94cfaa20ec093766876f1",
+      "sequence": 52,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "a7e96764d782fe5711f67a70f778a30f54b50864037e3514c34c474bf30c93b1",
+      "state_revision": "f1f141f11e6249a3531a0ec13213eef22e7c9d93df68564e64c2d53bab0fc9d0",
+      "supersedes_record_id": "142461c27aef4e5cbdc9ad2af95de38c",
+      "translation_sha256": "b4f2ebbed183ed816dc8b58041ff337860b64bca3ba9aaebad2d21454702d5a0",
+      "unit_id": "chapter-000034",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
