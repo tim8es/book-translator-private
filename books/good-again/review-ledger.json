@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 22,
+  "next_sequence": 23,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -2793,6 +2793,318 @@
               "record_id": "6ca81191a0b24aee92d6dc67b4bc073e",
               "finding_id": "b061-adverb-repetition"
             }
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "9becbbba6b474a8eadbb7cfaa538a641",
+      "sequence": 22,
+      "unit_id": "chapter-000009",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "b7e1ccd8f2b6576271cfc7ad259dcdb5e6de35d38b659993b29b5f65e17e4370",
+      "translation_sha256": "0c5acc57052a4847c27c3fa5c3f6369f399e309a16ca89cc677b316c32fe33b9",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-lake-rereviewer2-20261212-b47a2c93e6f8410d9a52c7b18e304f6a",
+      "reviewed_at": "2026-12-12T07:29:48Z",
+      "state_revision": "62026f787571919d77cd49ada87ff823f25b90bed5f6319883abdc47c79caeeb",
+      "review_commit": "5d6406269bd762e9d6028de12ff879bdc77962f3",
+      "correction_round": 2,
+      "supersedes_record_id": "82a8be86028943fe91820b4cb32b6a15",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "re-b027-onset-duration",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Необоснованное усиление длительности снято. Восстановлена умеренная оценка врача; сопоставление с предыдущими приступами сохранено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The onset can take a bit of time.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Начальная стадия может занять некоторое время.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b027-onset-duration"
+            }
+          },
+          {
+            "id": "re-b039-superficial",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька устранена; поверхностный характер раздражения сохранён и согласуется с последующим разговором.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I became frustrated, but only superficially so.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я немного раздражилась, но всерьёз меня это не задело.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b039-superficial"
+            }
+          },
+          {
+            "id": "re-b041-flippant",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Смысл отсутствия любого ответа и отсылка к привычной дерзости восстановлены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "flippant or otherwise",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мне нечего было на это ответить, ни дерзко, ни как-либо иначе.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b041-flippant"
+            }
+          },
+          {
+            "id": "re-b051-hazy-laugh",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неестественная сочетаемость заменена понятным обозначением смеха в состоянии опьянения; тон сцены сохранён.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "he laughed hazily",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он пьяно рассмеялся",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b051-hazy-laugh"
+            }
+          },
+          {
+            "id": "re-b071-name-wordplay",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлена связь имени с названием растения, сохранено ботаническое значение и двусмысленность отцовской фразы; дальнейший эпизод с растением согласуется с этим пояснением.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I was named after the Katniss root",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "меня назвали в честь корня стрелолиста — растения, которое зовётся китнисс",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b071-name-wordplay"
+            }
+          },
+          {
+            "id": "re-b072-missing-action",
+            "category": "omission",
+            "severity": "major",
+            "detail": "Сопоставление всего блока подтверждает, что ранее отмеченный пропуск устранён, последовательность и инициатива в сцене переданы. Незавершённая конструкция исходника не дополнена вымышленной длительностью.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "not waiting for me to give him entrance",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он обхватил рукой мой затылок и удерживал меня",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b072-missing-action"
+            }
+          },
+          {
+            "id": "re-b074-attention",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Исправлено смещение смысла: речь теперь о ненавязчивости мер предосторожности, а не об их оценке. Новое повторение зарегистрировано отдельно.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I tried not to make a big deal out of it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я старалась не привлекать к этому внимания",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b074-attention"
+            }
+          },
+          {
+            "id": "re-b078-unaccustomed",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлена сочетаемость, причина смущения и характер внимания сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "so unaccustomed to the constant attention",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Под его взглядом я смущалась, не привыкшая к такому постоянному вниманию.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b078-unaccustomed"
+            }
+          },
+          {
+            "id": "re-b080-delicate",
+            "category": "register",
+            "severity": "minor",
+            "detail": "Снята негативная коннотация избалованности; восстановлен мягкий тон воспоминания.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "She was a bit delicate for the whole thing.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она была всё-таки слишком нежной для такого занятия.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b080-delicate"
+            }
+          },
+          {
+            "id": "re-b110-bait-net",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлено конкретное действие с сетью и приманкой; последовательность занятия сохранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "how to fashion a net and bait it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "как сплести сеть и положить в неё приманку",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b110-bait-net"
+            }
+          },
+          {
+            "id": "re-b115-mid-afternoon",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Тавтологичная временная конструкция устранена, приблизительная отметка времени сохранена без необоснованной точности.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "towards mid-afternoon",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Спустя несколько часов после полудня",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b115-mid-afternoon"
+            }
+          },
+          {
+            "id": "re-b127-content-loss",
+            "category": "omission",
+            "severity": "major",
+            "detail": "Сокращение существенно уменьшилось, однако повторная сверка выявила, что часть исходного предложения по-прежнему не отражена в переводе. Полное соответствие блока не подтверждено. При наличии ограничений на обработку материала зафиксировать их штатным способом и передать вопрос координатору; не считать полноту достигнутой автоматически.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "My entire body began to hum beneath him.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я откинула голову, приглашая его поцеловать меня в шею.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b127-content-loss"
+            }
+          },
+          {
+            "id": "re-b127-ending-intensity",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Образ жара восстановлен, мотивная связь с огнём в следующем блоке сохранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "disheveled and burning",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "растрёпанные и пылающие",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "82a8be86028943fe91820b4cb32b6a15",
+              "finding_id": "b127-ending-intensity"
+            }
+          },
+          {
+            "id": "b074-verb-repetition",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 74. В двух соседних предложениях возникло непреднамеренное повторение одного и того же глагола с одинаковым подлежащим. В оригинале усилия обозначены разными оборотами. Это новая стилистическая регрессия; смысл исправленного замечания сохранять.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I tried not to make a big deal out of it",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "я старалась вести Пита по самой надёжной тропе. Я старалась не привлекать к этому внимания",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b127-body-repetition",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 127. В двух последовательных предложениях возникло непреднамеренное почти дословное лексическое повторение. Различные образы исходника сведены к однотипной русской конструкции. Это отдельная стилистическая регрессия, выявленная при повторном ревью.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "setting my skin on fire.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "по всему моему телу, отчего кожа словно вспыхнула. По всему телу",
+              "occurrence": 0
+            },
+            "resolves": null
           }
         ]
       },
