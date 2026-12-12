@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "request_id": "e4b9d7a602f14c5da31e8b6f90c42753",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "acecbe199c44e9b95aa751ba59b822780d14c320b8745b03b85a4f8aef9081ef",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Блок 000014: выражение «опустила глаза к своему питью» — неидиоматичная калька направления взгляда и существительного drink. В данном контексте речь о напитке, на который Сальная Сэй опустила взгляд, а не о процессе питья. Исправить сочетаемость, например «опустила взгляд на свой напиток», не конкретизируя вид напитка или посуду. Остальные 39 блоков сопоставлены последовательно, включая авторские примечания, смысловые выделения, разделитель и ссылку; проверены текущие глоссарий и стиль, иных обязательных исправлений не выявлено.",
+            "id": "drink-glance",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "glanced down at her drink"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "опустила глаза к своему питью"
+            }
+          }
+        ]
+      },
+      "record_id": "5892feb13e26426d80bec1a3164e8a8b",
+      "review_commit": "d9afb45744335c513050c897c4914195d9e4416a",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T01:00:12Z",
+      "reviewer_session_id": "chatops-good-again-bringing-back-reviewer-ac8f2b6e4d7a41f0b953c2e618a70d45",
+      "sequence": 6,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "42bf9fe3e049134764c999a22b44b57edd3de3ebdc40952410e4895dae663874",
+      "state_revision": "124c0be75d8a2e099fe40a053788c14d8819e60c48da52efd6a0cc61f1ca5457",
+      "supersedes_record_id": null,
+      "translation_sha256": "f77e8a473ec0a322e169792e992fe7b1f47487b9a23b2535399a1581edb7ca97",
+      "unit_id": "chapter-000003",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
