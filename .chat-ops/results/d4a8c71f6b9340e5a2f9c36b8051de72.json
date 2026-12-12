@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "request_id": "d4a8c71f6b9340e5a2f9c36b8051de72",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "0b7f93845a5ffe17ee583ebaafd84d82793a2648b514e03da31c54f8d67c0c5f",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Исправлено: естественный оборот передаёт засыпание и тихие звуки сна, сохраняя самоироничную перекличку с предшествующим воспоминанием о похрапывании врача. Техническая калька устранена, контекст блока не изменён.",
+            "id": "r3-b049-slumber-sounds",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "re-b049-slumber-sounds",
+              "record_id": "6ca81191a0b24aee92d6dc67b4bc073e"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I was releasing my own sounds of slumber into the air."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Через несколько мгновений уже и я тихонько похрапывала."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправлено: внезапность выхода из задумчивости и резкость реплики лексически разведены. Сохранена модальная оговорка, непреднамеренный повтор устранён.",
+            "id": "r3-b061-adverb-repetition",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b061-adverb-repetition",
+              "record_id": "6ca81191a0b24aee92d6dc67b4bc073e"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I snapped out of my haze and responded, perhaps too harshly"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я резко вернулась к действительности и ответила, пожалуй, слишком грубо"
+            }
+          }
+        ]
+      },
+      "record_id": "e692fd1d57cc45eb96728a4fe8f8648f",
+      "review_commit": "2e99cca0832940fc9bb471d2fb2b81fdede30c63",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T07:28:49Z",
+      "reviewer_session_id": "chatops-good-again-mazes-rereview-20261212-9c53a1e6f8b24d0792a4e0c7b5d1638f",
+      "sequence": 21,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "c43d80fd3899b62f790df2a95472ebf2a1ce04c08b4c6bc70f49ad77dffd83fe",
+      "state_revision": "62026f787571919d77cd49ada87ff823f25b90bed5f6319883abdc47c79caeeb",
+      "supersedes_record_id": "6ca81191a0b24aee92d6dc67b4bc073e",
+      "translation_sha256": "e296ab54ae3c468f97f5579b028f28a42f3dedec20bd8629999bedd3393fa3d4",
+      "unit_id": "chapter-000008",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
