@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "request_id": "f3b79d1342e64c56a8f9be7012c431d5",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "691ef6cbdf5ad2558ff8ad3c14cffb54ae38aeaaf70da83c3e26de3c8e799306",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Восстановлена направленная на себя горькая оценка рассказчицы в роли Сойки-пересмешницы; причинная связь и коллективная ответственность сохранены.",
+            "id": "recheck-b039-mockingjay",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b039-mockingjay-referent",
+              "record_id": "53dcc29f22c14cbe92f25b9e0e9b8fae"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "for this joke of a Mockingjay"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ради меня — жалкого подобия Сойки-пересмешницы"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранена синтаксическая калька; сохранены постепенное ослабление ощущения странности, нарастание нежелательной печали и последующая неопределённость возвращения.",
+            "id": "recheck-b089-sadness",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b089-sadness-syntax",
+              "record_id": "53dcc29f22c14cbe92f25b9e0e9b8fae"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Freeing myself from the strangeness of the situation left more space for the unwanted consequence of my encroaching sadness."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Чем меньше происходящее казалось мне странным, тем сильнее меня охватывала печаль, которой я так не хотела поддаваться."
+            }
+          }
+        ]
+      },
+      "record_id": "eaaacb1292724624b6a28043e45cbe7e",
+      "review_commit": "099a6cd79c17046b9a578d64eb26b7e9ba05923e",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T23:49:42Z",
+      "reviewer_session_id": "chatops-reviewer-d43e168c750b47b98c19ad66b5f85bc2",
+      "sequence": 60,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "bcae00db0f8784ac1b445852d9a54e053785c7be07c1691fe1db8c8344821faa",
+      "state_revision": "1f446d72ec3f92205f8e690922b885a7cf681afed94ebad37f395fe57726ff39",
+      "supersedes_record_id": "53dcc29f22c14cbe92f25b9e0e9b8fae",
+      "translation_sha256": "ed57de8491f8795891d046b76cbfdec87a3741847b1c4b047cbd45cf25a967e1",
+      "unit_id": "chapter-000039",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
