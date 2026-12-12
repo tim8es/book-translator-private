@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "request_id": "c716df238b034aeba94165f07c298d5e",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 5,
+  "session_id": "chatops-good-again-things-grow-rereview-20261212-c82d5a6f3b9147e0a19d64f8c2b507e3",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "source_sha256": "8a46366e8585ff8463bc1cf6d8b8c6a515ba1f0839a4a96cf90920dad842dd82",
+  "translation_sha256": "0cb79b02b1d3732b675ec2c69c6cbdffccad0771bc0447bcb07c742eaf36607e",
+  "claim_sha256": "8327478777207629988e87e929e93488c949058975f187ef866970fc0019aa25",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "recheck-sleep-time",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Исправлено: сохранено начало бессонницы до Игр, дальнейшая реплика и текущий контекст сохраняют её продолжительность.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "I haven’t slept well since before the Games.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Я ещё до Игр начал плохо спать.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "8c6a0871cf3f494e841bca20d436bd85",
+          "finding_id": "sleep-time"
+        }
+      },
+      {
+        "id": "recheck-prim-lost-life",
+        "category": "modality",
+        "severity": "minor",
+        "detail": "Исправлено: сохранена контрфактическая модальность утраченной жизни, подтверждённая следующими фразами о несостоявшемся будущем.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "She should have had her life.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Она должна была жить.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "8c6a0871cf3f494e841bca20d436bd85",
+          "finding_id": "prim-lost-life"
+        }
+      },
+      {
+        "id": "recheck-underweight-state",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Исправлено: естественно передано состояние недостаточного веса и сохранена причинная связь с посадкой платья.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "I was still slightly underweight.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "я всё ещё весила чуть меньше нормы.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "8c6a0871cf3f494e841bca20d436bd85",
+          "finding_id": "underweight-state"
+        }
+      },
+      {
+        "id": "departure-syntax",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Блок 3: столкновение «никуда» и «отсюда» в одной конструкции создаёт непреднамеренную шероховатость. Оставить естественную фразу об отсутствии желания спешить покидать это место.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "I had no urgency leave this spot.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Я никуда не спешила отсюда уходить.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "night-terrors-agent",
+        "category": "meaning",
+        "severity": "major",
+        "detail": "Блок 14: порядок слов и совпадающие падежные формы обоих существительных делают субъект действия неразличимым, причём наиболее естественное чтение меняет местами причину и объект: ночи будто разрывают ужасы. Ясно передать, что собственные ужасы Пита разрывают его ночи, сохранив метафору и противопоставление его заботы о героине.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "his own nights were surely ripped apart by his own terrors",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "его собственные ночи наверняка разрывали на части его собственные ужасы",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "cuisine-referent",
+        "category": "referent",
+        "severity": "minor",
+        "detail": "Блок 38: «у каждого» после упоминания людей, штатов и стран может обозначать отдельного человека; в исходнике речь о собственных кулинарных традициях каждой территориальной общности. Уточнить грамматическую связь, сохраняя увлечённую разговорную интонацию.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "They were divided into states and countries and they each had their own type of cooking",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Они были разделены на штаты и страны, и у каждого был свой способ готовить",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  }
+}
