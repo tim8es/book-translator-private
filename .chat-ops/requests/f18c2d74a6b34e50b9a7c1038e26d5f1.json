@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "request_id": "f18c2d74a6b34e50b9a7c1038e26d5f1",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 50,
+  "session_id": "chatops-reviewer-good-again-afterword-rereview-e6a19c4f",
+  "outcome": "PASS",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "afterword-modality-1-recheck",
+        "category": "modality",
+        "severity": "minor",
+        "detail": "Предыдущее замечание устранено: условие положительного впечатления читателя явно восстановлено и относится к приглашению оставить комментарий. Цель обращения — сообщить автору о впечатлении — сохранена. Полностью повторно сверены заголовок и единственный абзац: все смысловые элементы, вежливое дружелюбное обращение, восклицательная интонация, оба блочных маркера и границы inline-ссылки сохранены; новых дефектов не обнаружено. Изменение синтаксического порядка естественно для русского языка.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "if you enjoyed their work!",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Если вам понравилась эта работа, пожалуйста,",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "ca846eb4ebb44e66a965e6b7df666746",
+          "finding_id": "afterword-modality-1"
+        }
+      }
+    ]
+  },
+  "source_sha256": "7da06158c68bcfc116af8e69b0857982d4f6f95426bba1b25bd260936534b30f",
+  "translation_sha256": "510b6cb450e3c6186ef036bbbd94476b2535016c6671309b2b1ca5619447d2e9",
+  "claim_sha256": "146c9fbe8641c7db7d37da8f854a269b1477e9f12a233c2de53ce562053b9b82"
+}
