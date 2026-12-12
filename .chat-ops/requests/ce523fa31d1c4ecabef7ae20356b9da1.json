@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "request_id": "ce523fa31d1c4ecabef7ae20356b9da1",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 28,
+  "session_id": "chatops-reviewer-67e952e4ec8840258b3db9283506c3a3",
+  "outcome": "PASS",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "recheck-agency-at-limit",
+        "category": "modality",
+        "severity": "major",
+        "detail": "Сохранено отсутствие намерения вмешиваться, а не невозможность вмешательства; последующее решение рассказчика не вмешиваться согласовано.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "there was nothing any of us was going to do to stop her",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "никто из нас не собирался её останавливать",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "b6bc9102bfb342b789b97443cb171f14",
+          "finding_id": "agency-at-limit"
+        }
+      },
+      {
+        "id": "recheck-anxiety-calque",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Закономерность тревоги выражена идиоматично, степень уверенности сохранена.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "it was inevitable that she would be anxious",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "она не могла не тревожиться",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "b6bc9102bfb342b789b97443cb171f14",
+          "finding_id": "anxiety-calque"
+        }
+      },
+      {
+        "id": "recheck-public-eye-calque",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Сохранён сознательный отказ от публичного внимания; буквальная калька устранена.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "You’ve both been resolute about staying outside of the public eye.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Вы оба упорно избегали внимания публики.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "b6bc9102bfb342b789b97443cb171f14",
+          "finding_id": "public-eye-calque"
+        }
+      },
+      {
+        "id": "recheck-conversation-line",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Смысл сигнала о нежелательной теме сохранён, неидиоматичная конструкция устранена.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "this was not a line of conversation she should pursue",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "эту тему лучше не развивать",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "b6bc9102bfb342b789b97443cb171f14",
+          "finding_id": "conversation-line"
+        }
+      },
+      {
+        "id": "recheck-own-devices-calque",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Восстановлен естественный смысл отсутствия дальнейшего вмешательства.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "as I left him to his own devices",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "когда я оставил его заниматься своими делами",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "b6bc9102bfb342b789b97443cb171f14",
+          "finding_id": "own-devices-calque"
+        }
+      }
+    ]
+  },
+  "source_sha256": "fb627db9b1f2ade0eb4c73b6f6eedcc111cce4a447f6015617731c8b8831fcd3",
+  "translation_sha256": "75b3f5fb0cab2c289ec87e964c561f3ca1d13112dca18fae4aa4c4b102a20d86",
+  "claim_sha256": "199e46b8ff97a0c82b111a3d8406708e308aa54debfd149c593764cdd30c723d"
+}
