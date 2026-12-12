@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 10,
+  "next_sequence": 11,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -875,6 +875,87 @@
               "record_id": "6f9f1cd979dc4a33a5e37a3b22cd2902",
               "finding_id": "wipe-tears"
             }
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "8c6a0871cf3f494e841bca20d436bd85",
+      "sequence": 10,
+      "unit_id": "chapter-000005",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "8a46366e8585ff8463bc1cf6d8b8c6a515ba1f0839a4a96cf90920dad842dd82",
+      "translation_sha256": "3b82d5a6a68ac9872845c6d7ce93abbc6bda05d9f727c272ee9ae79714198ebe",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-things-grow-reviewer-d7f4e1a93c2b4685a9e70d6b813fc524",
+      "reviewed_at": "2026-12-12T01:27:47Z",
+      "state_revision": "0f3a09629e99ee35c4249375fb542eed723933eef4d1c4d98faa6730146c3f2d",
+      "review_commit": "7a866bc7425b76e3403547fe8dd2e96f707e1702",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "sleep-time",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000009: Неидиоматичная конструкция времени «со времён до» затрудняет чтение. Передать, что проблемы со сном начались ещё до Игр и продолжаются сейчас, например «Я ещё до Игр начал плохо спать». Не смещать начало проблемы на время самих Игр.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I haven’t slept well since before the Games.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я плохо сплю ещё со времён до Игр.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "prim-lost-life",
+            "category": "modality",
+            "severity": "minor",
+            "detail": "Блок 000025: В контексте горя исходная модальность выражает несправедливость лишения Прим будущей жизни, а не то, что она должна была выполнить некую обязанность. «Ей следовало» в русском звучит как рекомендация или долг. Передать несбывшуюся возможность жить, например «Она должна была жить», сохраняя контрфактическое продолжение о её будущем.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "She should have had her life.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ей следовало прожить свою жизнь.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "underweight-state",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000030: Раздельное написание «не добирала» и сочетание «немного не добирала в весе» неудачно передают состояние недостаточного веса. Исходник сообщает о текущем состоянии, а не об активном наборе веса. Например «я всё ещё весила чуть меньше нормы». Сохранить причинную связь со свободной посадкой платья.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I was still slightly underweight.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "я всё ещё немного не добирала в весе.",
+              "occurrence": 0
+            },
+            "resolves": null
           }
         ]
       },

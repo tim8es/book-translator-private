@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "request_id": "be65f8a1c4204d39a7e268b05c91f3d2",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "5efce0f38ad4ecbe03876100b55f896e21e5574219c26f176c23c3cbe47b99c5",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Блок 000009: Неидиоматичная конструкция времени «со времён до» затрудняет чтение. Передать, что проблемы со сном начались ещё до Игр и продолжаются сейчас, например «Я ещё до Игр начал плохо спать». Не смещать начало проблемы на время самих Игр.",
+            "id": "sleep-time",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I haven’t slept well since before the Games."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я плохо сплю ещё со времён до Игр."
+            }
+          },
+          {
+            "category": "modality",
+            "detail": "Блок 000025: В контексте горя исходная модальность выражает несправедливость лишения Прим будущей жизни, а не то, что она должна была выполнить некую обязанность. «Ей следовало» в русском звучит как рекомендация или долг. Передать несбывшуюся возможность жить, например «Она должна была жить», сохраняя контрфактическое продолжение о её будущем.",
+            "id": "prim-lost-life",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "She should have had her life."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ей следовало прожить свою жизнь."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000030: Раздельное написание «не добирала» и сочетание «немного не добирала в весе» неудачно передают состояние недостаточного веса. Исходник сообщает о текущем состоянии, а не об активном наборе веса. Например «я всё ещё весила чуть меньше нормы». Сохранить причинную связь со свободной посадкой платья.",
+            "id": "underweight-state",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I was still slightly underweight."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "я всё ещё немного не добирала в весе."
+            }
+          }
+        ]
+      },
+      "record_id": "8c6a0871cf3f494e841bca20d436bd85",
+      "review_commit": "7a866bc7425b76e3403547fe8dd2e96f707e1702",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T01:27:47Z",
+      "reviewer_session_id": "chatops-good-again-things-grow-reviewer-d7f4e1a93c2b4685a9e70d6b813fc524",
+      "sequence": 10,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "8a46366e8585ff8463bc1cf6d8b8c6a515ba1f0839a4a96cf90920dad842dd82",
+      "state_revision": "0f3a09629e99ee35c4249375fb542eed723933eef4d1c4d98faa6730146c3f2d",
+      "supersedes_record_id": null,
+      "translation_sha256": "3b82d5a6a68ac9872845c6d7ce93abbc6bda05d9f727c272ee9ae79714198ebe",
+      "unit_id": "chapter-000005",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
