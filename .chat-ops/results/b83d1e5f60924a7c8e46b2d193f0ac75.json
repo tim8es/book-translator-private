@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "request_id": "b83d1e5f60924a7c8e46b2d193f0ac75",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "d1c4b14cdba075e7a20de610bb4f0945940944a299bc1493a2b253f5f574c1f3",
+    "record": {
+      "correction_round": 3,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "omission",
+            "detail": "Блок 46. Повторная сверка подтверждает частичное увеличение полноты, однако эквивалентность всего абзаца не достигнута: часть чувствительного описания передана обобщённо. Замечание остаётся открытым. Не воспроизводить и не запрашивать восстановление ограниченного содержания; передать координатору для решения о допустимой маркированной адаптации либо остановке приёмки.",
+            "id": "r3-b046-content-loss",
+            "resolved": false,
+            "resolves": {
+              "finding_id": "re-b046-content-loss",
+              "record_id": "2e530238ab4a416ab5ca5265804d0ba3"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Remembering when he kissed me in the kitchen"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Вспомнив, как он поцеловал меня на кухне"
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Блок 47. Новая версия ближе к исходнику, но сохраняет смысловое обобщение части чувствительного описания. Структура не доказывает полной смысловой эквивалентности. Оставить замечание открытым и передать вопрос ограничений координатору, без воспроизведения или инструкций по восстановлению ограниченных подробностей.",
+            "id": "r3-b047-content-loss",
+            "resolved": false,
+            "resolves": {
+              "finding_id": "re-b047-content-loss",
+              "record_id": "2e530238ab4a416ab5ca5265804d0ba3"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The sounds that I made embarrassed me but I was beyond caring."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Звуки, которые я издавала, смущали меня, но мне уже было всё равно."
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Блок 48. Несмотря на изменения, сохраняются обобщения и пропуски чувствительного содержания; полнота исходного абзаца не достигнута. Не требовать восстановления ограниченных подробностей. Нужна явная фиксация ограничения и решение координатора о дальнейшей допустимой обработке.",
+            "id": "r3-b048-content-loss",
+            "resolved": false,
+            "resolves": {
+              "finding_id": "re-b048-content-loss",
+              "record_id": "2e530238ab4a416ab5ca5265804d0ba3"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I was suddenly curious"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Солнце тем временем словно переместилось внутрь меня"
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "Блок 49. Часть ранее сокращённого повествования восстановлена, однако сохраняется неполное соответствие исходному абзацу. Замечание остаётся открытым. Не воспроизводить ограниченное содержание и не давать указаний по его восстановлению; передать координатору вопрос маркировки сокращённой версии или остановки приёмки.",
+            "id": "r3-b049-content-loss",
+            "resolved": false,
+            "resolves": {
+              "finding_id": "re-b049-content-loss",
+              "record_id": "2e530238ab4a416ab5ca5265804d0ba3"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I could lose myself this way"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я могла бы так потерять себя"
+            }
+          }
+        ]
+      },
+      "record_id": "dc6cfc364a254bf39e45e9428103ecbb",
+      "review_commit": "e36515adc936d2fb466f5ba68cab2996144b7f37",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T09:02:36Z",
+      "reviewer_session_id": "chatops-good-again-confrontation-rereviewer-round3-20261212-fd074c36a82e4915b60c9d1f37ae8254",
+      "sequence": 31,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "7c150751947d9d36cd1770260f2bc637269b1d65b22e434e844a28f76a7f4b2f",
+      "state_revision": "cb5d14a7f2da9cb06ba6701b2ee26c6df6cf854c13f6e0bcaddc0fda02c3d047",
+      "supersedes_record_id": "2e530238ab4a416ab5ca5265804d0ba3",
+      "translation_sha256": "b8e173591d4ac582e8a8f26e5bae8f62747182fe8cd01f59c0dd2113e1d185d2",
+      "unit_id": "chapter-000011",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
