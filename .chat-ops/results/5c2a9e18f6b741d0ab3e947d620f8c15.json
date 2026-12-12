@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "request_id": "5c2a9e18f6b741d0ab3e947d620f8c15",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "10b229b843e396a4eec9f09d543c4f25bdb0c2113bf97c621a810957da8a7eb1",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "modality",
+            "detail": "В заключительном обращении оригинал сохраняет условность отклика читателя (если произведение понравилось), а перевод формулирует удовольствие от чтения как уже установленный факт. Это небольшое, но реальное смещение прагматики приглашения. Восстановить условие, оставив дружелюбное обращение и существующую область ссылки неизменными; после исправления заново сверить всё послесловие.",
+            "id": "afterword-modality-1",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "if you enjoyed their work!"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "что вам понравилась его работа!"
+            }
+          }
+        ]
+      },
+      "record_id": "ca846eb4ebb44e66a965e6b7df666746",
+      "review_commit": "ec75f9cf50fbc9dff0aaa14570eca3a656c8fada",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T23:08:40Z",
+      "reviewer_session_id": "chatops-reviewer-good-again-afterword-81d9e73a",
+      "sequence": 56,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "7da06158c68bcfc116af8e69b0857982d4f6f95426bba1b25bd260936534b30f",
+      "state_revision": "3d044a45de9ded528989c60f4bb78b5b4a10a14fd68fc07b047d5a08251f7c06",
+      "supersedes_record_id": null,
+      "translation_sha256": "2f93f8581b6a679e1a2c3801ae066c51810069a420b50dc1097e08a240563a93",
+      "unit_id": "chapter-000050",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
