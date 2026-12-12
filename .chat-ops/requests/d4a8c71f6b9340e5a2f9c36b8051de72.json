@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "request_id": "d4a8c71f6b9340e5a2f9c36b8051de72",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 8,
+  "session_id": "chatops-good-again-mazes-rereview-20261212-9c53a1e6f8b24d0792a4e0c7b5d1638f",
+  "outcome": "PASS",
+  "source_sha256": "c43d80fd3899b62f790df2a95472ebf2a1ce04c08b4c6bc70f49ad77dffd83fe",
+  "translation_sha256": "e296ab54ae3c468f97f5579b028f28a42f3dedec20bd8629999bedd3393fa3d4",
+  "claim_sha256": "c3f8522c637abac44ad74f9cb9e0627fd54d137c8202b273db4f96d176686eb5",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "r3-b049-slumber-sounds",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Исправлено: естественный оборот передаёт засыпание и тихие звуки сна, сохраняя самоироничную перекличку с предшествующим воспоминанием о похрапывании врача. Техническая калька устранена, контекст блока не изменён.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "I was releasing my own sounds of slumber into the air.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Через несколько мгновений уже и я тихонько похрапывала.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "6ca81191a0b24aee92d6dc67b4bc073e",
+          "finding_id": "re-b049-slumber-sounds"
+        }
+      },
+      {
+        "id": "r3-b061-adverb-repetition",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Исправлено: внезапность выхода из задумчивости и резкость реплики лексически разведены. Сохранена модальная оговорка, непреднамеренный повтор устранён.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "I snapped out of my haze and responded, perhaps too harshly",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Я резко вернулась к действительности и ответила, пожалуй, слишком грубо",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "6ca81191a0b24aee92d6dc67b4bc073e",
+          "finding_id": "b061-adverb-repetition"
+        }
+      }
+    ]
+  }
+}
