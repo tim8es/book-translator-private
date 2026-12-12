@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 24,
+  "next_sequence": 25,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -3295,6 +3295,151 @@
             },
             "translation_anchor": {
               "quote": "не знала, на чём успокоить мысли",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "0f006e1ebbae41508ecd6222ea1b399b",
+      "sequence": 24,
+      "unit_id": "chapter-000010",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "af8f135ee0316bf4c872442b3c766d5e46404980f524b36baf68d53fc4d1daed",
+      "translation_sha256": "c0bd32fcdb0247961b6b63452f56fa02ad82c40af5aec9bdf3f9719078d94156",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-book-memories-reviewer-20261212-7e21ca94d8034f56a18b9d026c5e3fa7",
+      "reviewed_at": "2026-12-12T07:52:07Z",
+      "state_revision": "b89aa4941273bb073c3ae3bb060e88dfd7d75ffa82cba842c9a5f2fffe3de76a",
+      "review_commit": "574daee2ece2b4cd49c3966bdbc3f51be704b773",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "b009-poem-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 9: инверсия и нагромождение причастного оборота в стихотворной цитате затрудняют чтение и делают образ пыли, наполняющей души до удушья, неестественным. Сохранить смысл образа, четыре строки и связь с повторной цитатой в блоках 39–40; не требовать буквального подстрочника.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Our soon-choked souls to fill",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Чтоб наши души, скоро задыхающиеся, заполнить",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b018-memory-compression",
+            "category": "omission",
+            "severity": "minor",
+            "detail": "Блок 18: конкретизированное воспоминание сведено к общему обозначению близости, вследствие чего утрачена часть исходной информации о причине непроизвольной реакции героини. Зафиксировано смысловое сокращение; интимные подробности в отчёте не воспроизводятся.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Even now, thinking",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Даже сейчас воспоминание о нашей близости у озера вызывало у меня невольный трепет.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b025-rage-collocation",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 25: определение гнева как медленного звучит неидиоматично. В исходнике замедленность относится к постепенному разгоранию чувства, а не к самому чувству; сохранить нарастание гнева.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "A slow-burning rage began to grow in me",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Во мне начал разгораться медленный гнев",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b026-war-change-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 26: конструкция с «вместо тех людей» грамматически не связывается с последующим сообщением о переменах, вызванных войной и смертью. Передать противопоставление прежних отношений и нынешних изменений без потери условия о Прим и разделяющих героев потерях.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "instead of who we were, war and death have made us so different",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "вместо тех людей, которыми мы были, война и смерть сделали нас настолько другими",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b030-integral-part",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 30: сравнительно-оценочная конструкция «самую неотъемлемую» неестественна; передать степень значимости утраченной части личности, сохранив образ причинённого героине ущерба.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the most integral part of me",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "самую неотъемлемую часть меня",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b037-picture-compensation",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 37: в последней реплике Пита сочинительная связь соединяет дополнение и условное придаточное; неясно, к чему относится действие восполнения. Развести две альтернативы — отсутствие подходящего снимка и его недостаточное качество — при сохранении предложения сделать рисунок.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Whatever we can’t find or if what we find is not good enough, I could compensate with a sketch.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "А то, чего не найдём, или если найденные снимки окажутся недостаточно хорошими, я мог бы восполнить рисунком.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b072-media-reactions",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 72: заменены реакции героев на происходящее их движениями; исходник говорит о публичном обсуждении любых проявлений реакции на травмирующую церемонию, не только физического поведения. Сохранить более широкий смысл и страх перед вниманием СМИ.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "our every reaction a basis for commentary",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "каждое наше движение станет поводом для комментариев",
               "occurrence": 0
             },
             "resolves": null
