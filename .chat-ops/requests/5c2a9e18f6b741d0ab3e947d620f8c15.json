@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "request_id": "5c2a9e18f6b741d0ab3e947d620f8c15",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 50,
+  "session_id": "chatops-reviewer-good-again-afterword-81d9e73a",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "afterword-modality-1",
+        "category": "modality",
+        "severity": "minor",
+        "detail": "В заключительном обращении оригинал сохраняет условность отклика читателя (если произведение понравилось), а перевод формулирует удовольствие от чтения как уже установленный факт. Это небольшое, но реальное смещение прагматики приглашения. Восстановить условие, оставив дружелюбное обращение и существующую область ссылки неизменными; после исправления заново сверить всё послесловие.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "if you enjoyed their work!",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "что вам понравилась его работа!",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "7da06158c68bcfc116af8e69b0857982d4f6f95426bba1b25bd260936534b30f",
+  "translation_sha256": "2f93f8581b6a679e1a2c3801ae066c51810069a420b50dc1097e08a240563a93",
+  "claim_sha256": "248d813ad79236d7c6c194c9ecc2ceedfa2df9d3596d486cbe5f04b3d4a1e8ee"
+}
