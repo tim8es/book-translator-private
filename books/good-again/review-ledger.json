@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 8,
+  "next_sequence": 9,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -733,6 +733,58 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "69e9b0e6086d42de8613d8dd4ba29a02",
+      "sequence": 8,
+      "unit_id": "chapter-000003",
+      "outcome": "PASS",
+      "source_sha256": "42bf9fe3e049134764c999a22b44b57edd3de3ebdc40952410e4895dae663874",
+      "translation_sha256": "cb3a067485fadf0578534dab83cd2a322791a48d9e2fc42cabcbd7346a4c1c31",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-bringing-back-rereview-e3b6d4a28f1c47b09c5e7a6132df8049",
+      "reviewed_at": "2026-12-12T01:13:58Z",
+      "state_revision": "c9990452ff7416f8c224bd024b0699ac27eef6888dc489759076c59055dfa892",
+      "review_commit": "139bec799b42c35b0994a64acf0a3ad5078519ce",
+      "correction_round": 1,
+      "supersedes_record_id": "5892feb13e26426d80bec1a3164e8a8b",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "re-drink-glance",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000014 заново сопоставлен с оригиналом: исправлена неидиоматичная калька, передано направление взгляда на напиток без добавления сведений о виде напитка или посуде. Точное сравнение с предыдущей принятой редакцией подтверждает единственное изменение. Повторно сопоставлены все 39 блоков, включая 31 повествовательный абзац, два авторских примечания, служебные заголовки и ссылку. Сохранены 41 защищённый маркер, смысловой курсив и разделитель; сверены действующие глоссарий и стиль. Новых конкретных дефектов и регрессий не выявлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "glanced down at her drink",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "опустила взгляд на свой напиток",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "5892feb13e26426d80bec1a3164e8a8b",
+              "finding_id": "drink-glance"
+            }
           }
         ]
       },
