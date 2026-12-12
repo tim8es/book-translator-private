@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 15,
+  "next_sequence": 16,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -1649,6 +1649,215 @@
             },
             "translation_anchor": {
               "quote": "голода, который последует, если я ему поддамся",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "e4967d464e894a3db3a0e97fe2b99c3b",
+      "sequence": 15,
+      "unit_id": "chapter-000008",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "c43d80fd3899b62f790df2a95472ebf2a1ce04c08b4c6bc70f49ad77dffd83fe",
+      "translation_sha256": "dc79b2f3ebb562b8919b1701c1ef485e4b4c2c74ccf962e5fa910efedc3dcffd",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-mazes-reviewer2-20261212-d81c72a34a204f8db135c9f65a7e034b",
+      "reviewed_at": "2026-12-12T06:23:11Z",
+      "state_revision": "0bc2ed332db9a9964db094412aa70a87f1b580fdea9c3683faa25a0d39e43abe",
+      "review_commit": "9ce5eea6000f9cc3460f3d963b031e0f6f3b037f",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "b032-thought-patterns",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 32. Врач говорит о неумении или неспособности мыслить должным образом в рамках описываемого метода терапии, а русский вариант вводит клинически нагруженное понятие нарушений мышления. Передать непродуктивный способ мышления, не усиливая медицинскую категоричность исходника.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "depression is caused by a failure to think well",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "депрессия вызвана нарушениями мышления",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b045-just-be",
+            "category": "addition",
+            "severity": "minor",
+            "detail": "Блок 45. В упражнении врач разрешает просто быть, ничего не предпринимать и не подавлять переживания. Уточнение о необходимости остаться наедине с собой отсутствует в оригинале и сужает смысл рекомендации. Убрать добавленное условие уединения.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "If you need to cry or shout or simply be, do so.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Если вам нужно плакать, кричать или просто побыть наедине с собой — так и поступайте.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b049-slumber-sounds",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 49. Неестественное выражение о сонных звуках не передаёт ясно, что героиня уже сама уснула и издаёт звуки во сне, перекликаясь с похрапыванием врача в начале абзаца. Сохранить иносказание и лёгкую самоиронию естественным русским оборотом.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I was releasing my own sounds of slumber into the air.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "я уже сама издавала сонные звуки.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b061-haze",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 61. Конструкция об очнувшейся от своего тумана героине — неидиоматичная калька. Передать резкое возвращение к действительности или выход из оцепенения, сохранив внезапность.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I snapped out of my haze",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я очнулась от своего тумана",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b068-folding-dough",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 68. Оборот о сворачивании теста внутрь без указания, что внутрь подворачивается само тесто, выглядит как калька и затрудняет понимание движения. Передать приём вымешивания естественным русским описанием, не меняя последовательности действий.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "rolling it into itself and working it again",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "он сворачивал его внутрь и снова вымешивал",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b077-nerves",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 77. Синтаксическая ошибка: конструкция с «от» не соответствует управлению глагола «выдерживать» в этом значении. Восстановить естественную конструкцию, где нервы не выдерживают определённых занятий или ситуации оказываются слишком тяжёлыми.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Some things like going to town were too much for my nerves",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "От некоторых вещей, вроде похода в город, мои нервы не выдерживали",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b081-life-death-alliance",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Блок 81. Исходник называет объединение героев, охватывающее жизнь и смерть. Русский оборот «не на жизнь, а на смерть» обычно означает смертельную борьбу, противостояние; он меняет функцию образа союза и отношений героев. Передать общий союз перед лицом жизни и смерти, а не борьбу друг с другом.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "an alliance for life and death",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "союз не на жизнь, а на смерть",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b085-mouthfuls",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 85. Выражение «сказала между кусочками» — ненормальная сочетаемость: речь о реплике между глотками или очередными порциями еды, а не о пространственном отношении к кусочкам. Сделать реплику естественной, сохранив то, что героиня продолжает есть.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I said between mouthfuls.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "сказала я между кусочками.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b100-compulsion",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 100. Compulsively передаёт навязчивость повторяющегося действия как симптом нарастающего неблагополучия. «Машинально» обозначает скорее привычное действие без внимания; повторность сохранена, но клинически значимый оттенок навязчивости ослаблен. Восстановить именно навязчивость, не добавляя диагноза.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "how he compulsively ran his hands through his hair",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "как он раз за разом машинально проводил руками по волосам",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b101-survival",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Блок 101. Survival здесь обозначает то, что герои остались живы, а не обстоятельства их спасения кем-либо. Это принципиальное различие для темы вины выжившего, уже прямо введённой в разговоре с врачом в блоке 31. Восстановить случайность самого выживания.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "at the accident of our survival",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "от случайности нашего спасения",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b109-disclaimer",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 109. Disclaimer — оговорка об отсутствии прав или заявление о принадлежности произведения другим лицам. «Отказ от прав» подразумевает отказ от имеющихся прав, которых автор как раз не заявляет. Передать назначение авторской оговорки, не меняя её содержания.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Disclaimer:",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Отказ от прав:",
               "occurrence": 0
             },
             "resolves": null
