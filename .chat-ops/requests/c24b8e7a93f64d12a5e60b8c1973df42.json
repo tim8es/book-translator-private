@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "request_id": "c24b8e7a93f64d12a5e60b8c1973df42",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 4,
+  "session_id": "chatops-good-again-dawn-rereview-a7643e219cd84b7f9a2c50e6d3184fb0",
+  "outcome": "PASS",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "re-eggshells-syntax",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Блок 000016: восстановлена грамматически полноценная конструкция следствия, причинная связь и насмешливый голос Хеймитча сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "your imitation of a lifeless lump has everyone walking on eggshells",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "ты так усердно изображаешь безжизненный комок, что все боятся при тебе лишний шаг сделать",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "6f9f1cd979dc4a33a5e37a3b22cd2902",
+          "finding_id": "eggshells-syntax"
+        }
+      },
+      {
+        "id": "re-hand-movement",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Блок 000027: устранена буквальная калька; явно указано движение свободной руки к другой руке и сохранена последовательность касаний без изменения смысла.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "crossed my hand over to the arm he was stroking",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "протянула свободную руку к той, которую он гладил",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "6f9f1cd979dc4a33a5e37a3b22cd2902",
+          "finding_id": "hand-movement"
+        }
+      },
+      {
+        "id": "re-wipe-tears",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Блок 000031: исправлено управление, сохранены большой палец, место касания и нежный жест. Повторно сопоставлены все 42 блока исходника и перевода, включая авторские примечания и ссылку. Изменены только блоки 000016, 000027, 000031; 44 защищённых маркера, три смысловых курсива и разделитель сохранены. Действующие глоссарий и стиль сверены, новых конкретных дефектов и регрессий не выявлено.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "He brought a thumb up to wipe them from under my eyes.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Он поднял руку и большим пальцем стёр слёзы у меня под глазами.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "6f9f1cd979dc4a33a5e37a3b22cd2902",
+          "finding_id": "wipe-tears"
+        }
+      }
+    ]
+  },
+  "source_sha256": "83ffc5950bea5af7684dacdbedb7f15c0ade4efaa35645402a8abc27fedbc326",
+  "translation_sha256": "85ef90d9cfa62a7fe9fa677ab16e85a00d156f939704d340824abc96cf731702",
+  "claim_sha256": "f9fb415d4175e7bd74776150f60df0f6655eb6f28cb9413a834ff269de066faa"
+}
