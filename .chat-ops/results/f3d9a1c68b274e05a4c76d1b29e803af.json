@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "request_id": "f3d9a1c68b274e05a4c76d1b29e803af",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "e880d45e217c0cf1c275d3688987855beebc902a05a0200d84f2ce2a33830e71",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Блок 26. Однокоренное повторение устранено естественным разграничением движения ног с кровати и быстрого спуска по лестнице. Смысл и последовательность исходных действий сохранены, прежняя ошибка замены ходьбы бегом не возвращена. Проверены весь изменённый блок, соседние блоки 24–28 и непрерывность сцены. Остальные 62 блока побайтно идентичны предыдущей полностью проверенной версии; структурные и встроенные маркеры всех 63 блоков сохранены. Новых регрессий не выявлено.",
+            "id": "re-b026-root-repetition",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b026-root-repetition",
+              "record_id": "27eec2c70e3446d7a89771adbe70f364"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I swung my legs out of bed and quickly walked down the stairs."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я свесила ноги с кровати и быстро спустилась по лестнице."
+            }
+          }
+        ]
+      },
+      "record_id": "2c22d5dde7024bcfba4ea83ac8f36445",
+      "review_commit": "a64a222f13ce8fc90a834a1d7bbd4a530c037aff",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T07:19:30Z",
+      "reviewer_session_id": "chatops-good-again-amends-rereviewer2-round3-20261212-e8b26c71a9f34d50b2c8e4167f903ad5",
+      "sequence": 20,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "0a4ce8e6a52a8359089da938826bf302657e0b0888df68abff5b51f14ab4c07e",
+      "state_revision": "4c06ea65480b4456cb93770ded1a5f73b19706da981620a9a5041e6acd6fa914",
+      "supersedes_record_id": "27eec2c70e3446d7a89771adbe70f364",
+      "translation_sha256": "7d9dafce7046a4629b0a8ed843b5b51054f07353f65693cc651ebf9ee8b33268",
+      "unit_id": "chapter-000007",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
