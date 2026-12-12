@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "request_id": "c84d1a6e9f3247b0a52c83e176d940bf",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "9c87874e63e069a68425c9744e5fa4f6e5c9e26544cf191186119b5718f16cc1",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "omission",
+            "detail": "Исправлено: ранее отсутствовавшее предложение теперь имеет самостоятельное соответствие в переводе. Сверка целого блока подтверждает восстановление последовательности и полноты; дополнительных деталей не внесено.",
+            "id": "r3-b127-content-loss",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "re-b127-content-loss",
+              "record_id": "9becbbba6b474a8eadbb7cfaa538a641"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "My entire body began to hum beneath him."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Под ним я вся затрепетала."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправлено: два различных действия переданы разными глаголами; сохранены забота о безопасности и ненавязчивость мер предосторожности.",
+            "id": "r3-b074-verb-repetition",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b074-verb-repetition",
+              "record_id": "9becbbba6b474a8eadbb7cfaa538a641"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I tried not to make a big deal out of it"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "я выбирала для Пита самую надёжную тропу. Я старалась не привлекать к этому внимания"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправлено: прежний лексический повтор исчез, два соседних образа различены, их последовательность и смысл сохранены.",
+            "id": "r3-b127-body-repetition",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b127-body-repetition",
+              "record_id": "9becbbba6b474a8eadbb7cfaa538a641"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "setting my skin on fire."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "отчего кожа словно вспыхнула."
+            }
+          }
+        ]
+      },
+      "record_id": "f7cc5e1f7b2f42fdb372f06dc5842441",
+      "review_commit": "d62d8b2cbd2b959f82487fc631adf104dbd57c33",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T08:22:09Z",
+      "reviewer_session_id": "chatops-good-again-lake-rereview-20261212-17c9d6a4e3b84f028a51c6e0b927d43f",
+      "sequence": 25,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "b7e1ccd8f2b6576271cfc7ad259dcdb5e6de35d38b659993b29b5f65e17e4370",
+      "state_revision": "b451f6c55e9c96656a647b0a1564092db399c70153ae8ed7bd5b2c0d0431732c",
+      "supersedes_record_id": "9becbbba6b474a8eadbb7cfaa538a641",
+      "translation_sha256": "d6dfc1b445493ca65797450dfb4d7096556ee1133db10108cad686d89f98f2cd",
+      "unit_id": "chapter-000009",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
