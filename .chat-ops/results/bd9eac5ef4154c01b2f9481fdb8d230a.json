@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "request_id": "bd9eac5ef4154c01b2f9481fdb8d230a",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "fe3b6712c3d1b9de573ec59e136785bf2949fdeb51cf658a79d9f6f616eb2a72",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Блок 26: неестественный порядок отрицания и наречия в вопросе затрудняет чтение эмоциональной реплики. Восстановить естественный русский вопрос о новой попытке уехать, сохранив тревогу и грубоватое восклицание.",
+            "id": "b026-question-order",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "he’s not trying to leave again, is he?"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "он же не опять пытается уехать?"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 31: совершившееся физическое поступление в лечебницу подразумевается оборотом «лёг на лечение», хотя герой ещё находится дома и только вечером отправляется в Капитолий. Передать добровольно организованное поступление под наблюдение врача без переноса фактической госпитализации в прошлое; согласовать с блоками 62 и 90.",
+            "id": "b031-admission-timing",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He’s admitted himself into Dr. Aurelius’ care"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Сам лёг на лечение к доктору Аврелию"
+            }
+          },
+          {
+            "category": "register",
+            "detail": "Блок 45: грубое разговорное определение людей заменено нейтральным психологизирующим обозначением. Восстановить резкий, неблагопристойный регистр речи Хеймитча, сохранив мысль о возможности отношений у людей с тяжёлыми проблемами.",
+            "id": "b045-rough-register",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Fucked up people get together all the time and make things work."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Люди с покалеченной психикой сплошь и рядом сходятся и как-то налаживают отношения."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 54: буквальная конструкция с разрешением собственному взгляду подняться неестественна по-русски. Передать медленное движение взгляда рассказчицы к лицу Пита, сохранив последовательность и осторожность.",
+            "id": "b054-gaze-calque",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I let my eyes drift to his face"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я позволила своему взгляду подняться к его лицу"
+            }
+          },
+          {
+            "category": "modality",
+            "detail": "Блок 63: слово «нельзя» допускает прочтение как запрет на помощь, тогда как речь о возможности лечения и необратимости состояния. Передать именно сомнение в том, что помочь возможно, сохранив заминку в вопросе.",
+            "id": "b063-help-modality",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Do you think you can’t be…helped?"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Думаешь, тебе нельзя... помочь?"
+            }
+          },
+          {
+            "category": "modality",
+            "detail": "Блок 89: исходное неопределённое возвращение сведено только к неизвестному сроку, хотя герой ранее допускает, что не вернётся вовсе. Сохранить открытость как самого возвращения, так и его срока, без утверждения его неизбежности.",
+            "id": "b089-return-uncertainty",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Peeta would be leaving soon, his return unknown."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Пит скоро уедет, и неизвестно, когда вернётся."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 100: неидиоматичное сочетание степени с определением возраста куртки. Передать, что куртка довольно старая, но, к чести героя, без пятен, естественной русской конструкцией.",
+            "id": "b100-jacket-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a somewhat old jacket"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в несколько старой куртке"
+            }
+          }
+        ]
+      },
+      "record_id": "fb9a7d2fa8f245b6965fe9f414eb44aa",
+      "review_commit": "9325a0155ee537912c38d036844c2e5cc7632725",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T23:01:50Z",
+      "reviewer_session_id": "chatops-reviewer-8b02f442e7614d37b60b5c7257f38ec1",
+      "sequence": 55,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "bcae00db0f8784ac1b445852d9a54e053785c7be07c1691fe1db8c8344821faa",
+      "state_revision": "3d044a45de9ded528989c60f4bb78b5b4a10a14fd68fc07b047d5a08251f7c06",
+      "supersedes_record_id": null,
+      "translation_sha256": "1be5d992f0d61f3285db235ada559a12a1587ad53dbfcb4a9c5d408b7e72e991",
+      "unit_id": "chapter-000039",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
