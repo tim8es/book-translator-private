@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "request_id": "e0b40a56fd1b4e36bc708e5401b9bd28",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "b7e51d485c0b57439e90f7edb6625d34e1701ac4d36165207e8d022a1935f067",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "addition",
+            "detail": "Блок 000027: к обвинению во лжи добавлено отдельное уничижительное обозначение, которого здесь в исходнике нет. Сохранить именно обвинение во лжи, его крик и интенсивность; не дублировать оскорбление из более ранней реплики.",
+            "id": "liar-added-insult",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "LIAR!!"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ЛЖИВАЯ ТВАРЬ!!"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 000025: акустическая характеристика шёпота заменена оценкой эмоционального состояния. Восстановить слышимое шипение, не добавляя отдельной оценки характера голоса.",
+            "id": "hissing-whisper",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a hissing whisper"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "злобного шёпота"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000028: неестественное сочетание лица как объекта, поглощённого яростью. Передать изменение выражения лица под действием ярости, сохранив интенсивность и точку зрения.",
+            "id": "anger-face-calque",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "his face completely lost to his anger"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "лицо его было целиком поглощено яростью"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000049: буквальная физиологическая калька образа утраты напряжения в теле нарушает естественность русского текста. Сохранить образ физической слабости от поцелуя без описания размягчения суставов.",
+            "id": "joint-melting-idiom",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "one of his joint-melting kisses"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "одним из тех своих поцелуев, от которых все суставы становятся мягкими"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000063: буквальный перевод устойчивого оборота о невозможности примириться с собственным поступком звучит неидиоматично. Восстановить смысл невыносимой вины, сохраняя условность.",
+            "id": "live-with-self",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I told you I would never be able to live with myself if I hurt you"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я же говорил тебе, что никогда не смогу жить с собой, если причиню тебе боль"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000091: неестественная конструкция с истеканием слёз на лицо. Сохранить метафору исчерпания слёз и её связь с кровотечением, но сделать русскую фразу грамматически и лексически естественной.",
+            "id": "tears-bleeding-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as every tear I possessed bled out onto my face"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "пока все слёзы, какие во мне были, истекали на моё лицо"
+            }
+          },
+          {
+            "category": "register",
+            "detail": "Блок 000092: разговорное обозначение слабости духа снижает интенсивность описанного распада самообладания, противореча непосредственному контексту паники. Передать дальнейшую потерю контроля без снисходительного оттенка.",
+            "id": "undone-register",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I became more undone"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я совсем раскисла"
+            }
+          },
+          {
+            "category": "modality",
+            "detail": "Блок 000100: категорическое требование гарантировать отсутствие повторения заменено предложением постараться. Восстановить обязательность распоряжения, не ослабляя её.",
+            "id": "ensure-not-try",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "make sure you are never responsible for letting me see her like this again"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "постарайся, чтобы я больше никогда по твоей вине не увидел её такой"
+            }
+          }
+        ]
+      },
+      "record_id": "142461c27aef4e5cbdc9ad2af95de38c",
+      "review_commit": "52b8598b15bf482eceeb03332b6f1b2da0ccb967",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T16:37:17Z",
+      "reviewer_session_id": "chatops-reviewer-b94b17a5031a4356bf94e048a6c1261e",
+      "sequence": 50,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "a7e96764d782fe5711f67a70f778a30f54b50864037e3514c34c474bf30c93b1",
+      "state_revision": "87e7b510ac51e375b4760dab948a385c215b81e16028974389bbdbb239ce61a1",
+      "supersedes_record_id": null,
+      "translation_sha256": "d3a8f60cee24a96122dc1a66d2a0ccdc8239ed00d45810ec3fee4a54075e14ae",
+      "unit_id": "chapter-000034",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}

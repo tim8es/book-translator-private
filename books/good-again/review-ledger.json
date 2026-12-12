@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 50,
+  "next_sequence": 51,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -7343,6 +7343,167 @@
             },
             "translation_anchor": {
               "quote": "Эффи понизила голос, снова став самой собой в том, как прошептала это",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "142461c27aef4e5cbdc9ad2af95de38c",
+      "sequence": 50,
+      "unit_id": "chapter-000034",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "a7e96764d782fe5711f67a70f778a30f54b50864037e3514c34c474bf30c93b1",
+      "translation_sha256": "d3a8f60cee24a96122dc1a66d2a0ccdc8239ed00d45810ec3fee4a54075e14ae",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-reviewer-b94b17a5031a4356bf94e048a6c1261e",
+      "reviewed_at": "2026-12-12T16:37:17Z",
+      "state_revision": "87e7b510ac51e375b4760dab948a385c215b81e16028974389bbdbb239ce61a1",
+      "review_commit": "52b8598b15bf482eceeb03332b6f1b2da0ccb967",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "liar-added-insult",
+            "category": "addition",
+            "severity": "major",
+            "detail": "Блок 000027: к обвинению во лжи добавлено отдельное уничижительное обозначение, которого здесь в исходнике нет. Сохранить именно обвинение во лжи, его крик и интенсивность; не дублировать оскорбление из более ранней реплики.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "LIAR!!",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "ЛЖИВАЯ ТВАРЬ!!",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "hissing-whisper",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 000025: акустическая характеристика шёпота заменена оценкой эмоционального состояния. Восстановить слышимое шипение, не добавляя отдельной оценки характера голоса.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "a hissing whisper",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "злобного шёпота",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "anger-face-calque",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000028: неестественное сочетание лица как объекта, поглощённого яростью. Передать изменение выражения лица под действием ярости, сохранив интенсивность и точку зрения.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "his face completely lost to his anger",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "лицо его было целиком поглощено яростью",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "joint-melting-idiom",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000049: буквальная физиологическая калька образа утраты напряжения в теле нарушает естественность русского текста. Сохранить образ физической слабости от поцелуя без описания размягчения суставов.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "one of his joint-melting kisses",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "одним из тех своих поцелуев, от которых все суставы становятся мягкими",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "live-with-self",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000063: буквальный перевод устойчивого оборота о невозможности примириться с собственным поступком звучит неидиоматично. Восстановить смысл невыносимой вины, сохраняя условность.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I told you I would never be able to live with myself if I hurt you",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я же говорил тебе, что никогда не смогу жить с собой, если причиню тебе боль",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "tears-bleeding-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000091: неестественная конструкция с истеканием слёз на лицо. Сохранить метафору исчерпания слёз и её связь с кровотечением, но сделать русскую фразу грамматически и лексически естественной.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "as every tear I possessed bled out onto my face",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "пока все слёзы, какие во мне были, истекали на моё лицо",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "undone-register",
+            "category": "register",
+            "severity": "minor",
+            "detail": "Блок 000092: разговорное обозначение слабости духа снижает интенсивность описанного распада самообладания, противореча непосредственному контексту паники. Передать дальнейшую потерю контроля без снисходительного оттенка.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I became more undone",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я совсем раскисла",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "ensure-not-try",
+            "category": "modality",
+            "severity": "major",
+            "detail": "Блок 000100: категорическое требование гарантировать отсутствие повторения заменено предложением постараться. Восстановить обязательность распоряжения, не ослабляя её.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "make sure you are never responsible for letting me see her like this again",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "постарайся, чтобы я больше никогда по твоей вине не увидел её такой",
               "occurrence": 0
             },
             "resolves": null
