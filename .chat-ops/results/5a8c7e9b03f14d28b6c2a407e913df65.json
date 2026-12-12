@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "request_id": "5a8c7e9b03f14d28b6c2a407e913df65",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "7fa2d181e5fc8fe431b395ffddc609adfde66c200acc1e276d979d514706224c",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Блок 000016: в конструкции с придаточным следствия отсутствует необходимая связка. Исправить грамматическое соединение частей, например «но ты так усердно изображаешь безжизненный комок, что все боятся при тебе лишний шаг сделать» либо «но из-за того, что ты изображаешь безжизненный комок, все боятся…». Сохранить насмешливый голос Хеймитча и причинную связь.",
+            "id": "eggshells-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "your imitation of a lifeless lump has everyone walking on eggshells"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ты изображаешь безжизненный комок, что все боятся при тебе лишний шаг сделать"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000027: «потянулась поперёк тела» — буквальная калька, которая неясно описывает движение героини. В исходнике она переносит одну руку через туловище к другой руке, которую Пит гладит, и берёт его руку. Передать это естественной русской конструкцией с явным движением руки, не меняя последовательность касаний.",
+            "id": "hand-movement",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "crossed my hand over to the arm he was stroking"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "потянулась поперёк тела к той руке, которую он гладил"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000031: «вытереть их из-под моих глаз» — неидиоматичное управление, калькирующее английскую конструкцию; слёзы стирают с кожи под глазами, а не вытирают из-под глаз. Передать естественно, сохранив большой палец и место касания, например «Он поднял руку и большим пальцем стёр слёзы у меня под глазами».",
+            "id": "wipe-tears",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He brought a thumb up to wipe them from under my eyes."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он поднял большой палец, чтобы вытереть их из-под моих глаз."
+            }
+          }
+        ]
+      },
+      "record_id": "6f9f1cd979dc4a33a5e37a3b22cd2902",
+      "review_commit": "66c30fd5d50691a81e9335020a8b0c2247d56992",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T01:09:09Z",
+      "reviewer_session_id": "chatops-good-again-dawn-reviewer-b36d4f8a20e74c179e6a5d2f019bc843",
+      "sequence": 7,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "83ffc5950bea5af7684dacdbedb7f15c0ade4efaa35645402a8abc27fedbc326",
+      "state_revision": "a4fd3af748dbf46cd4d5f1ade36fef2296f0be863dde3eb3b82bb82453b21a2c",
+      "supersedes_record_id": null,
+      "translation_sha256": "ce903b0af83595b08fa1141cffab2b75b58ba1292c52b57234f43c5312f19ff8",
+      "unit_id": "chapter-000004",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}

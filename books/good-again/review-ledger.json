@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 7,
+  "next_sequence": 8,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -649,6 +649,87 @@
             },
             "translation_anchor": {
               "quote": "опустила глаза к своему питью",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "6f9f1cd979dc4a33a5e37a3b22cd2902",
+      "sequence": 7,
+      "unit_id": "chapter-000004",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "83ffc5950bea5af7684dacdbedb7f15c0ade4efaa35645402a8abc27fedbc326",
+      "translation_sha256": "ce903b0af83595b08fa1141cffab2b75b58ba1292c52b57234f43c5312f19ff8",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-dawn-reviewer-b36d4f8a20e74c179e6a5d2f019bc843",
+      "reviewed_at": "2026-12-12T01:09:09Z",
+      "state_revision": "a4fd3af748dbf46cd4d5f1ade36fef2296f0be863dde3eb3b82bb82453b21a2c",
+      "review_commit": "66c30fd5d50691a81e9335020a8b0c2247d56992",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "eggshells-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000016: в конструкции с придаточным следствия отсутствует необходимая связка. Исправить грамматическое соединение частей, например «но ты так усердно изображаешь безжизненный комок, что все боятся при тебе лишний шаг сделать» либо «но из-за того, что ты изображаешь безжизненный комок, все боятся…». Сохранить насмешливый голос Хеймитча и причинную связь.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "your imitation of a lifeless lump has everyone walking on eggshells",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "ты изображаешь безжизненный комок, что все боятся при тебе лишний шаг сделать",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "hand-movement",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000027: «потянулась поперёк тела» — буквальная калька, которая неясно описывает движение героини. В исходнике она переносит одну руку через туловище к другой руке, которую Пит гладит, и берёт его руку. Передать это естественной русской конструкцией с явным движением руки, не меняя последовательность касаний.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "crossed my hand over to the arm he was stroking",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "потянулась поперёк тела к той руке, которую он гладил",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "wipe-tears",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000031: «вытереть их из-под моих глаз» — неидиоматичное управление, калькирующее английскую конструкцию; слёзы стирают с кожи под глазами, а не вытирают из-под глаз. Передать естественно, сохранив большой палец и место касания, например «Он поднял руку и большим пальцем стёр слёзы у меня под глазами».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "He brought a thumb up to wipe them from under my eyes.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он поднял большой палец, чтобы вытереть их из-под моих глаз.",
               "occurrence": 0
             },
             "resolves": null
