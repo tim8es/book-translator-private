@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 27,
+  "next_sequence": 28,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -3763,6 +3763,229 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "2e530238ab4a416ab5ca5265804d0ba3",
+      "sequence": 27,
+      "unit_id": "chapter-000011",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "7c150751947d9d36cd1770260f2bc637269b1d65b22e434e844a28f76a7f4b2f",
+      "translation_sha256": "df835d2953c9ca8c3cae5e8455504cf5503b2f99990002ed8fb8506b1ac253b0",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-confrontation-rereviewer2-20261212-a2e904c8f71b43d6a59e0c3218b76f4d",
+      "reviewed_at": "2026-12-12T08:33:25Z",
+      "state_revision": "7704a9795177db0bc5380b7bdcb9ddaa892ae4bbf28ac265f6658b90a21a4269",
+      "review_commit": "968aee959b1705d973765d1432ef44f78376eab8",
+      "correction_round": 2,
+      "supersedes_record_id": "5cceb09f78c34a43a0b15da14d1a428c",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "re-b009-accusing-gaze",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калькированная конструкция заменена естественной метафорой удерживающего взгляда; обвинение и отсутствие иной реакции сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "just eyes that held mine in accusation",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "лишь её обвиняющий взгляд не отпускал меня",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "5cceb09f78c34a43a0b15da14d1a428c",
+              "finding_id": "b009-accusing-gaze"
+            }
+          },
+          {
+            "id": "re-b041-chair",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено управление; факт падения, последовательность событий и ирония реплики сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "fell out of a chair",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "выпала из кресла",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "5cceb09f78c34a43a0b15da14d1a428c",
+              "finding_id": "b041-chair"
+            }
+          },
+          {
+            "id": "re-b046-content-loss",
+            "category": "omission",
+            "severity": "major",
+            "detail": "Повторная сверка подтверждает частичное восстановление исходной информации, но часть описательного материала всё ещё обобщена или отсутствует. Полнота не подтверждена. Зафиксировать ограничение обработки и передать координатору для решения о допустимом дальнейшем ходе работы; не считать этот блок полным переводом. Чувствительные подробности не воспроизводятся.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Remembering when he kissed me in the kitchen",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Вспомнив, как он поцеловал меня на кухне",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "5cceb09f78c34a43a0b15da14d1a428c",
+              "finding_id": "b046-content-loss"
+            }
+          },
+          {
+            "id": "re-b047-content-loss",
+            "category": "omission",
+            "severity": "major",
+            "detail": "В новой версии больше исходной информации, однако часть самостоятельных описательных компонентов остаётся сокращённой. Полнота не подтверждена. Передать координатору для явного учёта ограничения обработки; отчёт не содержит требования воспроизводить чувствительный материал.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "The sounds that I made embarrassed me but I was beyond caring.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Звуки, которые я издавала, смущали меня, но мне уже было всё равно.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "5cceb09f78c34a43a0b15da14d1a428c",
+              "finding_id": "b047-content-loss"
+            }
+          },
+          {
+            "id": "re-b048-content-loss",
+            "category": "omission",
+            "severity": "major",
+            "detail": "Образ солнца восстановлен, но обобщение ряда исходных компонентов остаётся. Нельзя закрыть замечание о полноте только по восстановленной метафоре. Передать координатору вопрос об ограничениях обработки без воспроизведения чувствительных деталей.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I was suddenly curious",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Солнце тем временем словно переместилось внутрь меня",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "5cceb09f78c34a43a0b15da14d1a428c",
+              "finding_id": "b048-content-loss"
+            }
+          },
+          {
+            "id": "re-b049-content-loss",
+            "category": "omission",
+            "severity": "major",
+            "detail": "Отдельные предложения и образы восстановлены, но блок по-прежнему представляет собой сокращённую передачу исходника. Полнота не подтверждена. Передать координатору для явного учёта ограничения обработки; не требовать воспроизведения чувствительных подробностей.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I could lose myself this way",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я могла бы так потерять себя",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "5cceb09f78c34a43a0b15da14d1a428c",
+              "finding_id": "b049-content-loss"
+            }
+          },
+          {
+            "id": "re-b051-calqued-desire",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Тяжеловесная каузативная конструкция устранена, эмоциональная интенсивность и импульсивный характер реакции сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "infuriated me and made me want to slap him",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "приводили меня в ярость — так и хотелось дать ему пощёчину",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "5cceb09f78c34a43a0b15da14d1a428c",
+              "finding_id": "b051-calqued-desire"
+            }
+          },
+          {
+            "id": "re-b059-power-dynamic",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Прежняя замена характеристики контроля нейтральной близостью устранена. Смысловая связь и условность исходного высказывания сохранены. Чувствительные детали не обсуждаются в отчёте.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "If I had not been so angry",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Не будь я в такой ярости, меня взволновало бы то, что он полностью взял верх надо мной.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "5cceb09f78c34a43a0b15da14d1a428c",
+              "finding_id": "b059-power-dynamic"
+            }
+          },
+          {
+            "id": "re-b063-crutch-register",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Избыточная цепочка наречий устранена; сохранены страх случайного выбора и противопоставление желания и потребности.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the one you just happened to end up with",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "тем, с кем ты оказалась лишь по воле случая",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "5cceb09f78c34a43a0b15da14d1a428c",
+              "finding_id": "b063-crutch-register"
+            }
+          },
+          {
+            "id": "re-b068-rest-mind",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неидиоматичная калька устранена, невозможность внутреннего успокоения передана естественно.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "did not know where to rest my mind",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "не знала, как обрести душевный покой",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "5cceb09f78c34a43a0b15da14d1a428c",
+              "finding_id": "b068-rest-mind"
+            }
           }
         ]
       },
