@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "request_id": "f19a2c7e0b634d85a4e69c138f725db0",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "f47d773331ab16cda924af41a7fbe6e7114dffefebdb7c9e8a2b0fd2f4f8eac2",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Блок 24: калька прилагательного sensible при описании обуви. «Разумные туфли» звучит неестественно; имеется в виду практичная, пригодная для ходьбы обувь в противопоставлении прежним неудобным высоким каблукам.",
+            "id": "b024-sensible-shoes",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "she wore sensible, albeit pointy-toed, gold-toned pumps"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "она надела разумные, пусть и остроносые, туфли-лодочки золотистого оттенка"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 59: вставка о понимании рассказчицы в конструкции с повтором местоимения создаёт неестественный синтаксис. Сохранить её неуверенность при распознавании основного аромата, выразив её идиоматично.",
+            "id": "b059-scent-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I smelled what I understood was the signature flavor of vanilla and wood"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "я уловила, как я поняла, характерный аромат ванили и дерева"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 64: рассогласованы число обращения и сказуемого. Эффи обращается непосредственно к Питу, который распаковывает подарки; ласковое обращение в единственном числе должно согласовываться с формой реплики.",
+            "id": "b064-address-agreement",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "You're not done yet, silly."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Вы ещё не всё открыли, глупенький."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 68: буквальная калька английской конструкции с двойной неопределённостью звучит тяжеловесно и заслоняет тёплую мысль Эффи: никакой подарок для них двоих не будет чрезмерным. Передать эту щедрость естественной русской репликой, сохранив эмоциональное ударение.",
+            "id": "b068-generosity-idiom",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Nothing will ever be too much for the both of you."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Для вас двоих никогда ничего не будет слишком много"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 81: неидиоматичное управление «вкус на цвета». Сохранить иронический вопрос о хорошем вкусе обеих женщин в выборе цветов и естественную разговорную интонацию.",
+            "id": "b081-color-taste",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "we both have really good taste in colors?"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "у нас обеих очень хороший вкус на цвета?"
+            }
+          }
+        ]
+      },
+      "record_id": "d6dc76d06177450ea745b238d597dd6f",
+      "review_commit": "c66ad5969839c355a432bc967805d19d43d594a1",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T14:13:01Z",
+      "reviewer_session_id": "chatops-good-again-ch22-reviewer-20261212-b62e91d4c7304fa8a5d216e90c38b741",
+      "sequence": 42,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "38c9992e756f809dddebde0b393e5227007575f259c36aa6f30bb39260370afa",
+      "state_revision": "0ae7762ae4b70c107969a2a049a0d05d31c81258c2292999fe92de849fbdc50c",
+      "supersedes_record_id": null,
+      "translation_sha256": "8434f43b8120ddfacbe29acb74f969e0d5667f2958d23a072fa9166ce950d1a5",
+      "unit_id": "chapter-000023",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
