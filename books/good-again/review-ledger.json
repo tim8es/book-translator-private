@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 53,
+  "next_sequence": 54,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -7763,6 +7763,249 @@
               "record_id": "142461c27aef4e5cbdc9ad2af95de38c",
               "finding_id": "ensure-not-try"
             }
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "fca2ef9a92324279ae6822aec4254f9c",
+      "sequence": 53,
+      "unit_id": "chapter-000031",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "05dde77c12ae97b36fb7e940abf07230ff95a45e147d35d5ea4f0ceb7dfe2075",
+      "translation_sha256": "4e2d5532e08a5d78ec83f75a29ebe72815db424ac59e27a6ad2b04c671f1fe85",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-reviewer-936aaa4b8df34b13b255a85cbf9ce1b2",
+      "reviewed_at": "2026-12-12T22:29:06Z",
+      "state_revision": "a085a44f88fa845e018993a9f35bd216b0e8d01f926a02c4dcb02d2774b9c29c",
+      "review_commit": "77669921b33e97bcb384d9bdc4054893786e66fc",
+      "correction_round": 2,
+      "supersedes_record_id": "761175b8d03048f292f3ff584aa47807",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-b011-daydream",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Устранена противоречивая калька; дневная погружённость в грёзы отделена от ночных видений.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "walking through life some days in a daydream",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "порой целыми днями жил словно в грёзах",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761175b8d03048f292f3ff584aa47807",
+              "finding_id": "b011-daydream"
+            }
+          },
+          {
+            "id": "recheck-b023-longing",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Сохранены скрытое влечение и сдержанность, без добавления тоскливого настроения.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the discrete glance of longing she gave the Mayor",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "украдкой брошенного на мэра взгляда, выдававшего её влечение",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761175b8d03048f292f3ff584aa47807",
+              "finding_id": "b023-longing"
+            }
+          },
+          {
+            "id": "recheck-b046-contentment",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлен эмоциональный покой после дезориентации.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a deep feeling of contentment",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "глубокому душевному покою",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761175b8d03048f292f3ff584aa47807",
+              "finding_id": "b046-contentment"
+            }
+          },
+          {
+            "id": "recheck-b086-practice",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Передана сознательная продолжительность практики до появления внутреннего смысла.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "We go through the motions, as it were, until the acts we perform have meaning.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мы, так сказать, продолжаем делать то, что нужно, пока наши действия не обретут смысл.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761175b8d03048f292f3ff584aa47807",
+              "finding_id": "b086-practice"
+            }
+          },
+          {
+            "id": "recheck-b100-memory-book",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Восстановлено ранее установленное название предмета.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "You both converted that into a Memory Book",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Вы оба превратили его в Книгу воспоминаний",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761175b8d03048f292f3ff584aa47807",
+              "finding_id": "b100-memory-book"
+            }
+          },
+          {
+            "id": "recheck-b113-amusement",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сохранена неопределённость наблюдения, следующая мысль рассказчика не превращена в установленный факт.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He seemed to struggle with something.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Казалось, он пытался сдержаться.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761175b8d03048f292f3ff584aa47807",
+              "finding_id": "b113-amusement"
+            }
+          },
+          {
+            "id": "b011-afternoon",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 11: полдень как момент времени ошибочно представлен как продолжительный отрезок, проведённый за занятием. Передать охоту во второй половине дня и последующее восприятие запаха естественной конструкцией.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the smell of Katniss after an afternoon of hunting",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "запах Китнисс после полудня, проведённого на охоте",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b024-question-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 24: нарушен порядок частиц и членов косвенного вопроса, из-за чего фраза о проверке чистоты оборудования грамматически неправильна. Восстановить естественное придаточное с «ли».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "to check that it had been cleaned properly",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "чтобы проверить, как следует ли её вымыли",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b039-jelly-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 39: конструкция «оставив мне суставы» не передаёт естественно физическое состояние после приступа, словно речь идёт о передаче предметов. Сохранить образ желеобразной слабости и пульсации вен, перестроив синтаксис.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I was left with joints the consistency of jelly, my veins in my head pulsating powerfully",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "оставив мне суставы, словно из желе, и сильно пульсирующие в голове вены",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b086-believing-register",
+            "category": "register",
+            "severity": "minor",
+            "detail": "Блок 86: книжно-архаическое «веруя» создаёт религиозную окраску, которой нет в объяснении врача о негативных представлениях о себе. Передать веру в негативные истории нейтральным профессионально-разговорным регистром.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "By believing these negative narratives about ourselves",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Веруя в эти отрицательные истории о самих себе",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b090-community-home",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Блок 90: буквальное название учреждения не согласуется с ранее установленным обозначением детского дома и с непосредственным контекстом о сиротах. Сохранить идентичность учреждения, которое героиня посещала до приступа.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "There is the local Community Home",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "У нас есть Общинный дом",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b094-home-reference",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Блок 94: сокращённая ссылка на то же учреждение передана неоднозначным «Дом», не согласованным с обозначением приюта в реплике врача и с предыдущим контекстом. Использовать естественное сокращённое обозначение того же детского дома.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "when you actually brought the meat to the Home",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "когда действительно принесла мясо в Дом",
+              "occurrence": 0
+            },
+            "resolves": null
           }
         ]
       },
