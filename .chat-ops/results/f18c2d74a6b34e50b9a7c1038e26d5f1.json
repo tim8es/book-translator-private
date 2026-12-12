@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "request_id": "f18c2d74a6b34e50b9a7c1038e26d5f1",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "681562a9ab39dd27fd1bfcecb52bbca314efcfe8235f3659330972aaedb6ffb1",
+    "record": {
+      "correction_round": 1,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "modality",
+            "detail": "Предыдущее замечание устранено: условие положительного впечатления читателя явно восстановлено и относится к приглашению оставить комментарий. Цель обращения — сообщить автору о впечатлении — сохранена. Полностью повторно сверены заголовок и единственный абзац: все смысловые элементы, вежливое дружелюбное обращение, восклицательная интонация, оба блочных маркера и границы inline-ссылки сохранены; новых дефектов не обнаружено. Изменение синтаксического порядка естественно для русского языка.",
+            "id": "afterword-modality-1-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "afterword-modality-1",
+              "record_id": "ca846eb4ebb44e66a965e6b7df666746"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "if you enjoyed their work!"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Если вам понравилась эта работа, пожалуйста,"
+            }
+          }
+        ]
+      },
+      "record_id": "3c952c2bf1524329856ab21872ed593d",
+      "review_commit": "d2ac9cff68da8aba9b25d6fa215fd852a8419a1d",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T23:38:52Z",
+      "reviewer_session_id": "chatops-reviewer-good-again-afterword-rereview-e6a19c4f",
+      "sequence": 59,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "7da06158c68bcfc116af8e69b0857982d4f6f95426bba1b25bd260936534b30f",
+      "state_revision": "30100e55abd157f6bca49e1ef50ec470924ef36dff847e6f9e177130cec9c716",
+      "supersedes_record_id": "ca846eb4ebb44e66a965e6b7df666746",
+      "translation_sha256": "510b6cb450e3c6186ef036bbbd94476b2535016c6671309b2b1ca5619447d2e9",
+      "unit_id": "chapter-000050",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
