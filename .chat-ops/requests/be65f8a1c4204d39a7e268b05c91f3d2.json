@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "request_id": "be65f8a1c4204d39a7e268b05c91f3d2",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 5,
+  "session_id": "chatops-good-again-things-grow-reviewer-d7f4e1a93c2b4685a9e70d6b813fc524",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "sleep-time",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Блок 000009: Неидиоматичная конструкция времени «со времён до» затрудняет чтение. Передать, что проблемы со сном начались ещё до Игр и продолжаются сейчас, например «Я ещё до Игр начал плохо спать». Не смещать начало проблемы на время самих Игр.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "I haven’t slept well since before the Games.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Я плохо сплю ещё со времён до Игр.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "prim-lost-life",
+        "category": "modality",
+        "severity": "minor",
+        "detail": "Блок 000025: В контексте горя исходная модальность выражает несправедливость лишения Прим будущей жизни, а не то, что она должна была выполнить некую обязанность. «Ей следовало» в русском звучит как рекомендация или долг. Передать несбывшуюся возможность жить, например «Она должна была жить», сохраняя контрфактическое продолжение о её будущем.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "She should have had her life.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Ей следовало прожить свою жизнь.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "underweight-state",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Блок 000030: Раздельное написание «не добирала» и сочетание «немного не добирала в весе» неудачно передают состояние недостаточного веса. Исходник сообщает о текущем состоянии, а не об активном наборе веса. Например «я всё ещё весила чуть меньше нормы». Сохранить причинную связь со свободной посадкой платья.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "I was still slightly underweight.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "я всё ещё немного не добирала в весе.",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "8a46366e8585ff8463bc1cf6d8b8c6a515ba1f0839a4a96cf90920dad842dd82",
+  "translation_sha256": "3b82d5a6a68ac9872845c6d7ce93abbc6bda05d9f727c272ee9ae79714198ebe",
+  "claim_sha256": "f8c5bade1599ffdf3142d644e3885bcd7bf81acb25f8f7a603b2866cd9366ac6"
+}
