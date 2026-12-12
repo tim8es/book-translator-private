@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "request_id": "d5a9c1e7b2404f83a6d9c710e258b34f",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "a16c106f4a37ada61924953d99ec6fe7369b4cbcae709318c11de90e9abf456e",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Управление исправлено: дательный падеж соответствует глаголу. Восстановленный смысл идиомы сохранён.",
+            "id": "r3-b110-dative-regression",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b110-dative-regression",
+              "record_id": "a0b2a14a2e114a9fb199b0965a206452"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Effie was used to expecting to be served hand and foot."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Эффи привыкла ждать, что ей будут во всём прислуживать."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Калька устранена. Высокие запросы и ироническая оценка рассказчика переданы, перечисление деталей внешности сохранено.",
+            "id": "r3-b084-high-maintenance",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b084-high-maintenance",
+              "record_id": "a0b2a14a2e114a9fb199b0965a206452"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "She still screamed high maintenance"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "По ней всё ещё за версту было видно, что это дамочка с высокими запросами"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Случайный повтор устранён; различие между оценкой собеседницы и пониманием характера её слов сохранено.",
+            "id": "r3-b120-verb-repetition",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b120-verb-repetition",
+              "record_id": "a0b2a14a2e114a9fb199b0965a206452"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I just eyed her, trying to size her up."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я только разглядывал Эффи, пытаясь разобраться, что она за человек. Что-то в том, как она говорила, дало мне понять"
+            }
+          }
+        ]
+      },
+      "record_id": "39322083f3a14bd898f1b908db7e0e2c",
+      "review_commit": "3782b25d70fcabc74b3b2f608d3341cd64def4c4",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T13:48:39Z",
+      "reviewer_session_id": "chatops-good-again-ch19-rereviewer-r3-20261212-f72c09a4b3e14d689c107e25a6b98f43",
+      "sequence": 41,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "022f322bc9fec6edb845b0d2c027fff5976d1eb19319dc7948581d1c2df54a05",
+      "state_revision": "7d811efd7275cab766271cfc829ec58c4de3e63eeae5ac5e0110eb4d23229554",
+      "supersedes_record_id": "a0b2a14a2e114a9fb199b0965a206452",
+      "translation_sha256": "f03b517174d5692ec84c810987c25195dd75a4f3334125469f2656ed4da6ba01",
+      "unit_id": "chapter-000020",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}

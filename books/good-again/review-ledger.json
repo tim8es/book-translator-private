@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 41,
+  "next_sequence": 42,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -5989,6 +5989,96 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "39322083f3a14bd898f1b908db7e0e2c",
+      "sequence": 41,
+      "unit_id": "chapter-000020",
+      "outcome": "PASS",
+      "source_sha256": "022f322bc9fec6edb845b0d2c027fff5976d1eb19319dc7948581d1c2df54a05",
+      "translation_sha256": "f03b517174d5692ec84c810987c25195dd75a4f3334125469f2656ed4da6ba01",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-ch19-rereviewer-r3-20261212-f72c09a4b3e14d689c107e25a6b98f43",
+      "reviewed_at": "2026-12-12T13:48:39Z",
+      "state_revision": "7d811efd7275cab766271cfc829ec58c4de3e63eeae5ac5e0110eb4d23229554",
+      "review_commit": "3782b25d70fcabc74b3b2f608d3341cd64def4c4",
+      "correction_round": 2,
+      "supersedes_record_id": "a0b2a14a2e114a9fb199b0965a206452",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "r3-b110-dative-regression",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Управление исправлено: дательный падеж соответствует глаголу. Восстановленный смысл идиомы сохранён.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Effie was used to expecting to be served hand and foot.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Эффи привыкла ждать, что ей будут во всём прислуживать.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a0b2a14a2e114a9fb199b0965a206452",
+              "finding_id": "b110-dative-regression"
+            }
+          },
+          {
+            "id": "r3-b084-high-maintenance",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Калька устранена. Высокие запросы и ироническая оценка рассказчика переданы, перечисление деталей внешности сохранено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "She still screamed high maintenance",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "По ней всё ещё за версту было видно, что это дамочка с высокими запросами",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a0b2a14a2e114a9fb199b0965a206452",
+              "finding_id": "b084-high-maintenance"
+            }
+          },
+          {
+            "id": "r3-b120-verb-repetition",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Случайный повтор устранён; различие между оценкой собеседницы и пониманием характера её слов сохранено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I just eyed her, trying to size her up.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я только разглядывал Эффи, пытаясь разобраться, что она за человек. Что-то в том, как она говорила, дало мне понять",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a0b2a14a2e114a9fb199b0965a206452",
+              "finding_id": "b120-verb-repetition"
+            }
           }
         ]
       },
