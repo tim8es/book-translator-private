@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "request_id": "c716df238b034aeba94165f07c298d5e",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "474c7ddc9bac526c3256769421269769c291911e538d608088098ee28bf616a9",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Исправлено: сохранено начало бессонницы до Игр, дальнейшая реплика и текущий контекст сохраняют её продолжительность.",
+            "id": "recheck-sleep-time",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "sleep-time",
+              "record_id": "8c6a0871cf3f494e841bca20d436bd85"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I haven’t slept well since before the Games."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я ещё до Игр начал плохо спать."
+            }
+          },
+          {
+            "category": "modality",
+            "detail": "Исправлено: сохранена контрфактическая модальность утраченной жизни, подтверждённая следующими фразами о несостоявшемся будущем.",
+            "id": "recheck-prim-lost-life",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "prim-lost-life",
+              "record_id": "8c6a0871cf3f494e841bca20d436bd85"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "She should have had her life."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Она должна была жить."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Исправлено: естественно передано состояние недостаточного веса и сохранена причинная связь с посадкой платья.",
+            "id": "recheck-underweight-state",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "underweight-state",
+              "record_id": "8c6a0871cf3f494e841bca20d436bd85"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I was still slightly underweight."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "я всё ещё весила чуть меньше нормы."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 3: столкновение «никуда» и «отсюда» в одной конструкции создаёт непреднамеренную шероховатость. Оставить естественную фразу об отсутствии желания спешить покидать это место.",
+            "id": "departure-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I had no urgency leave this spot."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я никуда не спешила отсюда уходить."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 14: порядок слов и совпадающие падежные формы обоих существительных делают субъект действия неразличимым, причём наиболее естественное чтение меняет местами причину и объект: ночи будто разрывают ужасы. Ясно передать, что собственные ужасы Пита разрывают его ночи, сохранив метафору и противопоставление его заботы о героине.",
+            "id": "night-terrors-agent",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "his own nights were surely ripped apart by his own terrors"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "его собственные ночи наверняка разрывали на части его собственные ужасы"
+            }
+          },
+          {
+            "category": "referent",
+            "detail": "Блок 38: «у каждого» после упоминания людей, штатов и стран может обозначать отдельного человека; в исходнике речь о собственных кулинарных традициях каждой территориальной общности. Уточнить грамматическую связь, сохраняя увлечённую разговорную интонацию.",
+            "id": "cuisine-referent",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "They were divided into states and countries and they each had their own type of cooking"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Они были разделены на штаты и страны, и у каждого был свой способ готовить"
+            }
+          }
+        ]
+      },
+      "record_id": "3ec81b6b3cca4563ba8abcb3b0bfaa5c",
+      "review_commit": "f7873634062b31b5c0f690422285211731ec6219",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T05:20:07Z",
+      "reviewer_session_id": "chatops-good-again-things-grow-rereview-20261212-c82d5a6f3b9147e0a19d64f8c2b507e3",
+      "sequence": 12,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "8a46366e8585ff8463bc1cf6d8b8c6a515ba1f0839a4a96cf90920dad842dd82",
+      "state_revision": "e94cf4dc885f88f3e99db3926ccf818bc7cbed0d6d2fd9bd3cf5bca00d9549fa",
+      "supersedes_record_id": "8c6a0871cf3f494e841bca20d436bd85",
+      "translation_sha256": "0cb79b02b1d3732b675ec2c69c6cbdffccad0771bc0447bcb07c742eaf36607e",
+      "unit_id": "chapter-000005",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
