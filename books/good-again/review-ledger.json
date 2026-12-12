@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 39,
+  "next_sequence": 40,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -5685,6 +5685,58 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "9e9c0a56691d4e2b863068b08fd29f3a",
+      "sequence": 39,
+      "unit_id": "chapter-000017",
+      "outcome": "PASS",
+      "source_sha256": "8a399d6531627dc67af21beeed9ed5b0fdae96b692de9d6189b3bee5c7a5a215",
+      "translation_sha256": "7e96b0bb6c45644ebdd7d16d6fa598b7d337d4e4a6d0a2881a884d02290e5c40",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-gravity-r3-20261212-e78c1b03a4d649259b6f8072c135de4a",
+      "reviewed_at": "2026-12-12T13:31:16Z",
+      "state_revision": "c07615ae22081675944c35875f394f8fed79d06500203c162671f1241c7c7bd7",
+      "review_commit": "6ffad5b0dbd02423715cdd1376f25daf62814e51",
+      "correction_round": 2,
+      "supersedes_record_id": "a40c1286e60e4748b7b973a4fd755009",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "r3-b153-agreement",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено: две предикативные части грамматически разграничены, во второй восстановлен явный субъект. Сохранены возвращение привычной ворчливой манеры и негромкая реплика; прежняя калька не возвращена. Соседние реплики и переход от уязвимости к привычной язвительности сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He recovered his inner curmudgeon and muttered.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "К нему вернулась привычная ворчливость, и он пробормотал:",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a40c1286e60e4748b7b973a4fd755009",
+              "finding_id": "b153-subject-agreement"
+            }
           }
         ]
       },

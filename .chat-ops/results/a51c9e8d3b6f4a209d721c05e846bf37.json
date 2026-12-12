@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "request_id": "a51c9e8d3b6f4a209d721c05e846bf37",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "1312ed9a88230dd1028f3cd9daff61d47234de85c5934b89344f93ae1725231c",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Исправлено: две предикативные части грамматически разграничены, во второй восстановлен явный субъект. Сохранены возвращение привычной ворчливой манеры и негромкая реплика; прежняя калька не возвращена. Соседние реплики и переход от уязвимости к привычной язвительности сохранены.",
+            "id": "r3-b153-agreement",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b153-subject-agreement",
+              "record_id": "a40c1286e60e4748b7b973a4fd755009"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He recovered his inner curmudgeon and muttered."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "К нему вернулась привычная ворчливость, и он пробормотал:"
+            }
+          }
+        ]
+      },
+      "record_id": "9e9c0a56691d4e2b863068b08fd29f3a",
+      "review_commit": "6ffad5b0dbd02423715cdd1376f25daf62814e51",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T13:31:16Z",
+      "reviewer_session_id": "chatops-good-again-gravity-r3-20261212-e78c1b03a4d649259b6f8072c135de4a",
+      "sequence": 39,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "8a399d6531627dc67af21beeed9ed5b0fdae96b692de9d6189b3bee5c7a5a215",
+      "state_revision": "c07615ae22081675944c35875f394f8fed79d06500203c162671f1241c7c7bd7",
+      "supersedes_record_id": "a40c1286e60e4748b7b973a4fd755009",
+      "translation_sha256": "7e96b0bb6c45644ebdd7d16d6fa598b7d337d4e4a6d0a2881a884d02290e5c40",
+      "unit_id": "chapter-000017",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
