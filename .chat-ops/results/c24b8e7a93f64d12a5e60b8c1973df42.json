@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "request_id": "c24b8e7a93f64d12a5e60b8c1973df42",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "ee7046498ae0a5dc658c5688e966cbc817e5811278c2b49b9da5efb385d3c778",
+    "record": {
+      "correction_round": 1,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Блок 000016: восстановлена грамматически полноценная конструкция следствия, причинная связь и насмешливый голос Хеймитча сохранены.",
+            "id": "re-eggshells-syntax",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "eggshells-syntax",
+              "record_id": "6f9f1cd979dc4a33a5e37a3b22cd2902"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "your imitation of a lifeless lump has everyone walking on eggshells"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ты так усердно изображаешь безжизненный комок, что все боятся при тебе лишний шаг сделать"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000027: устранена буквальная калька; явно указано движение свободной руки к другой руке и сохранена последовательность касаний без изменения смысла.",
+            "id": "re-hand-movement",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "hand-movement",
+              "record_id": "6f9f1cd979dc4a33a5e37a3b22cd2902"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "crossed my hand over to the arm he was stroking"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "протянула свободную руку к той, которую он гладил"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000031: исправлено управление, сохранены большой палец, место касания и нежный жест. Повторно сопоставлены все 42 блока исходника и перевода, включая авторские примечания и ссылку. Изменены только блоки 000016, 000027, 000031; 44 защищённых маркера, три смысловых курсива и разделитель сохранены. Действующие глоссарий и стиль сверены, новых конкретных дефектов и регрессий не выявлено.",
+            "id": "re-wipe-tears",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "wipe-tears",
+              "record_id": "6f9f1cd979dc4a33a5e37a3b22cd2902"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He brought a thumb up to wipe them from under my eyes."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он поднял руку и большим пальцем стёр слёзы у меня под глазами."
+            }
+          }
+        ]
+      },
+      "record_id": "5f38cfdda8a34557b193265e37600cf6",
+      "review_commit": "83423d6eb2ba5d2fb6a56d8e69d5cbd48e1c4f7b",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T01:20:32Z",
+      "reviewer_session_id": "chatops-good-again-dawn-rereview-a7643e219cd84b7f9a2c50e6d3184fb0",
+      "sequence": 9,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "83ffc5950bea5af7684dacdbedb7f15c0ade4efaa35645402a8abc27fedbc326",
+      "state_revision": "729800232964246ea982c59c19701329d27617e351fd993cb79210579a06fb61",
+      "supersedes_record_id": "6f9f1cd979dc4a33a5e37a3b22cd2902",
+      "translation_sha256": "85ef90d9cfa62a7fe9fa677ab16e85a00d156f939704d340824abc96cf731702",
+      "unit_id": "chapter-000004",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
