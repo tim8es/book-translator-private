@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 13,
+  "next_sequence": 14,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -1271,6 +1271,210 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "7cfe802ab9214b339f03434828bbc4ca",
+      "sequence": 13,
+      "unit_id": "chapter-000006",
+      "outcome": "PASS",
+      "source_sha256": "bbf9438f4a51eb611e915bd19b73c10b95f38747eebcbb6be6cb7cd65692bf98",
+      "translation_sha256": "7d6d560be28bdbda0a911a345bcd5eb6bbd0f11edc74820b42239370e6c80f02",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-flashback-rereview-20261212-a761f0d59b3248eca6521d3f807cbe49",
+      "reviewed_at": "2026-12-12T05:28:30Z",
+      "state_revision": "386e05e3271c7b7c08b23fa917146b89c9b0b5675a95281adedece5eac3fbbf7",
+      "review_commit": "8a14c57db2aa2e6e60c816778996e781a4d2b5a7",
+      "correction_round": 1,
+      "supersedes_record_id": "a2dc091aa0594e2b881f9f8d1252833c",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-nightmare-collocation",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено: естественная конструкция передаёт дневное отвлечение и частичное ослабление ночных кошмаров; сохранена последующая причинная связь с заботой о Пите.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The distractions of daytime alleviated my nightmares somewhat",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Дневные занятия отвлекали меня, и по ночам кошмары мучили меня чуть меньше",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a2dc091aa0594e2b881f9f8d1252833c",
+              "finding_id": "nightmare-collocation"
+            }
+          },
+          {
+            "id": "recheck-aggression-intensity",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Исправлено: восстановлено усиление агрессивности второй попытки приблизиться к Питу и сохранён контекст столкновения с Хеймитчем.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "this time more aggressively",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "на этот раз агрессивнее",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a2dc091aa0594e2b881f9f8d1252833c",
+              "finding_id": "aggression-intensity"
+            }
+          },
+          {
+            "id": "recheck-reality-mantra",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Исправлено: все три употребления передают нереальность воспринимаемого в приступе, а не ложность высказывания. Сохранены повтор, ритм успокаивающей речи и смысл.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I don’t know what you are seeing but it’s not real.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Это нереально. Это нереально. Не знаю, что ты видишь, но это нереально.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a2dc091aa0594e2b881f9f8d1252833c",
+              "finding_id": "reality-mantra"
+            }
+          },
+          {
+            "id": "recheck-squirrel-cleaning",
+            "category": "omission",
+            "severity": "minor",
+            "detail": "Исправлено: возвращено конкретное слышимое действие Хеймитча; сохранена последовательность сцены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "cleaning the squirrel",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "как он принялся разделывать белку",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a2dc091aa0594e2b881f9f8d1252833c",
+              "finding_id": "squirrel-cleaning"
+            }
+          },
+          {
+            "id": "recheck-self-disappointment",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено: естественная причинно-пояснительная конструкция передаёт разочарование в себе и его причину без изменения степени самоосуждения.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I was so disappointed in myself, believing he was okay.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Как же я была разочарована в себе: ведь я поверила, будто он в порядке.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a2dc091aa0594e2b881f9f8d1252833c",
+              "finding_id": "self-disappointment"
+            }
+          },
+          {
+            "id": "recheck-funny-character",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Исправлено: характеристика способности вызывать улыбку восстановлена, отдельно сохранены доброта и сообразительность.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "sweet, funny, sharp Peeta",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "добрым, забавным, сообразительным Питом",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a2dc091aa0594e2b881f9f8d1252833c",
+              "finding_id": "funny-character"
+            }
+          },
+          {
+            "id": "recheck-deliberate-collusion",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Исправлено: передано сознательное соучастие в сокрытии приступов; сохранены краткость и характер внезапного осознания.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "And Haymitch was conspiring with him.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "А Хеймитч с ним заодно.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a2dc091aa0594e2b881f9f8d1252833c",
+              "finding_id": "deliberate-collusion"
+            }
+          },
+          {
+            "id": "recheck-sun-idiom",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено: естественная русская идиома передаёт интенсивную сосредоточенность Пита на Китнисс и соответствует разговорному регистру Хеймитча.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the sun rises and sets on you for that boy",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "у этого парня на тебе свет клином сошёлся",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a2dc091aa0594e2b881f9f8d1252833c",
+              "finding_id": "sun-idiom"
+            }
+          },
+          {
+            "id": "recheck-hopeless-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Исправлено: сохранены стыд за себя, отчаяние и невозможность продолжать речь; устранена неестественная сочетаемость.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "so ashamed and hopeless with myself to summon the energy to say more.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "мне было так стыдно за себя и я была в таком отчаянии, что сил сказать что-нибудь ещё не осталось.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a2dc091aa0594e2b881f9f8d1252833c",
+              "finding_id": "hopeless-syntax"
+            }
           }
         ]
       },
