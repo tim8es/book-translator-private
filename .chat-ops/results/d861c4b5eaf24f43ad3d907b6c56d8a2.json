@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "request_id": "d861c4b5eaf24f43ad3d907b6c56d8a2",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "8dbc169d3c6a10676e359e45c3d652126ed1dc1a8616e88ea63df606cf96c875",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Вопрос естественен, тревога и повторность отъезда сохранены.",
+            "id": "recheck-b026-question-order",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b026-question-order",
+              "record_id": "fb9a7d2fa8f245b6965fe9f414eb44aa"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "he’s not trying to leave again, is he?"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "неужели он опять пытается уехать?"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Добровольная организация лечения предшествует поездке; хронология согласована с блоками 62 и 90.",
+            "id": "recheck-b031-admission-timing",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b031-admission-timing",
+              "record_id": "fb9a7d2fa8f245b6965fe9f414eb44aa"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He’s admitted himself into Dr. Aurelius’ care"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Сам договорился о поступлении на лечение к доктору Аврелию"
+            }
+          },
+          {
+            "category": "register",
+            "detail": "Грубый регистр Хеймитча восстановлен, смысл возможности успешных отношений сохранён.",
+            "id": "recheck-b045-rough-register",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b045-rough-register",
+              "record_id": "fb9a7d2fa8f245b6965fe9f414eb44aa"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Fucked up people get together all the time and make things work."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ебанутые люди сплошь и рядом сходятся, и у них всё получается."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Естественно передано осторожное движение взгляда к лицу, калька устранена.",
+            "id": "recheck-b054-gaze-calque",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b054-gaze-calque",
+              "record_id": "fb9a7d2fa8f245b6965fe9f414eb44aa"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I let my eyes drift to his face"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я медленно подняла взгляд к его лицу"
+            }
+          },
+          {
+            "category": "modality",
+            "detail": "Сомнение в возможности помощи выражено однозначно, заминка сохранена.",
+            "id": "recheck-b063-help-modality",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b063-help-modality",
+              "record_id": "fb9a7d2fa8f245b6965fe9f414eb44aa"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Do you think you can’t be…helped?"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Думаешь, тебе не смогут... помочь?"
+            }
+          },
+          {
+            "category": "modality",
+            "detail": "Сохранены неопределённость возвращения и его срока.",
+            "id": "recheck-b089-return-uncertainty",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b089-return-uncertainty",
+              "record_id": "fb9a7d2fa8f245b6965fe9f414eb44aa"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Peeta would be leaving soon, his return unknown."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Пит скоро уедет, и неизвестно, вернётся ли он и когда."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Степень и возраст куртки переданы естественной конструкцией.",
+            "id": "recheck-b100-jacket-syntax",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b100-jacket-syntax",
+              "record_id": "fb9a7d2fa8f245b6965fe9f414eb44aa"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a somewhat old jacket"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "в довольно старой куртке"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 39: уничижительное обозначение самой рассказчицы в роли Сойки-пересмешницы заменено оценкой происходившего вокруг неё как клоунады. Восстановить направленную на себя и свою роль горькую оценку, не превращая её в отдельное осуждение всей кампании.",
+            "id": "b039-mockingjay-referent",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "for this joke of a Mockingjay"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "ради всей этой клоунады с Сойкой-пересмешницей"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 89: буквальная конструкция с оставлением места нежелательному последствию нарушает естественность повествования. Передать, что по мере исчезновения ощущения странности ситуации героиню всё сильнее охватывает печаль; сохранить её нежелательность и последующую мысль о разлуке. Уже исправленную неопределённость возвращения не менять.",
+            "id": "b089-sadness-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Freeing myself from the strangeness of the situation left more space for the unwanted consequence of my encroaching sadness."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Освободившись от ощущения странности происходящего, я оставила больше места нежелательному последствию — подступавшей печали."
+            }
+          }
+        ]
+      },
+      "record_id": "53dcc29f22c14cbe92f25b9e0e9b8fae",
+      "review_commit": "93c730b9d9197ee745693c7bf0401b036aebb42c",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T23:16:37Z",
+      "reviewer_session_id": "chatops-reviewer-3af291e07d6548b89e5adf6c3d0219b4",
+      "sequence": 58,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "bcae00db0f8784ac1b445852d9a54e053785c7be07c1691fe1db8c8344821faa",
+      "state_revision": "2e5a5359a6db12575017bcdce548960d763d836b8921693236af9895d4e2df1b",
+      "supersedes_record_id": "fb9a7d2fa8f245b6965fe9f414eb44aa",
+      "translation_sha256": "980a1bb700a94ece3323fe1df9aad63f60eaee516da49dd36de49ace951abfb2",
+      "unit_id": "chapter-000039",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
