@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 47,
+  "next_sequence": 48,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -6872,6 +6872,151 @@
             },
             "translation_anchor": {
               "quote": "когда я оставил его самого по себе",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "729557a3ee5842d78b3ab5c41b334aa7",
+      "sequence": 47,
+      "unit_id": "chapter-000029",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "91803e9c7a3679e0776389b4719eed45e9ea5ca201e60052ebe904d321a3be15",
+      "translation_sha256": "808c1396854251c641e22322a92b6211e3ed751cc1193ec093a8bea803914b1b",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-reviewer-8a952463ef9f4664a6ee57d54c4429e1",
+      "reviewed_at": "2026-12-12T16:07:02Z",
+      "state_revision": "9df4a3a78db12b92e4cf18a70c75fc14d8ba524f8389733b8eec383bc3dc6686",
+      "review_commit": "2653b37eb8d602e05582500be90465bc19cab467",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "poor-citizen-referent",
+            "category": "referent",
+            "severity": "major",
+            "detail": "Блок 000020: притяжательное местоимение в переводе относит беднейших граждан к Капитолию, хотя исходник противопоставляет Капитолий и беднейших граждан страны в целом, в контексте нищеты Шлака. Устранить добавленную принадлежность.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the Capitol still wanted a show and the poorest citizens still lived in misery",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Капитолий по-прежнему хотел зрелищ, а беднейшие его граждане по-прежнему жили в нищете",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "paved-side-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000024: ошибочная пространственная конструкция с предлогом и падежом в описании расположения здания. Восстановить естественное описание его положения на мощёной стороне города.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "as if it had been planted accidentally on the paved side of the town",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "словно случайно оказалось по мощёную сторону города",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "nagging-unhappiness",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 000035: тягостное внутреннее чувство передано как назойливое несчастье, что смещает значение к внешней беде. Сохранить длительное мучительное эмоциональное состояние героини и его временное ослабление.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "The nagging unhappiness that had been plaguing me quieted somewhat.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Назойливое несчастье, преследовавшее меня, немного утихло.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "pain-magnitude",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000049: сочетание объёма с болью и несчастьем придаёт эмоциональному описанию неуместную измерительную лексику. Передать подавляющую силу переживания естественной русской конструкцией, сохранив последующий образ удушья.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the enormity of the pain and unhappiness inside of me",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "чудовищного объёма боли и несчастья внутри меня",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "least-i-could-do",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000051: нарушена устойчивая конструкция, выражающая минимум возможного для другого человека. Исправить сравнительную форму и сохранить сдержанность рассказчицы.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "it was the least I could do",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "меньшее, что я могла сделать для него",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "miraculous-superlative",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 000079: высшая степень необычайности увиденного заменена утверждением подлинности чуда, а присоединённое сравнение стало синтаксически неясным. Восстановить превосходную степень относительно всего увиденного ранее.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "it was the most miraculous thing I had ever seen",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "это было самое настоящее чудо из всех, какие мне доводилось видеть",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "more-to-lose",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000097: неестественный порядок слов в русской конструкции о том, что героине было бы что терять в большей степени. Исправить грамматику, сохранив смысл и значимое выделение сравнительной степени.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "It’s irrational but I would have *more* to lose.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Это нелогично, но мне было бы *больше* что терять.",
               "occurrence": 0
             },
             "resolves": null
