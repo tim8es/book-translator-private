@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "request_id": "3e50801f688749889c73b8c05a4a6863",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "1eae93b929fab4d7c483a65e15a9d0ce111817c796c5c0c372158ff5259d2f79",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "referent",
+            "detail": "Устранена добавленная принадлежность граждан Капитолию; исходное противопоставление сохранено.",
+            "id": "recheck-poor-citizen-referent",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "poor-citizen-referent",
+              "record_id": "729557a3ee5842d78b3ab5c41b334aa7"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the Capitol still wanted a show and the poorest citizens still lived in misery"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Капитолий по-прежнему хотел зрелищ, а беднейшие граждане по-прежнему жили в нищете"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Грамматически корректное пространственное описание сохраняет положение здания.",
+            "id": "recheck-paved-side-syntax",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "paved-side-syntax",
+              "record_id": "729557a3ee5842d78b3ab5c41b334aa7"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "as if it had been planted accidentally on the paved side of the town"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "словно случайно оказалось в мощёной части города"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Внутреннее тягостное состояние и временное облегчение переданы точно и естественно.",
+            "id": "recheck-nagging-unhappiness",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "nagging-unhappiness",
+              "record_id": "729557a3ee5842d78b3ab5c41b334aa7"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The nagging unhappiness that had been plaguing me quieted somewhat."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Тоска, не дававшая мне покоя, немного утихла."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранена неуместная измерительная лексика; сохранены интенсивность и связь с образом удушья.",
+            "id": "recheck-pain-magnitude",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "pain-magnitude",
+              "record_id": "729557a3ee5842d78b3ab5c41b334aa7"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the enormity of the pain and unhappiness inside of me"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "от неимоверной боли и тоски, которые переполняли меня"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Восстановлена правильная конструкция с минимальной степенью.",
+            "id": "recheck-least-i-could-do",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "least-i-could-do",
+              "record_id": "729557a3ee5842d78b3ab5c41b334aa7"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "it was the least I could do"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "самое малое, что я могла сделать для него"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлена превосходная степень по отношению ко всему увиденному раньше.",
+            "id": "recheck-miraculous-superlative",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "miraculous-superlative",
+              "record_id": "729557a3ee5842d78b3ab5c41b334aa7"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "it was the most miraculous thing I had ever seen"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "это было самое поразительное чудо из всех, какие мне доводилось видеть"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Грамматика исправлена; условность, увеличенный масштаб возможной потери и курсив сохранены.",
+            "id": "recheck-more-to-lose",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "more-to-lose",
+              "record_id": "729557a3ee5842d78b3ab5c41b334aa7"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It’s irrational but I would have *more* to lose."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Это нелогично, но я могла бы потерять *больше*."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000076: вставная конструкция с «как» синтаксически не связывает мысль героини с относительным придаточным. Передать её прежнюю уверенность, что эти люди не заинтересуют правительство, естественным русским предложением без изменения факта их исчезновения.",
+            "id": "government-relative-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "People I had never imagined would be of any interest to the government were suddenly gone"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Люди, которые, как мне и в голову не могло прийти, могли хоть чем-то заинтересовать правительство, вдруг исчезали"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 000085: буквальная конструкция о возвращении к привычной манере героини синтаксически неестественна. Передать, что именно по её шёпоту рассказчица узнаёт прежнюю Эффи; сохранить понижение голоса и последующее признание.",
+            "id": "whisper-self-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Effie dropped her voice, becoming herself in the way she whispered it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Эффи понизила голос, снова став самой собой в том, как прошептала это"
+            }
+          }
+        ]
+      },
+      "record_id": "8693f82f658b41278dcae995f1360267",
+      "review_commit": "b2d69c67db48737eba0f70eb0c5fcd24f3c96704",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T16:28:50Z",
+      "reviewer_session_id": "chatops-reviewer-3a77580ff35c4f92ac3b2e9a505d3209",
+      "sequence": 49,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "91803e9c7a3679e0776389b4719eed45e9ea5ca201e60052ebe904d321a3be15",
+      "state_revision": "2fd48210207fecc083e95bb84bc728e0b9ddc2e60cfc3abb4407f154a5e8308c",
+      "supersedes_record_id": "729557a3ee5842d78b3ab5c41b334aa7",
+      "translation_sha256": "85e6a240ef0efa1f4c8f5d110e725dbcc44b71dcad7f15805263d08d4f3ccac7",
+      "unit_id": "chapter-000029",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
