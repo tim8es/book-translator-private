@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "request_id": "62bb108d7b8248b39929f1d2b851ad10",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "20a560bca2a3d63137f7dd48a7fc3ca201af54b9487dd211f824dc4d93c687fa",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Восстановлена естественная синтаксическая связь; прежнее убеждение рассказчицы и внезапное исчезновение людей сохранены.",
+            "id": "recheck-government-relative",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "government-relative-syntax",
+              "record_id": "8693f82f658b41278dcae995f1360267"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "People I had never imagined would be of any interest to the government were suddenly gone"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Вдруг исчезали люди, которые, как я прежде полагала, никак не могли заинтересовать правительство"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранена синтаксическая калька; привычная манера речи и понижение голоса сохранены.",
+            "id": "recheck-whisper-self",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "whisper-self-syntax",
+              "record_id": "8693f82f658b41278dcae995f1360267"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Effie dropped her voice, becoming herself in the way she whispered it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Эффи понизила голос, и в этом шёпоте она снова была самой собой"
+            }
+          }
+        ]
+      },
+      "record_id": "789c1efdd85d41a6b6414b52db675ae3",
+      "review_commit": "67105399fd7b6138b235339732e7bb16985bf2b2",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T16:52:03Z",
+      "reviewer_session_id": "chatops-reviewer-b5ca44c9ac2b4d978328cfe13035c6f1",
+      "sequence": 51,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "91803e9c7a3679e0776389b4719eed45e9ea5ca201e60052ebe904d321a3be15",
+      "state_revision": "ed988a86478069d41da097c017d58de67f08196d1f2f75017284b8061c2e8b9f",
+      "supersedes_record_id": "8693f82f658b41278dcae995f1360267",
+      "translation_sha256": "76bdebaf99b0ad4c0d23e89529b8fe84de0e3ad979763ac36ececf2db119e01f",
+      "unit_id": "chapter-000029",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
