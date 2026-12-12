@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 46,
+  "next_sequence": 47,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -6607,6 +6607,271 @@
             },
             "translation_anchor": {
               "quote": "который выглядел так, словно готов был торжествующе закукарекать",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "b6bc9102bfb342b789b97443cb171f14",
+      "sequence": 46,
+      "unit_id": "chapter-000028",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "fb627db9b1f2ade0eb4c73b6f6eedcc111cce4a447f6015617731c8b8831fcd3",
+      "translation_sha256": "22678615ee4b2d8a688cb905dd0db37faad6ca4bab2180699f03ec47ff436148",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-reviewer-2a84c692ce9d4685b769ef0ec24ea51d",
+      "reviewed_at": "2026-12-12T15:38:00Z",
+      "state_revision": "7858bab313d41f5e9a37b359ea4600f2fcfc812ec3643d9aa03c0fe9f9459bab",
+      "review_commit": "dc3bb41547cf67f50820bc281a2b115dddc82106",
+      "correction_round": 2,
+      "supersedes_record_id": "1828abb5db0a4cc5a94fd9290b56642b",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-crew-reaction",
+            "category": "referent",
+            "severity": "major",
+            "detail": "Действие группы отделено от общей реакции внимания; рассказчику больше не приписано движение головы.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The crew unconsciously shook their heads, riveted as I was by her sudden intensity.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Члены съёмочной группы невольно покачали головами; её внезапный пыл заворожил их не меньше, чем меня.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "1828abb5db0a4cc5a94fd9290b56642b",
+              "finding_id": "crew-reaction"
+            }
+          },
+          {
+            "id": "recheck-interview-chronology",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Восстановлена одновременность с прежним интервью.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "my words in the training center during that other interview",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "мои слова в тренировочном центре во время того, другого интервью",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "1828abb5db0a4cc5a94fd9290b56642b",
+              "finding_id": "interview-chronology"
+            }
+          },
+          {
+            "id": "recheck-prim-question",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Вопрос снова относится к предполагаемым мыслям, не к произнесённым словам.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "What do you think Prim would have thought if she were here to see all of this?",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Как вы думаете, что подумала бы Прим, если бы она была здесь и увидела всё это?",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "1828abb5db0a4cc5a94fd9290b56642b",
+              "finding_id": "prim-question"
+            }
+          },
+          {
+            "id": "recheck-minimum-quantity",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Точное минимальное количество восстановлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "at least a dozen people",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "как минимум двенадцать человек",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "1828abb5db0a4cc5a94fd9290b56642b",
+              "finding_id": "minimum-quantity"
+            }
+          },
+          {
+            "id": "recheck-fashion-statement",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сохранено отсутствие демонстративного намерения, калька устранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I didn’t really mean to make a statement.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я, собственно, не пытался этим что-то выразить.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "1828abb5db0a4cc5a94fd9290b56642b",
+              "finding_id": "fashion-statement"
+            }
+          },
+          {
+            "id": "recheck-subtle-movements",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Степень незаметности передана грамматически естественно.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "The movements were so subtle",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Движения были настолько незаметными",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "1828abb5db0a4cc5a94fd9290b56642b",
+              "finding_id": "subtle-movements"
+            }
+          },
+          {
+            "id": "recheck-unprepared-emphasis",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Двойное усиление сохранено без прежней тяжеловесной конструкции.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "how completely and utterly unprepared we were for all of this",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "мы были совершенно, абсолютно не готовы ко всему этому",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "1828abb5db0a4cc5a94fd9290b56642b",
+              "finding_id": "unprepared-emphasis"
+            }
+          },
+          {
+            "id": "recheck-crow-idiom",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Устранена буквальная животная метафора; сохранено торжествующее удовлетворение.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "who looked like he wanted to crow with satisfaction",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "который, казалось, готов был возликовать",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "1828abb5db0a4cc5a94fd9290b56642b",
+              "finding_id": "crow-idiom"
+            }
+          },
+          {
+            "id": "agency-at-limit",
+            "category": "modality",
+            "severity": "major",
+            "detail": "Блок 000074: исходник описывает отсутствие намерения вмешиваться, а перевод заменяет это невозможностью остановить героиню. Восстановить различие между нежеланием предпринимать действия и неспособностью; последующая сознательная невмешательность рассказчика должна сохраниться.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "there was nothing any of us was going to do to stop her",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "никто из нас уже не мог её остановить",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "anxiety-calque",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000025: буквальная безличная конструкция с придаточным будущего времени звучит неестественно по-русски. Передать закономерность тревоги в естественной синтаксической форме, сохранив уверенность рассказчика.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "it was inevitable that she would be anxious",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "было неизбежно, что она будет тревожиться",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "public-eye-calque",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000060: устойчивое выражение о сознательном избегании публичности переведено буквальной неидиоматичной конструкцией. Передать отказ от публичного внимания без образа физических глаз.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "You’ve both been resolute about staying outside of the public eye.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Вы оба решительно держались подальше от глаз общественности.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "conversation-line",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000074: калька синтаксиса выражения о нежелательной теме беседы нарушает естественный порядок и сочетаемость слов. Передать просьбу не продолжать это направление разговора.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "this was not a line of conversation she should pursue",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "по этому пути разговору идти не следует",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "own-devices-calque",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 000095: устойчивое выражение об оставлении человека заниматься своими делами передано неидиоматичным оборотом. Сохранить отсутствие дальнейшего вмешательства рассказчика естественной русской конструкцией.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "as I left him to his own devices",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "когда я оставил его самого по себе",
               "occurrence": 0
             },
             "resolves": null
