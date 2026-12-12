@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 11,
+  "next_sequence": 12,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -953,6 +953,183 @@
             },
             "translation_anchor": {
               "quote": "я всё ещё немного не добирала в весе.",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "a2dc091aa0594e2b881f9f8d1252833c",
+      "sequence": 11,
+      "unit_id": "chapter-000006",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "bbf9438f4a51eb611e915bd19b73c10b95f38747eebcbb6be6cb7cd65692bf98",
+      "translation_sha256": "6d7bbcd27b14c1d50418d4a412823615139b8f4002c7b2ccf783e554c365932c",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-flashback-reviewer-20261212-9d8e21f465ac47d3b02f719c8a6e5b34",
+      "reviewed_at": "2026-12-12T05:01:59Z",
+      "state_revision": "8c6977bf00ab017aa606ad87a47a8c10a561be1e03de992c241c549f1b10bdce",
+      "review_commit": "b529ed0aed122bb4f117edff43efbae0925090bc",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "nightmare-collocation",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 4: ненормативная сочетаемость глагола с кошмарами; нужно передать, что отвлечение днём отчасти уменьшало ночные страдания от кошмаров, не меняя степень облегчения.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "The distractions of daytime alleviated my nightmares somewhat",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Дневные занятия несколько облегчали мои ночные кошмары",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "aggression-intensity",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 30: при повторной попытке приблизиться к Питу рассказчица действует агрессивнее, а не просто решительнее. Сохранить нарастание напора и конфликт с Хеймитчем.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "this time more aggressively",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "на этот раз решительнее",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "reality-mantra",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Блок 35: повторяющаяся формула о нереальности воспринимаемого в приступе заменена формулой о неправде, потенциально подразумевающей ложь. В контексте флешбэка нужно последовательно сохранить различение реального и нереального, в том числе два коротких повторения перед пояснением.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I don’t know what you are seeing but it’s not real.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Не знаю, что ты видишь, но это неправда.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "squirrel-cleaning",
+            "category": "omission",
+            "severity": "minor",
+            "detail": "Блок 40: утрачено конкретное действие, которое рассказчица слышит, — разделка/очистка добычи. Вернуть его, не устраняя на свой вкус повтор разделки в исходнике.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "cleaning the squirrel",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "как он занялся белками",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "self-disappointment",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 42: нарушена русская сочетаемость «разочарована в себе за то». Перестроить связь разочарования в себе с ошибочной уверенностью в благополучии Пита.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I was so disappointed in myself, believing he was okay.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я была так разочарована в себе за то, что поверила, будто он в порядке.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "funny-character",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 44: funny здесь характеризует способность Пита быть забавным и вызывать смех, тогда как «смешливый» описывает склонность самого Пита смеяться. Восстановить характеристику его юмора, отдельно сохранив сообразительность.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "sweet, funny, sharp Peeta",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "добрым, смешливым, сообразительным Питом",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "deliberate-collusion",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 46: нейтральная помощь не сохраняет оттенок сознательного сговора, на который указывает рассказчица, осознав маскировку приступов. Передать, например, что Хеймитч с ним заодно.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "And Haymitch was conspiring with him.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "А Хеймитч ему в этом помогает.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "sun-idiom",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 57: буквальная калька идиомы звучит по-русски неестественно и затрудняет понимание эмоционального упрёка. Нужен естественный эквивалент интенсивной сосредоточенности Пита на Китнисс (например, свет клином сошёлся), без ослабления чувства.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the sun rises and sets on you for that boy",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "для этого парня солнце на тебе восходит и на тебе заходит",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "hopeless-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 58: «так безнадёжно от самой себя» — неидиоматичная конструкция. Сохранить стыд за себя, отчаяние и невозможность найти силы продолжать говорить.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "so ashamed and hopeless with myself to summon the energy to say more.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "мне было так стыдно и так безнадёжно от самой себя, что сил сказать что-нибудь ещё не осталось.",
               "occurrence": 0
             },
             "resolves": null
