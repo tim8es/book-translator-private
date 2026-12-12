@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "request_id": "5a8c7e9b03f14d28b6c2a407e913df65",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 4,
+  "session_id": "chatops-good-again-dawn-reviewer-b36d4f8a20e74c179e6a5d2f019bc843",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "eggshells-syntax",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Блок 000016: в конструкции с придаточным следствия отсутствует необходимая связка. Исправить грамматическое соединение частей, например «но ты так усердно изображаешь безжизненный комок, что все боятся при тебе лишний шаг сделать» либо «но из-за того, что ты изображаешь безжизненный комок, все боятся…». Сохранить насмешливый голос Хеймитча и причинную связь.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "your imitation of a lifeless lump has everyone walking on eggshells",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "ты изображаешь безжизненный комок, что все боятся при тебе лишний шаг сделать",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "hand-movement",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Блок 000027: «потянулась поперёк тела» — буквальная калька, которая неясно описывает движение героини. В исходнике она переносит одну руку через туловище к другой руке, которую Пит гладит, и берёт его руку. Передать это естественной русской конструкцией с явным движением руки, не меняя последовательность касаний.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "crossed my hand over to the arm he was stroking",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "потянулась поперёк тела к той руке, которую он гладил",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "wipe-tears",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Блок 000031: «вытереть их из-под моих глаз» — неидиоматичное управление, калькирующее английскую конструкцию; слёзы стирают с кожи под глазами, а не вытирают из-под глаз. Передать естественно, сохранив большой палец и место касания, например «Он поднял руку и большим пальцем стёр слёзы у меня под глазами».",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "He brought a thumb up to wipe them from under my eyes.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Он поднял большой палец, чтобы вытереть их из-под моих глаз.",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "83ffc5950bea5af7684dacdbedb7f15c0ade4efaa35645402a8abc27fedbc326",
+  "translation_sha256": "ce903b0af83595b08fa1141cffab2b75b58ba1292c52b57234f43c5312f19ff8",
+  "claim_sha256": "6681e80e9dba78bf9e4c664cd3ef456b336214fd6df4f55222c619f2b49ffe7b"
+}
