@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "request_id": "b2aa6f15cbe74d019a5f3ee873292514",
+  "status": "failed",
+  "operation": "review-record",
+  "result": null,
+  "error": "canonical command failed: pts/workflow/review_cli.py\", line 492, in <lambda>\n    record.set_defaults(func=lambda args: review_record_command(args, root))\n                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/chat-pinned-workflow-8spsf12x/public-engine/scripts/workflow/review_cli.py\", line 334, in review_record_command\n    result = manager.record(\n             ^^^^^^^^^^^^^^^\n  File \"/tmp/chat-pinned-workflow-8spsf12x/public-engine/scripts/workflow/reviews.py\", line 455, in record\n    verify_correction_lineage(\n  File \"/tmp/chat-pinned-workflow-8spsf12x/public-engine/scripts/workflow/review_anchors.py\", line 149, in verify_correction_lineage\n    if any(f[\"id\"] in adjudicated and f[\"resolves\"] is not None\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/chat-pinned-workflow-8spsf12x/public-engine/scripts/workflow/review_anchors.py\", line 149, in <genexpr>\n    if any(f[\"id\"] in adjudicated and f[\"resolves\"] is not None\n           ~^^^^^^\nKeyError: 'id'"
+}
