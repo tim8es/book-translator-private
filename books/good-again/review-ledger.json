@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 48,
+  "next_sequence": 49,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -7020,6 +7020,134 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "24db177855774fbdb3fbfe0488ec373b",
+      "sequence": 48,
+      "unit_id": "chapter-000028",
+      "outcome": "PASS",
+      "source_sha256": "fb627db9b1f2ade0eb4c73b6f6eedcc111cce4a447f6015617731c8b8831fcd3",
+      "translation_sha256": "75b3f5fb0cab2c289ec87e964c561f3ca1d13112dca18fae4aa4c4b102a20d86",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-reviewer-67e952e4ec8840258b3db9283506c3a3",
+      "reviewed_at": "2026-12-12T16:24:35Z",
+      "state_revision": "074f6f9f8f304301e566b7eafdc5eec0f3a8df28d676acedb96d456562ebae52",
+      "review_commit": "6541bcbdaa2da77d34660c0a93f8832d4222a2fb",
+      "correction_round": 2,
+      "supersedes_record_id": "b6bc9102bfb342b789b97443cb171f14",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-agency-at-limit",
+            "category": "modality",
+            "severity": "major",
+            "detail": "Сохранено отсутствие намерения вмешиваться, а не невозможность вмешательства; последующее решение рассказчика не вмешиваться согласовано.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "there was nothing any of us was going to do to stop her",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "никто из нас не собирался её останавливать",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b6bc9102bfb342b789b97443cb171f14",
+              "finding_id": "agency-at-limit"
+            }
+          },
+          {
+            "id": "recheck-anxiety-calque",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Закономерность тревоги выражена идиоматично, степень уверенности сохранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "it was inevitable that she would be anxious",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "она не могла не тревожиться",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b6bc9102bfb342b789b97443cb171f14",
+              "finding_id": "anxiety-calque"
+            }
+          },
+          {
+            "id": "recheck-public-eye-calque",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Сохранён сознательный отказ от публичного внимания; буквальная калька устранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "You’ve both been resolute about staying outside of the public eye.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Вы оба упорно избегали внимания публики.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b6bc9102bfb342b789b97443cb171f14",
+              "finding_id": "public-eye-calque"
+            }
+          },
+          {
+            "id": "recheck-conversation-line",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Смысл сигнала о нежелательной теме сохранён, неидиоматичная конструкция устранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "this was not a line of conversation she should pursue",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "эту тему лучше не развивать",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b6bc9102bfb342b789b97443cb171f14",
+              "finding_id": "conversation-line"
+            }
+          },
+          {
+            "id": "recheck-own-devices-calque",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Восстановлен естественный смысл отсутствия дальнейшего вмешательства.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "as I left him to his own devices",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "когда я оставил его заниматься своими делами",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b6bc9102bfb342b789b97443cb171f14",
+              "finding_id": "own-devices-calque"
+            }
           }
         ]
       },
