@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 54,
+  "next_sequence": 55,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -8003,6 +8003,185 @@
             },
             "translation_anchor": {
               "quote": "когда действительно принесла мясо в Дом",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "d88bba0a7d224325aa9ca1cfb430136a",
+      "sequence": 54,
+      "unit_id": "chapter-000031",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "05dde77c12ae97b36fb7e940abf07230ff95a45e147d35d5ea4f0ceb7dfe2075",
+      "translation_sha256": "df4fed38abca32ea12720041d3a2fe32a5cb5dc135951da5634d833398221770",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-reviewer-c063e85f3d854eb7b5d32685018c62db",
+      "reviewed_at": "2026-12-12T22:47:23Z",
+      "state_revision": "a21ca86519f7da30e93f103bfffb08420c8a1284eef24587a394d0058720b951",
+      "review_commit": "cf274440cc41eecff2ba45c1899cf866cfa431c4",
+      "correction_round": 3,
+      "supersedes_record_id": "fca2ef9a92324279ae6822aec4254f9c",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-b011-afternoon",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Время охоты и последовательность восприятия запаха восстановлены; полдень больше не обозначает длительность.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the smell of Katniss after an afternoon of hunting",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "запах Китнисс после охоты, на которой она провела вторую половину дня",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "fca2ef9a92324279ae6822aec4254f9c",
+              "finding_id": "b011-afternoon"
+            }
+          },
+          {
+            "id": "recheck-b024-question-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Косвенный вопрос грамматически корректен, проверка качества очистки сохранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "to check that it had been cleaned properly",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "чтобы проверить, хорошо ли её вымыли",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "fca2ef9a92324279ae6822aec4254f9c",
+              "finding_id": "b024-question-syntax"
+            }
+          },
+          {
+            "id": "recheck-b039-jelly-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Оба физических ощущения сохранены, ошибочная конструкция устранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I was left with joints the consistency of jelly, my veins in my head pulsating powerfully",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "суставы у меня стали словно из желе, а вены в голове сильно пульсировали",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "fca2ef9a92324279ae6822aec4254f9c",
+              "finding_id": "b039-jelly-syntax"
+            }
+          },
+          {
+            "id": "recheck-b086-believing-register",
+            "category": "register",
+            "severity": "minor",
+            "detail": "Устранена архаическая окраска, причинная связь сохранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "By believing these negative narratives about ourselves",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Веря в эти отрицательные истории о самих себе",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "fca2ef9a92324279ae6822aec4254f9c",
+              "finding_id": "b086-believing-register"
+            }
+          },
+          {
+            "id": "recheck-b090-community-home",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Учреждение однозначно названо детским домом, связь с посещением и сиротами сохранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "There is the local Community Home",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "У нас есть детский дом",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "fca2ef9a92324279ae6822aec4254f9c",
+              "finding_id": "b090-community-home"
+            }
+          },
+          {
+            "id": "recheck-b094-home-reference",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Повторная ссылка на то же учреждение ясна и терминологически согласована.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "when you actually brought the meat to the Home",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "когда действительно принесла мясо в детский дом",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "fca2ef9a92324279ae6822aec4254f9c",
+              "finding_id": "b094-home-reference"
+            }
+          },
+          {
+            "id": "b036-reality-affirmation",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 36: герой постоянно подтверждает для себя, что именно реально, чтобы отличить действительность от воображаемого; сочетание «подкреплять реальность» смещает объект действия к самой реальности. Восстановить смысл проверки реальности собственных восприятий, сохранив связь со следующим предложением.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I had to constantly reinforce what was real to keep it all straight",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "мне приходилось постоянно подкреплять реальность, чтобы не потерять нить",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b065-dialogue-punctuation",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 65: самостоятельное действие персонажа после реплики оформлено как слова автора при глаголе речи. В русском тексте необходимы завершение реплики и самостоятельное предложение с прописной буквы; смущённый взгляд и говорящего не менять.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "she looked over sheepishly at me.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "— Э-э, нет, никаких проблем, — она смущённо взглянула на меня.",
               "occurrence": 0
             },
             "resolves": null

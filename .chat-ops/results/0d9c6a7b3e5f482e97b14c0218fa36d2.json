@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "request_id": "0d9c6a7b3e5f482e97b14c0218fa36d2",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "8660c20fcac58c83e271b45126b42cb0d35dfebe9c5b929154fa780f3d51da04",
+    "record": {
+      "correction_round": 3,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Время охоты и последовательность восприятия запаха восстановлены; полдень больше не обозначает длительность.",
+            "id": "recheck-b011-afternoon",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b011-afternoon",
+              "record_id": "fca2ef9a92324279ae6822aec4254f9c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "the smell of Katniss after an afternoon of hunting"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "запах Китнисс после охоты, на которой она провела вторую половину дня"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Косвенный вопрос грамматически корректен, проверка качества очистки сохранена.",
+            "id": "recheck-b024-question-syntax",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b024-question-syntax",
+              "record_id": "fca2ef9a92324279ae6822aec4254f9c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "to check that it had been cleaned properly"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "чтобы проверить, хорошо ли её вымыли"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Оба физических ощущения сохранены, ошибочная конструкция устранена.",
+            "id": "recheck-b039-jelly-syntax",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b039-jelly-syntax",
+              "record_id": "fca2ef9a92324279ae6822aec4254f9c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I was left with joints the consistency of jelly, my veins in my head pulsating powerfully"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "суставы у меня стали словно из желе, а вены в голове сильно пульсировали"
+            }
+          },
+          {
+            "category": "register",
+            "detail": "Устранена архаическая окраска, причинная связь сохранена.",
+            "id": "recheck-b086-believing-register",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b086-believing-register",
+              "record_id": "fca2ef9a92324279ae6822aec4254f9c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "By believing these negative narratives about ourselves"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Веря в эти отрицательные истории о самих себе"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Учреждение однозначно названо детским домом, связь с посещением и сиротами сохранена.",
+            "id": "recheck-b090-community-home",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b090-community-home",
+              "record_id": "fca2ef9a92324279ae6822aec4254f9c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "There is the local Community Home"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "У нас есть детский дом"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "Повторная ссылка на то же учреждение ясна и терминологически согласована.",
+            "id": "recheck-b094-home-reference",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b094-home-reference",
+              "record_id": "fca2ef9a92324279ae6822aec4254f9c"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "when you actually brought the meat to the Home"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "когда действительно принесла мясо в детский дом"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 36: герой постоянно подтверждает для себя, что именно реально, чтобы отличить действительность от воображаемого; сочетание «подкреплять реальность» смещает объект действия к самой реальности. Восстановить смысл проверки реальности собственных восприятий, сохранив связь со следующим предложением.",
+            "id": "b036-reality-affirmation",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I had to constantly reinforce what was real to keep it all straight"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "мне приходилось постоянно подкреплять реальность, чтобы не потерять нить"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 65: самостоятельное действие персонажа после реплики оформлено как слова автора при глаголе речи. В русском тексте необходимы завершение реплики и самостоятельное предложение с прописной буквы; смущённый взгляд и говорящего не менять.",
+            "id": "b065-dialogue-punctuation",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "she looked over sheepishly at me."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Э-э, нет, никаких проблем, — она смущённо взглянула на меня."
+            }
+          }
+        ]
+      },
+      "record_id": "d88bba0a7d224325aa9ca1cfb430136a",
+      "review_commit": "cf274440cc41eecff2ba45c1899cf866cfa431c4",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T22:47:23Z",
+      "reviewer_session_id": "chatops-reviewer-c063e85f3d854eb7b5d32685018c62db",
+      "sequence": 54,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "05dde77c12ae97b36fb7e940abf07230ff95a45e147d35d5ea4f0ceb7dfe2075",
+      "state_revision": "a21ca86519f7da30e93f103bfffb08420c8a1284eef24587a394d0058720b951",
+      "supersedes_record_id": "fca2ef9a92324279ae6822aec4254f9c",
+      "translation_sha256": "df4fed38abca32ea12720041d3a2fe32a5cb5dc135951da5634d833398221770",
+      "unit_id": "chapter-000031",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
