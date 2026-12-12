@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "request_id": "f9a6b02d1c734e8fa527c30b6d9e142a",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "a9a5808750ff1c30f9651a4143240f5cb8445df98b80a5d0931a469171dfa615",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Клинически нагруженное обозначение устранено. Восстановлена исходная мысль врача о непродуктивном мышлении, сохранена связь с последующим объяснением.",
+            "id": "re-b032-thought-patterns",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b032-thought-patterns",
+              "record_id": "e4967d464e894a3db3a0e97fe2b99c3b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "depression is caused by a failure to think well"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "депрессия вызвана тем, что человек не умеет мыслить конструктивно"
+            }
+          },
+          {
+            "category": "addition",
+            "detail": "Добавленное условие уединения снято; допустимость бездействия и принятия чувств сохранена.",
+            "id": "re-b045-just-be",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b045-just-be",
+              "record_id": "e4967d464e894a3db3a0e97fe2b99c3b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "If you need to cry or shout or simply be, do so."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Если вам нужно плакать, кричать или просто быть, ничего не делая, — так и поступайте."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Прежняя стилистическая проблема не устранена: новая формулировка о подаче звуковых признаков сна звучит как техническое описание сигналов, а не лёгкая самоирония повествовательницы. Нужен естественный русский оборот о том, что теперь уже и она тихо похрапывала/издавала звуки во сне, с сохранением переклички с предшествующим воспоминанием о враче.",
+            "id": "re-b049-slumber-sounds",
+            "resolved": false,
+            "resolves": {
+              "finding_id": "b049-slumber-sounds",
+              "record_id": "e4967d464e894a3db3a0e97fe2b99c3b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I was releasing my own sounds of slumber into the air."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Через несколько мгновений уже и я подавала звуковые признаки сна."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неидиоматичный образ собственного тумана устранён; внезапность возвращения к действительности сохранена. Возникшее соседнее повторение наречия зарегистрировано отдельно.",
+            "id": "re-b061-haze",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b061-haze",
+              "record_id": "e4967d464e894a3db3a0e97fe2b99c3b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I snapped out of my haze"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я резко вернулась к действительности"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Способ движения теста описан понятно, последовательность вымешивания сохранена.",
+            "id": "re-b068-folding-dough",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b068-folding-dough",
+              "record_id": "e4967d464e894a3db3a0e97fe2b99c3b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "rolling it into itself and working it again"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "он подворачивал края теста к середине и снова вымешивал его"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Синтаксическая ошибка устранена; отличие чрезмерной нервной нагрузки от душевной боли при охоте сохранено.",
+            "id": "re-b077-nerves",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b077-nerves",
+              "record_id": "e4967d464e894a3db3a0e97fe2b99c3b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Some things like going to town were too much for my nerves"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Некоторые вещи, вроде похода в город, были не по силам моим нервам"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлен смысл совместного союза героев, устранена ассоциация со смертельным противостоянием.",
+            "id": "re-b081-life-death-alliance",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b081-life-death-alliance",
+              "record_id": "e4967d464e894a3db3a0e97fe2b99c3b"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "an alliance for life and death"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "союз и в жизни, и перед лицом смерти"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественная сочетаемость устранена, реплика произносится в кратком перерыве между продолжением еды.",
+            "id": "re-b085-mouthfuls",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b085-mouthfuls",
+              "record_id": "e4967d464e894a3db3a0e97fe2b99c3b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I said between mouthfuls."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "сказала я, на миг оторвавшись от еды."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлена навязчивость действия без добавления диагноза; повторяемость и контекст приближения приступа сохранены.",
+            "id": "re-b100-compulsion",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b100-compulsion",
+              "record_id": "e4967d464e894a3db3a0e97fe2b99c3b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "how he compulsively ran his hands through his hair"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "как он снова и снова проводил руками по волосам, словно не в силах остановиться"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Восстановлена случайность именно выживания, а не спасения; связь с темой вины выжившего в блоке 31 сохранена.",
+            "id": "re-b101-survival",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b101-survival",
+              "record_id": "e4967d464e894a3db3a0e97fe2b99c3b"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "at the accident of our survival"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "оттого, что мы по случайности остались живы"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Исправлена функция авторской оговорки; больше не подразумевается отказ от принадлежавших автору прав.",
+            "id": "re-b109-disclaimer",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b109-disclaimer",
+              "record_id": "e4967d464e894a3db3a0e97fe2b99c3b"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Disclaimer:"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Оговорка об авторских правах:"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 61. После исправления кальки появилось непреднамеренное повторение одного и того же наречия в пределах короткого предложения. Исходник различает внезапность выхода из задумчивости и чрезмерную резкость ответа. Развести эти характеристики лексически, сохранив обе и оттенок неуверенности. Это новая стилистическая регрессия.",
+            "id": "b061-adverb-repetition",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I snapped out of my haze and responded, perhaps too harshly"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я резко вернулась к действительности и ответила, пожалуй, слишком резко"
+            }
+          }
+        ]
+      },
+      "record_id": "6ca81191a0b24aee92d6dc67b4bc073e",
+      "review_commit": "25309964e8fe4c446564236245f123b72fb1d114",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-12T07:02:56Z",
+      "reviewer_session_id": "chatops-good-again-mazes-rereviewer2-20261212-ab7f1c3e6d82495a8b012f4e7c6a903d",
+      "sequence": 18,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "c43d80fd3899b62f790df2a95472ebf2a1ce04c08b4c6bc70f49ad77dffd83fe",
+      "state_revision": "4c06ea65480b4456cb93770ded1a5f73b19706da981620a9a5041e6acd6fa914",
+      "supersedes_record_id": "e4967d464e894a3db3a0e97fe2b99c3b",
+      "translation_sha256": "cddffdd767cb8b4dfdd0be756f501e2f7b289834766d3ad5e3394aec976dc900",
+      "unit_id": "chapter-000008",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
