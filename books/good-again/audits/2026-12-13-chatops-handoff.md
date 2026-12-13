@@ -38,3 +38,11 @@ The replies outstanding at 20:35 have now been checked. From the original workin
 - 46: 1–235, 237–239, 264–303 and 305–321 (295/336, supersedes earlier line); 322–336 not yet verified.
 
 437 more draft blocks since the prior checkpoint, 1,580 total. Files remain in the original working sessions; only ranges are recorded here. No chapter was accepted in this interval; final assembly remains pending.
+
+## Draft inventory update (22:13 Moscow)
+
+- 35: 1–82, 84, 91, 95–140, 147, 149–150, 152 and 154–159 (140/159).
+- 45: 1–120 and 148–182 (155/190); 183–190 not yet verified.
+- 46: add 322–336 (310/336 in total; 26 blocks are missing).
+
+310 additional draft blocks, 1,890 overall. These are still noncanonical ranges, not review receipts; the accepted count is unchanged.
