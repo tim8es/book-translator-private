@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "request_id": "e4a6d2b951f74cb38985f1ed07c2a643",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "3223efc5ce32aab1c6c22d7d85fe622e7c950c855a1bd1f5b50d803fed120650",
+    "record": {
+      "correction_round": 3,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "terminology",
+            "detail": "В обоих блоках 64 и 66 учреждение теперь обозначено как детский дом с правильным падежом; сохранены его идентичность и связь с ранее принятой терминологией. В блоке 66 проверена форма «Пятнадцать детей из детского дома».",
+            "id": "ch42-community-home-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch42-community-home",
+              "record_id": "92548d1446b04976892c5c789180637a"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "we left and made our way to the Community Home."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "мы вышли и направились в детский дом."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неожиданная реакция Пита передана естественной конструкцией; причинно-временная последовательность сохранена.",
+            "id": "ch42-reaction-calque-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch42-reaction-calque",
+              "record_id": "92548d1446b04976892c5c789180637a"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I got a reaction that I did not expect."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Пит отреагировал совсем не так, как я ожидала."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Переданы непривычное самоощущение и неуверенность героини без кальки.",
+            "id": "ch42-appearance-calque-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch42-appearance-calque",
+              "record_id": "92548d1446b04976892c5c789180637a"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "With a rare sense of the nature of my appearance, that I might actually be attractive"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "С непривычным для меня чувством, что я, возможно, и впрямь привлекательна"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 30: порядок слов «по всем ним» неидиоматичен в русской реплике; естественное сочетание личного местоимения с обобщающим словом сохраняет тоску по всем утраченным близким без грамматической шероховатости.",
+            "id": "ch42-pronoun-order",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I miss them all so much, Finnick."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я так по всем ним скучаю, Финник."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 34: «качая головой над собой» буквально переносит английскую конструкцию и не выражает естественно реакцию героини на собственное нелогичное поведение. Передать качание головой и самоиронию, не меняя действия или последовательности.",
+            "id": "ch42-headshake-calque",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "shaking my head at myself"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "качая головой над собой"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 100: конструкция «если и есть кто-то, кому ... так это мы друг другу» грамматически не согласует именную часть с придаточным, а взаимность выражена синтаксически оборванно. Восстановить цельную русскую реплику о том, что именно друг другу они должны уметь рассказывать о пережитом; сохранить доверительную интонацию и следующий риторический вопрос.",
+            "id": "ch42-mutual-disclosure",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "if there is anyone to whom we should be able to verbalize these experiences, it should be each other."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "если и есть кто-то, кому мы должны уметь рассказывать о том, что пережили, так это мы друг другу."
+            }
+          }
+        ]
+      },
+      "record_id": "906e5cbc3cfb43ad88003de20490c2b7",
+      "review_commit": "7e3ad26dc18af06ec4ed8bcf3c85a0d5fcbec20e",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-13T02:20:02Z",
+      "reviewer_session_id": "chatops-reviewer-3c602fc5aa5e41c39bb1550b0b0ce184",
+      "sequence": 68,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "46057837ada4e07d159166e745d2b6a916d3b6b3c5286b65ccdd5c8456ad3bdf",
+      "state_revision": "7275e8147e2f932baa246bf10c82b4b94518d8cc13f97b3de92b557f14d40a8e",
+      "supersedes_record_id": "92548d1446b04976892c5c789180637a",
+      "translation_sha256": "5b0ac0ecc2db254972458f3a5c96d4bf5a2bf8b3fcd97c7109011931573138c1",
+      "unit_id": "chapter-000043",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
