@@ -103,3 +103,13 @@ The lead verified 26/48 numbered chapters accepted, plus both front/back matter 
 | 46 | 236, 240–263, 304 |
 
 Nearest candidate by size: chapter 40 (197/199). Continue through the existing ChatOps gates when an intact full-chapter candidate is available. No incomplete EPUB or placeholder acceptance.
+
+## Corrections preparation (23:05 Moscow)
+
+In their original working sessions, translators prepared addressable corrections against the exact active review bases:
+
+- Chapter 12, review `d40dcef914f549c9bf6aa7c06684b509`: blocks 9, 28 and 56 (three of nine findings). Six remaining findings still require content restoration.
+- Chapter 13, review `73f9c1981626468fa94536671d9b94bc`: blocks 5, 37, 64, 68, 126 and 144 (six of eight findings). The two remaining findings cover blocks 4 and 10–11.
+- Chapter 10: no new corrections.
+
+No manuscript text or draft patches are published here. The nine prepared corrections are not applied or accepted; canonically all 21 review findings remain open. There are no new complete candidates for an independent review. No changes to the book, review ledger or workflow.
