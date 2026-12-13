@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "request_id": "33cc0dd6234a45a0ada8c88a6d568302",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "4661b01c794727237d98566e86a60f85e21ff030112c3e19bb4d88960584c79c",
+    "record": {
+      "correction_round": 3,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "terminology",
+            "detail": "Блок 19: восстановлено значение enhanced как усиленных методов; кавычки, эвфемизм и контекст принудительного допроса сохранены. Повторно проверена также ранее закрытая травматизация: прямое обозначение психологической травмы на месте.",
+            "id": "recheck-b019-interrogation",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b019-interrogation",
+              "record_id": "ef3d1261de334b6aafd016406b4558ea"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“enhanced interrogation” techniques"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "«усиленные методы допроса»"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 21: «вот уж кому!» в непосредственном противопоставлении пятнадцати годам совместной работы передаёт возмущённое удивление выбором именно Плутарха; курсив имени сохранён. Прежней импликации преимущественного доверия нет.",
+            "id": "recheck-b021-surprise",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b021-surprise",
+              "record_id": "ef3d1261de334b6aafd016406b4558ea"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "You trusted *Plutarch Heavensbee*, of all people."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ты доверился *Плутарху Хевенсби*, вот уж кому!"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 69: одновременно сохранены крик и невнятная речь из-за опьянения; исчезла неопределённость между двумя способами произнесения.",
+            "id": "recheck-b069-slur",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b069-slur",
+              "record_id": "ef3d1261de334b6aafd016406b4558ea"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "she half slurred, half screamed"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "прокричала она, заплетающимся языком выговаривая слова"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 71: «сидела кучкой» — неидиоматичная калька с in a heap применительно к одному человеку; образ обмякшей, съёжившейся Эффи превращён в неестественную русскую характеристику. Передать, например, «Она всё так же сидела, съёжившись, на полу душевой кабины», не меняя места или позы сверх исходника.",
+            "id": "b071-huddled",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "She was still in a heap on the floor of the shower."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Она всё так же сидела кучкой на полу душевой кабины."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 75: личная конструкция «она ... вырвала в унитаз» без прямого дополнения не соответствует общеупотребительной русской конструкции со значением рвоты; это непреднамеренная языковая шероховатость, а не особенность речи Хеймитча. Сохранить резкий разворот, повторность и место: «Она отпила воды, а потом резко развернулась, и её снова вырвало в унитаз».",
+            "id": "b075-vomit-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "She sipped the water before suddenly turning around and throwing up again in the toilet."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Она отпила воды, а потом резко развернулась и снова вырвала в унитаз."
+            }
+          }
+        ]
+      },
+      "record_id": "049441d83e2b4cf582c8900e5db0204a",
+      "review_commit": "d41645abdc0fbbf14e210d74e8f2998e9536c302",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-13T04:19:53Z",
+      "reviewer_session_id": "chatops-independent-review-good-again-21-9cf44cf7",
+      "sequence": 76,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "c94b70d7cd9466295e40892c2559cf677cd71733f5a153a1403ca119c6607f0f",
+      "state_revision": "427d399736cb0405a40524a224318b7347826ffea394a21ffc5a7eab2592d986",
+      "supersedes_record_id": "ef3d1261de334b6aafd016406b4558ea",
+      "translation_sha256": "dba445a1e54339a213124df5066d6db51dfe6d6fd38b5eb97642bb8c816a08de",
+      "unit_id": "chapter-000021",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
