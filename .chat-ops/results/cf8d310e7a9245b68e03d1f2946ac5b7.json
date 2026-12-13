@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "request_id": "cf8d310e7a9245b68e03d1f2946ac5b7",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "741e139b876843b419ea230c1506ddee79db1a3482ae967235fdedca5669d922",
+    "record": {
+      "correction_round": 3,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Естественное положение обобщающего слова после местоимения; сохранены охват всех утраченных близких, интенсивность тоски и обращение к Финнику. Соседние реплики 29–31 подтверждают референт. Повторная проверка по сохранённому SHA-bound baseline: изменены только блоки 30, 34, 100; остальные 162 блока идентичны, 16 прежних закрытых замечаний сохранены, исходник, общие решения, 197 маркеров и форматирование неизменны.",
+            "id": "ch42-pronoun-order-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch42-pronoun-order",
+              "record_id": "906e5cbc3cfb43ad88003de20490c2b7"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I miss them all so much, Finnick."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я так по ним всем скучаю, Финник."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Калька устранена, сохранено качание головой как реакция на собственное иррационально бережное обращение с телефоном. В контексте самоирония уместна; последовательность действий не изменена. Повторная проверка по сохранённому SHA-bound baseline: изменены только блоки 30, 34, 100; остальные 162 блока идентичны, 16 прежних закрытых замечаний сохранены, исходник, общие решения, 197 маркеров и форматирование неизменны.",
+            "id": "ch42-headshake-calque-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch42-headshake-calque",
+              "record_id": "906e5cbc3cfb43ad88003de20490c2b7"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "shaking my head at myself"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "качая головой от собственной нелепости"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Грамматически цельная реплика сохраняет взаимность, обязательность и доверительный разговорный акцент Пита. Последующий риторический вопрос и реакция героини в блоке 101 согласованы. Повторная проверка по сохранённому SHA-bound baseline: изменены только блоки 30, 34, 100; остальные 162 блока идентичны, 16 прежних закрытых замечаний сохранены, исходник, общие решения, 197 маркеров и форматирование неизменны.",
+            "id": "ch42-mutual-disclosure-recheck",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch42-mutual-disclosure",
+              "record_id": "906e5cbc3cfb43ad88003de20490c2b7"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "if there is anyone to whom we should be able to verbalize these experiences, it should be each other."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "уж друг другу-то мы должны уметь рассказывать о том, что пережили."
+            }
+          }
+        ]
+      },
+      "record_id": "9b1d11d5d73f40e5a07def495168fa88",
+      "review_commit": "5637d15566265648215a4cbe86a9d12e2acfc8bf",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-13T02:39:48Z",
+      "reviewer_session_id": "chatops-reviewer-6f218d3a970a4c989bd02e75f1c34a68",
+      "sequence": 70,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "46057837ada4e07d159166e745d2b6a916d3b6b3c5286b65ccdd5c8456ad3bdf",
+      "state_revision": "c7d07b769f8e9237da4defc18a0a525e698aa4b9082ab33d54941d0cd9873c60",
+      "supersedes_record_id": "906e5cbc3cfb43ad88003de20490c2b7",
+      "translation_sha256": "336d1bab591e9dcb2a783d9d386ecf1af7d99fff50b0adb367beeed968296865",
+      "unit_id": "chapter-000043",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
