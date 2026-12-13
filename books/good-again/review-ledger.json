@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 63,
+  "next_sequence": 64,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -9202,6 +9202,261 @@
             },
             "translation_anchor": {
               "quote": "Несколько мгновений я ничего не могла с собой поделать",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "56795fdf6b9f4a8983b2e6ffa9661342",
+      "sequence": 63,
+      "unit_id": "chapter-000040",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "019b3ae6c54f03bfc4f7fc6861b2e02bcd7e897f207dc4cde5643d6588f93e6c",
+      "translation_sha256": "137b4a8e14b8d0a2d7205cd9512ce23e344dbc11f9befd3c68cc534c340abe71",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-reviewer-good-again-ch39-rereview-de49bfa3",
+      "reviewed_at": "2026-12-13T00:50:18Z",
+      "state_revision": "a733aa1c0a25e2b5a2646ce7f2b10944caf840fae2d515130550bfdc5f18f067",
+      "review_commit": "cbdc8e108cd3de4109973c09b7ab71df5843d93e",
+      "correction_round": 2,
+      "supersedes_record_id": "761e8b7720b140e0b5c4c08aa69cb78a",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "ch39-hungry-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Внезапное влечение восстановлено; контекст прикосновения и желания обнять сохранён.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "suddenly hungry for her",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "вдруг остро захотев её",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761e8b7720b140e0b5c4c08aa69cb78a",
+              "finding_id": "ch39-hungry"
+            }
+          },
+          {
+            "id": "ch39-small-talk-recheck",
+            "category": "register",
+            "severity": "minor",
+            "detail": "Разговор о пустяках передаёт попытку отвлечь собеседника без светского регистра.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "not allowing himself to be distracted by the small talk",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "не давая отвлечь себя разговором о пустяках",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761e8b7720b140e0b5c4c08aa69cb78a",
+              "finding_id": "ch39-small-talk"
+            }
+          },
+          {
+            "id": "ch39-hijacking-recheck",
+            "category": "terminology",
+            "severity": "major",
+            "detail": "Термин исправлен в блоках 67, 110 и 115: перепрограммирование сознания отделено от переродков, как и в главе 42. Новая синтаксическая неоднозначность блока 110 отражена отдельно.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "during the time of my torture and hijacking",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "во время пыток и перепрограммирования моего сознания",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761e8b7720b140e0b5c4c08aa69cb78a",
+              "finding_id": "ch39-hijacking"
+            }
+          },
+          {
+            "id": "ch39-flashbacks-recheck",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Травматические воспоминания и различие с приступом восстановлены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "my flashbacks caused by my jealousy",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "флешбэки, вызванные моей ревностью",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761e8b7720b140e0b5c4c08aa69cb78a",
+              "finding_id": "ch39-flashbacks"
+            }
+          },
+          {
+            "id": "ch39-games-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Число Игр, грамматика и разговорная интонация восстановлены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "you managed to get through two",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "а ты сумел пережить и вторые",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761e8b7720b140e0b5c4c08aa69cb78a",
+              "finding_id": "ch39-games"
+            }
+          },
+          {
+            "id": "ch39-motivation-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Степень мотивации восстановлена; следующая мысль Пита логически продолжает реплику.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "you are more motivated than most",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "ты больше многих настроен на выздоровление",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761e8b7720b140e0b5c4c08aa69cb78a",
+              "finding_id": "ch39-motivation"
+            }
+          },
+          {
+            "id": "ch39-detox-recheck",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Конкретный курс и повтор термина в ироничном возражении восстановлены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "get into a detox program here in the Capitol",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "курс детоксикации. Я ей объяснил, что мне никакая детоксикация не нужна",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761e8b7720b140e0b5c4c08aa69cb78a",
+              "finding_id": "ch39-detox"
+            }
+          },
+          {
+            "id": "ch39-dry-out-recheck",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Смысл отказа от алкоголя и разговорный регистр восстановлены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "If I dried out, there wouldn’t be enough shrinks in Panem",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Если я завяжу с выпивкой, во всём Панеме не наберётся столько мозгоправов",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761e8b7720b140e0b5c4c08aa69cb78a",
+              "finding_id": "ch39-dry-out"
+            }
+          },
+          {
+            "id": "ch39-who-told-recheck",
+            "category": "referent",
+            "severity": "major",
+            "detail": "Субъект сообщения и адресат однозначны.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Haymitch didn’t respond right away, which told me that he had.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Хеймитч не сразу ответил, и я понял, что он ей рассказал.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761e8b7720b140e0b5c4c08aa69cb78a",
+              "finding_id": "ch39-who-told"
+            }
+          },
+          {
+            "id": "ch39-words-recheck",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Тихие голоса и невозможность разобрать слова переданы без прежней кальки. Новая проблема связности предложения отражена отдельно.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the low murmur of speech just beyond my range of understanding",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "слышался тихий говор, но слов я ещё не мог разобрать",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "761e8b7720b140e0b5c4c08aa69cb78a",
+              "finding_id": "ch39-words"
+            }
+          },
+          {
+            "id": "ch39-warning-scope",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 110: обстоятельство «без всякого предупреждения» стоит внутри оборота о перепрограммировании сознания и может относиться к самому перепрограммированию, хотя оригинал однозначно описывает внезапное наступление приступа без предвестников. Вынести обстоятельство к глаголу наступления состояния, сохранив исправленный термин.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Without any warning, you entered into a hijacked state.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ты впал в состояние, вызванное перепрограммированием сознания без всякого предупреждения.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "ch39-voice-connection",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 101: после устранения кальки возникло немотивированное противопоставление описаний воздуха и звука союзом «а», затем ещё один противительный союз «но». Согласовать связь частей предложения, сохранив тихие голоса и невозможность разобрать слова.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "The air was cool and brisk, and I could hear the low murmur of speech just beyond my range of understanding.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Воздух был свежим и прохладным, а слышался тихий говор, но слов я ещё не мог разобрать.",
               "occurrence": 0
             },
             "resolves": null
