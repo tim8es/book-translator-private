@@ -62,3 +62,12 @@ The replies outstanding at 20:35 have now been checked. From the original workin
 - 34: 1–62 and 67–79 (75/207); 80 onward assigned as a continuation, not yet confirmed.
 
 120 additional draft blocks, 2,299 overall. Chapter 34's original working session reached its conversation-length limit; a replacement session was given exact source and remaining range, with no manuscript transfer. The accepted count is unchanged.
+
+## Draft inventory update (22:28 Moscow)
+
+- 25: 1–36, 40–79 and 81–82 (78/82).
+- 34: 1–62 and 67–207 (203/207). The replacement session completed 80–207; only 63–66 remain.
+- 41: 1–193, 195–200, 204–205 and 208–221 (215/221).
+- 44: 1–25, 33–110, 114–119 and 124–144 (130/144).
+
+165 additional draft blocks, 2,464 overall. Only metadata is recorded here. Drafts with missing text are not accepted. No EPUB build requested.
