@@ -32,7 +32,7 @@
 Глава 9  Five Words Peeta Only Says at Night — aimmyarrowshigh
 
 <!-- bt-block:000012 -->
-Глава 10  The Luxury и the Necessity — Devanrae
+Глава 10  The Luxury and the Necessity — Devanrae
 
 <!-- bt-block:000013 -->
 Глава 11  Worse Games to Play — Belmione
@@ -50,7 +50,7 @@
 Глава 15  After — MasonVixen
 
 <!-- bt-block:000018 -->
-Глава 16  Grey Skies и Sunshine — Dakota 423
+Глава 16  Grey Skies and Sunshine — Dakota 423
 
 <!-- bt-block:000019 -->
 Глава 17  Little Games
@@ -110,7 +110,7 @@ Shroud — ghtlovesthg
 Глава 34  The Sun Thief/When We Were Young — bubblegum1425
 
 <!-- bt-block:000038 -->
-Глава 35  Drifting Between Blue и Grey — sponsormusings
+Глава 35  Drifting Between Blue and Grey — sponsormusings
 
 <!-- bt-block:000039 -->
 Глава 36  Stockholm Syndrom — ohalaskayoung
@@ -149,7 +149,7 @@ Fandom4LLS/NightlockRecs Reader’s Choice Awards
 Глава 45  The Hunger Games: Haymitch Abernathy — Hinkeeverlark (Hinkevanabbema)
 
 <!-- bt-block:000051 -->
-Глава 46  The Lion и the Sett — alatarielgildean и On the Threshold — ghtlovesthg
+Глава 46  The Lion and the Sett — alatarielgildean и On the Threshold — ghtlovesthg
 
 <!-- bt-block:000052 -->
 **Список цитат, стихотворений, источников и музыкальных произведений для Good Again**
