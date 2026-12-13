@@ -113,3 +113,9 @@ In their original working sessions, translators prepared addressable corrections
 - Chapter 10: no new corrections.
 
 No manuscript text or draft patches are published here. The nine prepared corrections are not applied or accepted; canonically all 21 review findings remain open. There are no new complete candidates for an independent review. No changes to the book, review ledger or workflow.
+
+## Accepted-file integrity recheck
+
+At `93777d7d28c17ae42c101de1f401515541c2dba7`, the lead rehashed the actual 28 source files and 28 translation files. All SHA-256 values matched the corresponding acceptance records and current approved reviews, with distinct translator/reviewer session identifiers for all 28. No prior acceptance needs reopening for a digest mismatch. This is file integrity, not a new literary review or an EPUB test.
+
+A new addressable correction was not found for the two remaining major findings in chapter 13 (blocks 4 and 10–11). The six prepared edits remain unsubmitted. The next regular workflow event is a complete candidate with the missing text restored; no status or review was changed here.
