@@ -20,3 +20,14 @@ Noncanonical drafts were saved in the original working sessions. No translation 
 - 32: 1–31, 50–54 (36/101).
 
 353 new draft blocks, 890 in this note altogether. These are not accepted or independently reviewed chapters. As of 20:35 Moscow, follow-up replies for chapters 29 and 32 could not be verified; do not count those assignments as completed. The authoritative progress blob remains `a2ce7a5a8d455fa3de72ab256ff852249fdd99b3`.
+
+## Draft inventory update (21:26 Moscow)
+
+The replies outstanding at 20:35 have now been checked. From the original working sessions, the verified inventory by reader chapter is now:
+
+- 29: 1–30, 65–111 (77/111).
+- 32: 1–31, 50–101 (83/101; supersedes earlier line).
+- 43: 1–50, 66–69, 78–97 (74/97).
+- 46: 1–55 (55/336).
+
+253 additional blocks since the 890-block checkpoint, totaling 1,143. Inventory only: no manuscript text in this note, no full candidates accepted, and no independent review of drafts. The lead rechecked chapters 10, 12, and 13: the current reviews still require substantive corrections. All 26 numbered acceptances and both front/back matter acceptances are unchanged.
