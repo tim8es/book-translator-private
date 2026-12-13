@@ -46,3 +46,11 @@ The replies outstanding at 20:35 have now been checked. From the original workin
 - 46: add 322–336 (310/336 in total; 26 blocks are missing).
 
 310 additional draft blocks, 1,890 overall. These are still noncanonical ranges, not review receipts; the accepted count is unchanged.
+
+## Draft inventory update (22:17 Moscow)
+
+- 36: 1–11, 13–80 and 83–168 (165/168); 12 and 81–82 remain.
+- 37: 1–72 and 96–139 (116/139); 73–95 remain.
+- 45: add 183–190 (163/190 total); 121–147 remain.
+
+289 additional draft blocks, 2,179 overall. Text remains in the original sessions. The 26 numbered acceptances and both other accepted sections are unchanged.
