@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "request_id": "74d7e42cf1904cb3bf35a5dc82396e01",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "e8e6a2f48ad6528e671d556a18bd6dae407d04f6e091f7108c59079c3c8534da",
+    "record": {
+      "correction_round": 3,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Блок 64: естественная грамматическая конструкция с «ты тоже должен соблюдать определённые границы» восстанавливает прямое встречное требование Гейла. Сохранены противопоставление предыдущей реплике Пита, обязательность, резкий разговорный тон и последующие запреты. Проверены соседние блоки 62–65. Побайтовое сравнение с предыдущим проверенным артефактом подтверждает единственную замену в этой реплике; все 146 остальных блоков, 199 структурных маркеров, форматирование и 12 ранее закрытых замечаний сохранены.",
+            "id": "recheck-ch39-boundaries",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch39-boundaries-syntax",
+              "record_id": "90025d825e5a45de9cc4f79f2e0cdd40"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Well, you have some boundaries you have to respect."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ну, и ты тоже должен соблюдать определённые границы."
+            }
+          }
+        ]
+      },
+      "record_id": "1696cf65ca5e45c1bb56e065eae90b77",
+      "review_commit": "f16a9bc12c96464aa879403a2abb80058576ce37",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-13T02:08:36Z",
+      "reviewer_session_id": "chatops-reviewer-28fa10b3d65c43f7a0c2bbd7a8e241cd",
+      "sequence": 66,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "019b3ae6c54f03bfc4f7fc6861b2e02bcd7e897f207dc4cde5643d6588f93e6c",
+      "state_revision": "bab73b80e17b45277d8056e03d75687872d3ac222c74751f6538bf8635d08e13",
+      "supersedes_record_id": "90025d825e5a45de9cc4f79f2e0cdd40",
+      "translation_sha256": "798c925994941d1609a778af1155153a35125420f218d4525532d36d5ba7a9b0",
+      "unit_id": "chapter-000040",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}

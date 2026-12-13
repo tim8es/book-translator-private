@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 66,
+  "next_sequence": 67,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -9875,6 +9875,58 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "1696cf65ca5e45c1bb56e065eae90b77",
+      "sequence": 66,
+      "unit_id": "chapter-000040",
+      "outcome": "PASS",
+      "source_sha256": "019b3ae6c54f03bfc4f7fc6861b2e02bcd7e897f207dc4cde5643d6588f93e6c",
+      "translation_sha256": "798c925994941d1609a778af1155153a35125420f218d4525532d36d5ba7a9b0",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-reviewer-28fa10b3d65c43f7a0c2bbd7a8e241cd",
+      "reviewed_at": "2026-12-13T02:08:36Z",
+      "state_revision": "bab73b80e17b45277d8056e03d75687872d3ac222c74751f6538bf8635d08e13",
+      "review_commit": "f16a9bc12c96464aa879403a2abb80058576ce37",
+      "correction_round": 3,
+      "supersedes_record_id": "90025d825e5a45de9cc4f79f2e0cdd40",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-ch39-boundaries",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 64: естественная грамматическая конструкция с «ты тоже должен соблюдать определённые границы» восстанавливает прямое встречное требование Гейла. Сохранены противопоставление предыдущей реплике Пита, обязательность, резкий разговорный тон и последующие запреты. Проверены соседние блоки 62–65. Побайтовое сравнение с предыдущим проверенным артефактом подтверждает единственную замену в этой реплике; все 146 остальных блоков, 199 структурных маркеров, форматирование и 12 ранее закрытых замечаний сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Well, you have some boundaries you have to respect.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ну, и ты тоже должен соблюдать определённые границы.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "90025d825e5a45de9cc4f79f2e0cdd40",
+              "finding_id": "ch39-boundaries-syntax"
+            }
           }
         ]
       },
