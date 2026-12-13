@@ -31,3 +31,10 @@ The replies outstanding at 20:35 have now been checked. From the original workin
 - 46: 1–55 (55/336).
 
 253 additional blocks since the 890-block checkpoint, totaling 1,143. Inventory only: no manuscript text in this note, no full candidates accepted, and no independent review of drafts. The lead rechecked chapters 10, 12, and 13: the current reviews still require substantive corrections. All 26 numbered acceptances and both front/back matter acceptances are unchanged.
+
+## Draft inventory update (21:59 Moscow)
+
+- 40: 1–33 and 36–199 (197/199); 34–35 remain untranslated.
+- 46: 1–235, 237–239, 264–303 and 305–321 (295/336, supersedes earlier line); 322–336 not yet verified.
+
+437 more draft blocks since the prior checkpoint, 1,580 total. Files remain in the original working sessions; only ranges are recorded here. No chapter was accepted in this interval; final assembly remains pending.
