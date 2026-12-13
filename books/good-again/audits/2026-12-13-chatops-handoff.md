@@ -71,3 +71,35 @@ The replies outstanding at 20:35 have now been checked. From the original workin
 - 44: 1–25, 33–110, 114–119 and 124–144 (130/144).
 
 165 additional draft blocks, 2,464 overall. Only metadata is recorded here. Drafts with missing text are not accepted. No EPUB build requested.
+
+## End-of-pass reconciliation (22:37 Moscow)
+
+- 29: 1–30, 44–61 and 65–111 (95/111).
+- 43: add block 57 (75/97 total).
+- 45: add 140–144 and 146 (169/190 total).
+
+The lead verified 26/48 numbered chapters accepted, plus both front/back matter sections. Three translated chapters (10, 12, 13) still have 21 required review corrections; there are no active claims or complete candidates for review. Including the 25 blocks above, the 19 extracted chapters have 2,489/2,800 draft blocks recorded, with 311 missing from the draft inventory. This inventory does not verify prose quality or replace review.
+
+| Chapter | Missing from DRAFT inventory |
+| --- | --- |
+| 14 | 20–33 |
+| 15 | 29–38, 61, 67–70, 75 |
+| 17 | 26–35 |
+| 18 | 37, 55–60, 85–113 |
+| 21 | 4–26, 99 |
+| 23 | 81, 85–116 |
+| 25 | 37–39, 80 |
+| 29 | 31–43, 62–64 |
+| 32 | 32–49 |
+| 34 | 63–66 |
+| 35 | 83, 85–90, 92–94, 141–146, 148, 151, 153 |
+| 36 | 12, 81–82 |
+| 37 | 73–95 |
+| 40 | 34–35 |
+| 41 | 194, 201–203, 206–207 |
+| 43 | 51–56, 58–65, 70–77 |
+| 44 | 26–32, 111–113, 120–123 |
+| 45 | 121–139, 145, 147 |
+| 46 | 236, 240–263, 304 |
+
+Nearest candidate by size: chapter 40 (197/199). Continue through the existing ChatOps gates when an intact full-chapter candidate is available. No incomplete EPUB or placeholder acceptance.
