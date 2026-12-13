@@ -54,3 +54,11 @@ The replies outstanding at 20:35 have now been checked. From the original workin
 - 45: add 183–190 (163/190 total); 121–147 remain.
 
 289 additional draft blocks, 2,179 overall. Text remains in the original sessions. The 26 numbered acceptances and both other accepted sections are unchanged.
+
+## Draft inventory update (22:22 Moscow)
+
+- 21: 1–3, 27–98 and 100–109 (85/109).
+- 23: 1–80, 82–84 and 117–144 (111/144).
+- 34: 1–62 and 67–79 (75/207); 80 onward assigned as a continuation, not yet confirmed.
+
+120 additional draft blocks, 2,299 overall. Chapter 34's original working session reached its conversation-length limit; a replacement session was given exact source and remaining range, with no manuscript transfer. The accepted count is unchanged.
