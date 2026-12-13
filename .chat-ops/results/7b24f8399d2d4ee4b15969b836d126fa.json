@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "request_id": "7b24f8399d2d4ee4b15969b836d126fa",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "672b3ae06a11bfc25f4cc6d3e206bb4c6c177f65a39a26fc7866a854c8473cbc",
+    "record": {
+      "correction_round": 3,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Обстоятельство теперь однозначно относится к внезапному наступлению состояния, а не к перепрограммированию; связь со следующей фразой о физических предвестниках сохранена.",
+            "id": "recheck-ch39-warning",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch39-warning-scope",
+              "record_id": "56795fdf6b9f4a8983b2e6ffa9661342"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Without any warning, you entered into a hijacked state."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Без всякого предупреждения ты впал в состояние, вызванное перепрограммированием сознания."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Устранено ложное противопоставление воздуха и звука; сохранены оба ощущения и невозможность разобрать слова.",
+            "id": "recheck-ch39-voice",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch39-voice-connection",
+              "record_id": "56795fdf6b9f4a8983b2e6ffa9661342"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The air was cool and brisk, and I could hear the low murmur of speech just beyond my range of understanding."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Воздух был свежим и прохладным; слышался тихий говор, но слов я ещё не мог разобрать."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 64: конструкция «и тебе есть какие границы соблюдать» грамматически неестественна и ослабляет прямое встречное требование Гейла. Восстановить естественное выражение обязанности Пита также соблюдать границы, сохранив резкий ответ на предыдущее требование и последующий запрет насилия.",
+            "id": "ch39-boundaries-syntax",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Well, you have some boundaries you have to respect."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ну, и тебе есть какие границы соблюдать."
+            }
+          }
+        ]
+      },
+      "record_id": "90025d825e5a45de9cc4f79f2e0cdd40",
+      "review_commit": "995c1e1aa520e7e8817301266f16d4485380eec4",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-13T01:40:15Z",
+      "reviewer_session_id": "chatops-reviewer-7edbc5a238ca4ab98c9e0d34f61b29a7",
+      "sequence": 64,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "019b3ae6c54f03bfc4f7fc6861b2e02bcd7e897f207dc4cde5643d6588f93e6c",
+      "state_revision": "a260a29c79f9f94513ed4b00017db3b8f03cf24a4cd026676d7a9d81158f9050",
+      "supersedes_record_id": "56795fdf6b9f4a8983b2e6ffa9661342",
+      "translation_sha256": "f1acfc37355a5848b6780aa169b773d442eef4a34e3d334bd7126446ec46fa93",
+      "unit_id": "chapter-000040",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
