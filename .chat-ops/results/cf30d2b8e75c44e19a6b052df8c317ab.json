@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "request_id": "cf30d2b8e75c44e19a6b052df8c317ab",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "7c08fd5fb480dcb493810ecb3a4a3a60c9374a905fb0cd4cce87747b611c7051",
+    "record": {
+      "correction_round": 3,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Блок 71. Съёжившаяся Эффи остаётся на полу душевой кабины; сохранены положение, длительность и связь с тем, как она сползла на пол. Неестественная калька устранена; исправление соответствует разговорному повествованию Хеймитча.",
+            "id": "recheck-b071-huddled",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b071-huddled",
+              "record_id": "049441d83e2b4cf582c8900e5db0204a"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "She was still in a heap on the floor of the shower."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Она всё так же сидела на полу душевой кабины, съёжившись."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 75. Восстановлена идиоматичная безличная конструкция; сохранены глоток воды, резкий разворот, повторная рвота и место действия. Соседние действия и грубоватый внутренний голос Хеймитча не изменены. При последовательном сравнении всех 82 блоков подтверждено отсутствие регрессий ранее закрытых замечаний (19, 21, 40, 55, 64, 66, 69, 74), сохранены авторские примечания, курсив и служебные маркеры. Новых конкретных дефектов, требующих исправления, не выявлено.",
+            "id": "recheck-b075-vomit-syntax",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "b075-vomit-syntax",
+              "record_id": "049441d83e2b4cf582c8900e5db0204a"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "She sipped the water before suddenly turning around and throwing up again in the toilet."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Она отпила воды, а потом резко развернулась, и её снова вырвало в унитаз."
+            }
+          }
+        ]
+      },
+      "record_id": "717a2df514e6424f9674ba072fe10bf4",
+      "review_commit": "22db1080d88c1f4f49bf761e751ca1ff7c570d46",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-13T04:49:35Z",
+      "reviewer_session_id": "chatops-independent-review-good-again-21-a6c3b725",
+      "sequence": 78,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "c94b70d7cd9466295e40892c2559cf677cd71733f5a153a1403ca119c6607f0f",
+      "state_revision": "8bd7b39699f656999a34b95d2515743101c567a7fa9d1f23eafe7613db0973aa",
+      "supersedes_record_id": "049441d83e2b4cf582c8900e5db0204a",
+      "translation_sha256": "0bc6f98dee0c17e3a0d1b955e1c6ba50a2155c7798fa48085c28285f7c299878",
+      "unit_id": "chapter-000021",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}

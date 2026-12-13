@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 78,
+  "next_sequence": 79,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -11816,6 +11816,77 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "717a2df514e6424f9674ba072fe10bf4",
+      "sequence": 78,
+      "unit_id": "chapter-000021",
+      "outcome": "PASS",
+      "source_sha256": "c94b70d7cd9466295e40892c2559cf677cd71733f5a153a1403ca119c6607f0f",
+      "translation_sha256": "0bc6f98dee0c17e3a0d1b955e1c6ba50a2155c7798fa48085c28285f7c299878",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-independent-review-good-again-21-a6c3b725",
+      "reviewed_at": "2026-12-13T04:49:35Z",
+      "state_revision": "8bd7b39699f656999a34b95d2515743101c567a7fa9d1f23eafe7613db0973aa",
+      "review_commit": "22db1080d88c1f4f49bf761e751ca1ff7c570d46",
+      "correction_round": 3,
+      "supersedes_record_id": "049441d83e2b4cf582c8900e5db0204a",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-b071-huddled",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 71. Съёжившаяся Эффи остаётся на полу душевой кабины; сохранены положение, длительность и связь с тем, как она сползла на пол. Неестественная калька устранена; исправление соответствует разговорному повествованию Хеймитча.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "She was still in a heap on the floor of the shower.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она всё так же сидела на полу душевой кабины, съёжившись.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "049441d83e2b4cf582c8900e5db0204a",
+              "finding_id": "b071-huddled"
+            }
+          },
+          {
+            "id": "recheck-b075-vomit-syntax",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 75. Восстановлена идиоматичная безличная конструкция; сохранены глоток воды, резкий разворот, повторная рвота и место действия. Соседние действия и грубоватый внутренний голос Хеймитча не изменены. При последовательном сравнении всех 82 блоков подтверждено отсутствие регрессий ранее закрытых замечаний (19, 21, 40, 55, 64, 66, 69, 74), сохранены авторские примечания, курсив и служебные маркеры. Новых конкретных дефектов, требующих исправления, не выявлено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "She sipped the water before suddenly turning around and throwing up again in the toilet.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она отпила воды, а потом резко развернулась, и её снова вырвало в унитаз.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "049441d83e2b4cf582c8900e5db0204a",
+              "finding_id": "b075-vomit-syntax"
+            }
           }
         ]
       },
