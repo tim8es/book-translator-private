@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 74,
+  "next_sequence": 75,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -10739,6 +10739,201 @@
               "record_id": "ef1b88e030b34bca9fdfa8bececf18e5",
               "finding_id": "ch26-b079-recommendation-syntax"
             }
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "ef3d1261de334b6aafd016406b4558ea",
+      "sequence": 74,
+      "unit_id": "chapter-000021",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "c94b70d7cd9466295e40892c2559cf677cd71733f5a153a1403ca119c6607f0f",
+      "translation_sha256": "ba9666672a08751864389f8e9a470127e270880dd96b5a619ef710188a854ee6",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-reviewer-7e5a9c21b4d8430fb61c8a2e739d506f",
+      "reviewed_at": "2026-12-13T04:06:00Z",
+      "state_revision": "04dc73ecea8a0ec366e3720af9f6e43326c3020a867b29c0000426be013883e1",
+      "review_commit": "ffa9c2a722d1bcde04e5efad284d3b31c80be337",
+      "correction_round": 2,
+      "supersedes_record_id": "b8f8b00f3b1a45dfa15e4f4534c47603",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-b019",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 19. Прямое обозначение психологической травмы восстановлено, вопрос Эффи сохраняет связь с предыдущей репликой и её обвинительную интонацию. Отдельное терминологическое расхождение внутри того же блока зафиксировано новым замечанием.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I am not complex enough to be traumatized by being held in captivity",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "могли нанести мне психологическую травму?",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b8f8b00f3b1a45dfa15e4f4534c47603",
+              "finding_id": "b019-trauma"
+            }
+          },
+          {
+            "id": "recheck-b040",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 40. Восстановлены число двенадцать и нижняя граница количества.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "They have at least a dozen people who do what I do.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Там по меньшей мере двенадцать человек занимаются тем же, чем и я.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b8f8b00f3b1a45dfa15e4f4534c47603",
+              "finding_id": "b040-quantity"
+            }
+          },
+          {
+            "id": "recheck-b055",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 55. Восстановлена агентность адресата, сохранена причинная связь с дальнейшим упрёком.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Keeping me ignorant did not help me when they took me away.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "То, что ты держал меня в неведении, ничуть мне не помогло, когда меня забрали.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b8f8b00f3b1a45dfa15e4f4534c47603",
+              "finding_id": "b055-agency"
+            }
+          },
+          {
+            "id": "recheck-b064",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 64. Разговорная идиома передаёт стремление к контролю без искусственной политической коннотации; гипербола и вопрос сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I want to somehow take over and remake everything in my own image?",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "прибрать всё к рукам и переделать по своему образу и подобию?",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b8f8b00f3b1a45dfa15e4f4534c47603",
+              "finding_id": "b064-take-over"
+            }
+          },
+          {
+            "id": "recheck-b066",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 66. Устранена калька; передана неспособность сосредоточить взгляд в контексте опьянения.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Her eyes were swimming in her head at this point.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "К этому времени взгляд у неё уже блуждал, ни на чём не задерживаясь.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b8f8b00f3b1a45dfa15e4f4534c47603",
+              "finding_id": "b066-eyes"
+            }
+          },
+          {
+            "id": "recheck-b074",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 74. Переданы дурнота, нарушение равновесия, мокрая маска, пятна и обмякшие черты; описание стало естественнее, сохранив субъективное наблюдение.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "She wore the misery of her sour stomach and imbalance like a sodden mask on her face, which was becoming splotchy and slack.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Дурнота и головокружение проступили на её лице, словно промокшая маска страдания: кожа покрывалась пятнами, черты обмякали.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b8f8b00f3b1a45dfa15e4f4534c47603",
+              "finding_id": "b074-mask"
+            }
+          },
+          {
+            "id": "b019-interrogation",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Блок 19. Слово enhanced в данном эвфемистическом обозначении принудительного допроса означает усиленные, а не расширенные методы. Сохранить кавычки и иронию официального эвфемизма, не добавляя описаний применённых методов.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "“enhanced interrogation” techniques",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "«расширенные методы допроса»",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b021-surprise",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Блок 21. Оборот of all people подчёркивает неожиданность и возмущение выбором именно этого человека; русское «уж кому-кому» обычно вводит человека, которому как раз прежде всего следовало бы доверять, и без противопоставления повисает. Восстановить удивлённо-обвинительный акцент, сохранив выделение имени.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "You trusted *Plutarch Heavensbee*, of all people.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ты доверился *Плутарху Хевенсби*, уж кому-кому!",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "b069-slur",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Блок 69. Одновременная невнятность пьяной речи и крик превращены в неопределённость между бормотанием и криком. Сохранить оба признака речи, не вводя сомнение рассказчика.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "she half slurred, half screamed",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "то ли пробормотала, то ли прокричала она",
+              "occurrence": 0
+            },
+            "resolves": null
           }
         ]
       },
