@@ -8,3 +8,15 @@ This is a coordination note, not a translation, review record, build request, or
 - **Noncanonical work exists, not submitted or reviewed:** chapter 21, blocks 55–98; chapter 23, blocks 1–80 and 118–144; chapter 25, blocks 1–36, 49–79 and 81–82; chapter 41, blocks 1–193 and 213–221; chapter 44, blocks 1–25, 42–110 and 124–144. These 537 blocks are inventory only: this note contains no manuscript text, and no agent should assume their bytes are in GitHub or count their ranges as completed chapters.
 
 Resume from fresh GitHub state. For a complete candidate, use the normal ChatOps claim, exact whole-chapter translation acceptance, release, independent review and coordinator acceptance; verify receipts. Do not submit incomplete text as a translation, manufacture a PASS, or request the final EPUB until all units are accepted and independently reviewed.
+
+## Verified additional draft inventory (20:15 Moscow)
+
+Noncanonical drafts were saved in the original working sessions. No translation text, links to private sessions, review claims, or queue changes are included here. Verified ranges by reader chapter:
+
+- 14: 1–19, 34–65 (51/65).
+- 15: 1–28, 39–60, 62–66, 71–74, 76–78 (62/78).
+- 17: 1–25, 36–105 (95/105).
+- 18: 1–36, 38–54, 61–84, 114–145 (109/145).
+- 32: 1–31, 50–54 (36/101).
+
+353 new draft blocks, 890 in this note altogether. These are not accepted or independently reviewed chapters. As of 20:35 Moscow, follow-up replies for chapters 29 and 32 could not be verified; do not count those assignments as completed. The authoritative progress blob remains `a2ce7a5a8d455fa3de72ab256ff852249fdd99b3`.
