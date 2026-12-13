@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "request_id": "df99e834d41d4675bb6a827b751f5ee3",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "6762ca026d1842bf09a9cd71f01929626726879a4252d7df08c501eb8610e601",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Блок 7. Восстановлено значение достижения результата вопреки неблагоприятным шансам. Сохранён лексический повтор «шансы» из предыдущей реплики и возражение Пита.",
+            "id": "r-ch31-b007-defy-odds",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch31-b007-defy-odds",
+              "record_id": "f1428af81d95488dbe475324ef095a36"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "We’ve been defying the odds these last few months."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Последние несколько месяцев мы добиваемся своего, хотя шансы не на нашей стороне."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 37. Восстановлена агентность Пита и физическая дистанция, что согласуется с его последующим приближением в блоке 38. Интонация просьбы сохранена.",
+            "id": "r-ch31-b037-distance-agency",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch31-b037-distance-agency",
+              "record_id": "f1428af81d95488dbe475324ef095a36"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "suddenly wishing he had not put so much space between us."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "вдруг пожалев, что он отошёл от меня так далеко."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 95. Восстановлена естественная причинно-целевая связь: разговор и вопросы отвлекают внимание от ощущений при осмотре. Оба ощущения и ход событий сохранены.",
+            "id": "r-ch31-b095-distracted",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch31-b095-distracted",
+              "record_id": "f1428af81d95488dbe475324ef095a36"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "so I would be too distracted to feel"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "чтобы я не замечала ни холодного зажима, ни её осторожных манипуляций."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 115. Устранено необоснованное утверждение о первом случае оптимизма; сохранён контраст с обычным состоянием рассказчицы и её надежда.",
+            "id": "r-ch31-b115-for-once",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch31-b115-for-once",
+              "record_id": "f1428af81d95488dbe475324ef095a36"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "for once felt optimistic that things would, indeed, work out."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "на этот раз с оптимизмом подумала, что всё и правда наладится."
+            }
+          }
+        ]
+      },
+      "record_id": "26ac36ae95754473a234f1ded41cccad",
+      "review_commit": "37b2573748fd3534edd02aa16ca0e0bee1af5f06",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-13T04:49:40Z",
+      "reviewer_session_id": "chatops-rereview-good-again-32-c60e2cf7",
+      "sequence": 79,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "838aee2e3f3a46bc19ce2bab46f97636f9b07f2b140ecc7cc690ebab3f77758d",
+      "state_revision": "8bd7b39699f656999a34b95d2515743101c567a7fa9d1f23eafe7613db0973aa",
+      "supersedes_record_id": "f1428af81d95488dbe475324ef095a36",
+      "translation_sha256": "93b560b63a9f3fd8f010b6b7a40b63ea96c80dd319831be6d48b5902a88f3427",
+      "unit_id": "chapter-000032",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
