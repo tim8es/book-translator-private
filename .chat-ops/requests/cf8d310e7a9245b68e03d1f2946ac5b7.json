@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "request_id": "cf8d310e7a9245b68e03d1f2946ac5b7",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 43,
+  "session_id": "chatops-reviewer-6f218d3a970a4c989bd02e75f1c34a68",
+  "outcome": "PASS",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "ch42-pronoun-order-recheck",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Естественное положение обобщающего слова после местоимения; сохранены охват всех утраченных близких, интенсивность тоски и обращение к Финнику. Соседние реплики 29–31 подтверждают референт. Повторная проверка по сохранённому SHA-bound baseline: изменены только блоки 30, 34, 100; остальные 162 блока идентичны, 16 прежних закрытых замечаний сохранены, исходник, общие решения, 197 маркеров и форматирование неизменны.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "I miss them all so much, Finnick.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Я так по ним всем скучаю, Финник.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "906e5cbc3cfb43ad88003de20490c2b7",
+          "finding_id": "ch42-pronoun-order"
+        }
+      },
+      {
+        "id": "ch42-headshake-calque-recheck",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Калька устранена, сохранено качание головой как реакция на собственное иррационально бережное обращение с телефоном. В контексте самоирония уместна; последовательность действий не изменена. Повторная проверка по сохранённому SHA-bound baseline: изменены только блоки 30, 34, 100; остальные 162 блока идентичны, 16 прежних закрытых замечаний сохранены, исходник, общие решения, 197 маркеров и форматирование неизменны.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "shaking my head at myself",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "качая головой от собственной нелепости",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "906e5cbc3cfb43ad88003de20490c2b7",
+          "finding_id": "ch42-headshake-calque"
+        }
+      },
+      {
+        "id": "ch42-mutual-disclosure-recheck",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Грамматически цельная реплика сохраняет взаимность, обязательность и доверительный разговорный акцент Пита. Последующий риторический вопрос и реакция героини в блоке 101 согласованы. Повторная проверка по сохранённому SHA-bound baseline: изменены только блоки 30, 34, 100; остальные 162 блока идентичны, 16 прежних закрытых замечаний сохранены, исходник, общие решения, 197 маркеров и форматирование неизменны.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "if there is anyone to whom we should be able to verbalize these experiences, it should be each other.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "уж друг другу-то мы должны уметь рассказывать о том, что пережили.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "906e5cbc3cfb43ad88003de20490c2b7",
+          "finding_id": "ch42-mutual-disclosure"
+        }
+      }
+    ]
+  },
+  "source_sha256": "46057837ada4e07d159166e745d2b6a916d3b6b3c5286b65ccdd5c8456ad3bdf",
+  "translation_sha256": "336d1bab591e9dcb2a783d9d386ecf1af7d99fff50b0adb367beeed968296865",
+  "claim_sha256": "1ae2a6de959c17c3af72c430cb85650e4d0a9c80f80b80d801123fb3e7043131"
+}
