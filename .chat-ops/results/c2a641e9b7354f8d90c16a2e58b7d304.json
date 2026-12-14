@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "request_id": "c2a641e9b7354f8d90c16a2e58b7d304",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "7d2540e620a6289891c13959621f08defbfe4dfd6bfb3e16e89030d31d109b36",
+    "record": {
+      "correction_round": 1,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Название больше не привязано к мужскому роду. Сохранена интонация просьбы о добавке и открытая отсылка к финальному повтору о еде, признаниях и близости.",
+            "id": "recheck-ch2-b0-title",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch2-b0-title",
+              "record_id": "3785e99b613d43a6aabfbcb8691ac90d"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Just One More"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "## Глава 2: Ещё чуть-чуть"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранён контраст между роскошным ужином и результатом: Калеб вернулся голодным. Неестественная конструкция устранена.",
+            "id": "recheck-ch2-b2-empty-stomach",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch2-b2-empty-stomach",
+              "record_id": "3785e99b613d43a6aabfbcb8691ac90d"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "comes home from a fancy dinner with an empty stomach"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "возвращается домой с роскошного ужина, так и оставшись голодным"
+            }
+          },
+          {
+            "category": "terminology",
+            "detail": "В контексте благотворительной инициативы восстановлено значение публичного продвижения, остальные элементы перечня сохранены.",
+            "id": "recheck-ch2-b17-publicity",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch2-b17-publicity",
+              "record_id": "3785e99b613d43a6aabfbcb8691ac90d"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "fundraising, recruitment, publicity, and pooling resources"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "сборе средств, привлечении сотрудников, продвижении проекта и объединении ресурсов"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Разговорный усилитель естественно передаёт степень восторга и гиперболу оригинала.",
+            "id": "recheck-ch2-b54-hyperbole",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch2-b54-hyperbole",
+              "record_id": "3785e99b613d43a6aabfbcb8691ac90d"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "This is ridiculously good!"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Это безумно вкусно!"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сохранены длительный временной интервал, подлинность обиды и комизм авторского наблюдения; синтаксическая калька устранена.",
+            "id": "recheck-ch2-b104-aggrieved",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch2-b104-aggrieved",
+              "record_id": "3785e99b613d43a6aabfbcb8691ac90d"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Decades later, Caleb still sounds genuinely aggrieved."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Даже десятилетия спустя в голосе Калеба слышится неподдельная обида."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Пауза действия и предмет в руке сохранены, синтаксис естественен.",
+            "id": "recheck-ch2-b142-spoon",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch2-b142-spoon",
+              "record_id": "3785e99b613d43a6aabfbcb8691ac90d"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Arian’s hand pauses in mid-air, serving spoon still in it."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Рука Ариана замирает в воздухе — он всё ещё держит в ней раздаточную ложку."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Обе части образа сохранены, ошибочное деепричастие устранено. Сравнение целого файла с предыдущей версией подтверждает ровно семь целевых замен в b0, b2, b17, b54, b104, b142, b168. Остальные 190 из 197 блоков идентичны, ссылки, якоря, разметка и соседний контекст сохранены, новых регрессий нет.",
+            "id": "recheck-ch2-b168-parallelism",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "ch2-b168-parallelism",
+              "record_id": "3785e99b613d43a6aabfbcb8691ac90d"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "without an army or a drop of blood being shed"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "без армии и без единой капли пролитой крови"
+            }
+          }
+        ]
+      },
+      "record_id": "8c24d166937d42289b2c86980c890602",
+      "review_commit": "afc6db4015707d5305b9e0bcfbc6e37ce276f6b4",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewed_at": "2026-12-14T20:21:37Z",
+      "reviewer_session_id": "chatops-seven-moments-chapter2-rereview-6d2af1c8495b47b08fd62e31a7c950be",
+      "sequence": 8,
+      "source_sha256": "12eadc3c26e71680e26c90ec61d9ba556bbe21282a3dc704d77851bf41ba08e5",
+      "state_revision": "edeeb7d8cc95733f7c6a6393cfa0fcd7dca7bd6c3dc3156014d450cd18e65c95",
+      "supersedes_record_id": "3785e99b613d43a6aabfbcb8691ac90d",
+      "translation_sha256": "e685853475de37200c69d25e46f833316834a8f9c5740170a97a812ef824d0e0",
+      "unit_id": "chapter-000003",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127"
+    }
+  },
+  "error": null
+}
