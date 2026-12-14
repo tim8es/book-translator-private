@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "request_id": "d13fe4b8a5c741f4b6a2ed81390c752e",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "349c4d9760892e50038163f5bb645a555bb9c5a69da2a8bf352173a0682a6b3b",
+    "record": {
+      "correction_round": 1,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "terminology",
+            "detail": "Категория контента больше не сужена до сцен; значение исходного тега и точный адрес ссылки сохранены.",
+            "id": "recheck-preface-content-tag",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "preface-content-tag",
+              "record_id": "477fd5c1cd1347958c76fa88110e2208"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Explicit Sexual Content"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Откровенный сексуальный контент"
+            }
+          },
+          {
+            "category": "register",
+            "detail": "Восстановлена прямая отсылка к кинкам и сравнительная степень. Фэндомный регистр соответствует авторскому обращению; дополнительного усиления нет. Полный diff подтверждает только две целевые замены в b15 и b27; 31 из 33 блоков неизменны, все 33 ссылки совпадают с исходником, структура и остальные формулировки сохранены, регрессий нет.",
+            "id": "recheck-preface-kink-register",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "preface-kink-register",
+              "record_id": "477fd5c1cd1347958c76fa88110e2208"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "with some kinkier elements along the way"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "а по ходу дела появятся и кое-какие более кинковые элементы"
+            }
+          }
+        ]
+      },
+      "record_id": "9b0a6a1c02ff403b9963aaeaddc6221a",
+      "review_commit": "05046adc298977cd8e0e1eb744a61a7cbf4ff234",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewed_at": "2026-12-14T20:03:55Z",
+      "reviewer_session_id": "chatops-seven-moments-preface-rereview-bf8b4a2e73954eb9967a44c8d1a02f63",
+      "sequence": 6,
+      "source_sha256": "2e72af53e0358c20e0ce26b8c113b1abe3af6235dcba40e2d17ef6668841c34e",
+      "state_revision": "88636111ddaaf4b48d2bb466b91dcf38b648b5d3fbad05f0f4fe6a0119a26154",
+      "supersedes_record_id": "477fd5c1cd1347958c76fa88110e2208",
+      "translation_sha256": "8a241ef01a8e9ce7b59df6c4c9d18c11e1c16c41703270d5fc3e871c5fbf0801",
+      "unit_id": "chapter-000001",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127"
+    }
+  },
+  "error": null
+}
