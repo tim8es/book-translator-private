@@ -3,12 +3,12 @@
   "job_id": "f87ed216a2a54a289e23cd4b55e29c18",
   "book_slug": "seven-moments-i-feel-sexy-with-you",
   "state": "running",
-  "phase": "model-call-reserved",
+  "phase": "provider-backoff",
   "failures": 0,
   "correction_rounds": {},
   "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127",
   "source_sha256": "55f578cca6e7207ee7d26fdb61c57945c2a57d0eed1ea09f837d2056699ab490",
-  "updated_at": "2026-12-14T18:04:05.732215+00:00",
+  "updated_at": "2026-12-14T18:04:08.047481+00:00",
   "queue_snapshot": {
     "extracted": 10,
     "reviewed": 0,
@@ -16,12 +16,7 @@
     "correction_candidates": 0,
     "awaiting_promotion": 0
   },
-  "active": {
-    "role": "translator",
-    "chapter": 1,
-    "session_id": "auto-f87ed216a2a5-translator-3e711f8f",
-    "unit_id": "chapter-000001"
-  },
+  "active": null,
   "structural_helper_revision": "4c584fe5534871cd05aa851d9b7bdbfa696d0edd",
   "model_calls_started": 1,
   "prompt_context": {
@@ -39,5 +34,62 @@
     "execution_mode": "shared-structural-segments",
     "helper_revision": "4c584fe5534871cd05aa851d9b7bdbfa696d0edd",
     "batch_segment_count": 35
-  }
+  },
+  "provider_model_route": "primary",
+  "provider_call_metric": {
+    "unit_id": "chapter-000001",
+    "role": "translator",
+    "route": "primary",
+    "request_chars": 30242,
+    "outcome": "transport",
+    "duration_ms": 681
+  },
+  "provider_call_metrics": [
+    {
+      "unit_id": "chapter-000001",
+      "role": "translator",
+      "route": "primary",
+      "request_chars": 30242,
+      "outcome": "transport",
+      "duration_ms": 681
+    }
+  ],
+  "execution_metrics": {
+    "schema_version": 1,
+    "since": "2026-12-14T18:04:07.893979+00:00",
+    "api": {
+      "translator": {
+        "completed_calls": 1,
+        "errors": 1,
+        "duration_ms": 681,
+        "request_chars": 30242
+      }
+    },
+    "accepted_operations": {},
+    "runtime_revisions": {
+      "55026044d45fb1d2b7768b5c69dd9f85993bb31f": {
+        "since": "2026-12-14T18:04:07.894165+00:00",
+        "api": {
+          "translator": {
+            "completed_calls": 1,
+            "errors": 1,
+            "duration_ms": 681,
+            "request_chars": 30242
+          }
+        },
+        "accepted_operations": {}
+      }
+    }
+  },
+  "provider_retry": {
+    "chapter": 1,
+    "unit_id": "chapter-000001",
+    "role": "translator",
+    "attempts": 1,
+    "code": "transport",
+    "not_before": "2026-12-14T18:09:08.047454+00:00"
+  },
+  "last_error": "Pi model execution failed; retry at the durable provider deadline",
+  "last_error_code": "transport",
+  "blocked_unit_id": "chapter-000001"
 }
