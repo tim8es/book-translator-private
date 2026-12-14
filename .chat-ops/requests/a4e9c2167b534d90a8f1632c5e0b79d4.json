@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "request_id": "a4e9c2167b534d90a8f1632c5e0b79d4",
+  "book_slug": "seven-moments-i-feel-sexy-with-you",
+  "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+  "operation": "review-record",
+  "chapter": 1,
+  "session_id": "chatops-seven-moments-preface-reviewer-b9d7a30e52c64b18a6f4930d8e215c7a",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "preface-content-tag",
+        "category": "terminology",
+        "severity": "minor",
+        "detail": "Название тега сужает исходную категорию контента до сцен. Следует сохранить более широкое значение категории, не ограничивая её сценами; адрес ссылки оставить неизменным.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "Explicit Sexual Content",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Откровенные сексуальные сцены",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "preface-kink-register",
+        "category": "register",
+        "severity": "minor",
+        "detail": "В авторском предупреждении сравнительная характеристика отсылает именно к кинкам, а не просто к пикантности или необычности. Сохранить прямое обозначение характера контента и сравнительную степень, не усиливая откровенность сверх оригинала.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "with some kinkier elements along the way",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "а по ходу дела появятся и кое-какие более пикантные, нестандартные элементы",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "2e72af53e0358c20e0ce26b8c113b1abe3af6235dcba40e2d17ef6668841c34e",
+  "translation_sha256": "db4e2346664c14e5c71cb0ed64943af12e8f7d5c9db6587bf949a4f8074065a2",
+  "claim_sha256": "8fa7314d7d128d21a4a77b089ef6dbfd68b37fcded3cbb2966316b1206b5283f"
+}
