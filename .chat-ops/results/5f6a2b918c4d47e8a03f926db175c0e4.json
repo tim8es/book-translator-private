@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "request_id": "5f6a2b918c4d47e8a03f926db175c0e4",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "c79e98697f11a0f225d108110ba6c424ac0f8c4507ae9aa346158217477606d5",
+    "record": {
+      "correction_round": 2,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "structure",
+            "detail": "Повторная сверка b256 с оригиналом: лишнее начальное тире и следующий пробел удалены, срок в несколько недель и остальная реплика сохранены. Весь новый файл побайтно равен предыдущему после единственной этой замены; 302 из 303 блоков неизменны, все 15 ранее закрытых якорей сохранены, исходник, глоссарий, руководство стиля, ссылки и выделения неизменны. Регрессий не обнаружено.",
+            "id": "recheck-appendix-b256-dash",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "appendix-b256-double-dash",
+              "record_id": "9a7841094bcd4f34a62a4fbcdc2029fc"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "“Neither did I, until a few weeks ago.”"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "— Ещё несколько недель назад я тоже не знал."
+            }
+          }
+        ]
+      },
+      "record_id": "0db035988fc34969b8cebfc6b357bd8e",
+      "review_commit": "96ff134b6450d89d2787c8d4a2ca8c9b1ce85268",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewed_at": "2026-12-14T19:59:07Z",
+      "reviewer_session_id": "chatops-seven-moments-appendix-final-review-6cfae5d2b13a4f9e8c027b6319d4e5a0",
+      "sequence": 5,
+      "source_sha256": "f45be185d626201e2c2ee2d6a586bbb673444f33cb67b583f9cee7d673e0167a",
+      "state_revision": "5883386f82bbcc32bb4d5faa69d1be4afa4c7b9332324a7e8f10b1d8a3ee7a06",
+      "supersedes_record_id": "9a7841094bcd4f34a62a4fbcdc2029fc",
+      "translation_sha256": "34fa6db6990c83bfc9e7cf6ef553bac87e4b1f8be31c1582cc96f3a9bbb00a86",
+      "unit_id": "chapter-000009",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127"
+    }
+  },
+  "error": null
+}

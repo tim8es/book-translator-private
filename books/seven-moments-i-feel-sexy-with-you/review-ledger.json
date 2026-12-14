@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "seven-moments-i-feel-sexy-with-you",
-  "next_sequence": 5,
+  "next_sequence": 6,
   "records": [
     {
       "record_id": "99d46c69ef164763a91cb37ae7e97846",
@@ -687,6 +687,54 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "0db035988fc34969b8cebfc6b357bd8e",
+      "sequence": 5,
+      "unit_id": "chapter-000009",
+      "outcome": "PASS",
+      "source_sha256": "f45be185d626201e2c2ee2d6a586bbb673444f33cb67b583f9cee7d673e0167a",
+      "translation_sha256": "34fa6db6990c83bfc9e7cf6ef553bac87e4b1f8be31c1582cc96f3a9bbb00a86",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewer_session_id": "chatops-seven-moments-appendix-final-review-6cfae5d2b13a4f9e8c027b6319d4e5a0",
+      "reviewed_at": "2026-12-14T19:59:07Z",
+      "state_revision": "5883386f82bbcc32bb4d5faa69d1be4afa4c7b9332324a7e8f10b1d8a3ee7a06",
+      "review_commit": "96ff134b6450d89d2787c8d4a2ca8c9b1ce85268",
+      "correction_round": 2,
+      "supersedes_record_id": "9a7841094bcd4f34a62a4fbcdc2029fc",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "recheck-appendix-b256-dash",
+            "category": "structure",
+            "severity": "minor",
+            "detail": "Повторная сверка b256 с оригиналом: лишнее начальное тире и следующий пробел удалены, срок в несколько недель и остальная реплика сохранены. Весь новый файл побайтно равен предыдущему после единственной этой замены; 302 из 303 блоков неизменны, все 15 ранее закрытых якорей сохранены, исходник, глоссарий, руководство стиля, ссылки и выделения неизменны. Регрессий не обнаружено.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "“Neither did I, until a few weeks ago.”",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "— Ещё несколько недель назад я тоже не знал.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "9a7841094bcd4f34a62a4fbcdc2029fc",
+              "finding_id": "appendix-b256-double-dash"
+            }
           }
         ]
       }
