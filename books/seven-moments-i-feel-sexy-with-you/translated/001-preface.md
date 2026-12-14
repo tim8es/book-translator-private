@@ -29,7 +29,7 @@
 
 Дополнительные теги:
 
-[Откровенные сексуальные сцены](https://archiveofourown.org/tags/Explicit%20Sexual%20Content), [Ненормативная лексика](https://archiveofourown.org/tags/Explicit%20Language), [Анальный секс](https://archiveofourown.org/tags/Anal%20Sex), [Анилингус](https://archiveofourown.org/tags/Rimming), [Секс](https://archiveofourown.org/tags/Sex), [Фроттаж](https://archiveofourown.org/tags/Frottage), [Порно с сюжетом](https://archiveofourown.org/tags/Porn%20with%20Plot), [Порно с чувствами](https://archiveofourown.org/tags/Porn%20with%20Feelings), [Секс по веб-камере/видеосвязи](https://archiveofourown.org/tags/Webcam*s*Video%20Chat%20Sex), [Домашняя жизнь](https://archiveofourown.org/tags/domestic%20life), [Смена ролей](https://archiveofourown.org/tags/Role%20Reversal), [Анальная стимуляция пальцами](https://archiveofourown.org/tags/Anal%20Fingering), [Секс без презерватива](https://archiveofourown.org/tags/Barebacking), [Ревность](https://archiveofourown.org/tags/Jealousy), [Похоть](https://archiveofourown.org/tags/Lust), [Шутливые перепалки](https://archiveofourown.org/tags/Banter), [Ссоры](https://archiveofourown.org/tags/Arguing)
+[Откровенный сексуальный контент](https://archiveofourown.org/tags/Explicit%20Sexual%20Content), [Ненормативная лексика](https://archiveofourown.org/tags/Explicit%20Language), [Анальный секс](https://archiveofourown.org/tags/Anal%20Sex), [Анилингус](https://archiveofourown.org/tags/Rimming), [Секс](https://archiveofourown.org/tags/Sex), [Фроттаж](https://archiveofourown.org/tags/Frottage), [Порно с сюжетом](https://archiveofourown.org/tags/Porn%20with%20Plot), [Порно с чувствами](https://archiveofourown.org/tags/Porn%20with%20Feelings), [Секс по веб-камере/видеосвязи](https://archiveofourown.org/tags/Webcam*s*Video%20Chat%20Sex), [Домашняя жизнь](https://archiveofourown.org/tags/domestic%20life), [Смена ролей](https://archiveofourown.org/tags/Role%20Reversal), [Анальная стимуляция пальцами](https://archiveofourown.org/tags/Anal%20Fingering), [Секс без презерватива](https://archiveofourown.org/tags/Barebacking), [Ревность](https://archiveofourown.org/tags/Jealousy), [Похоть](https://archiveofourown.org/tags/Lust), [Шутливые перепалки](https://archiveofourown.org/tags/Banter), [Ссоры](https://archiveofourown.org/tags/Arguing)
 
 Язык:
 
@@ -56,7 +56,7 @@
 
 Видимо, я просто не могу надолго оставить этих мальчиков в покое. 😭 И пока богиня вдохновения не решила окончательно меня бросить, лучше уж сразу взяться за перо и дать волю воображению, пока оно ещё настойчиво требует, чтобы его услышали.
 
-Для начала самое важное: этот сборник будет очень, очень взрослым и откровенным, а по ходу дела появятся и кое-какие более пикантные, нестандартные элементы. Так я и задумывала с самого начала, так что пусть это будет небольшим предупреждением для тех, кто, возможно, предпочтёт не читать дальше.
+Для начала самое важное: этот сборник будет очень, очень взрослым и откровенным, а по ходу дела появятся и кое-какие более кинковые элементы. Так я и задумывала с самого начала, так что пусть это будет небольшим предупреждением для тех, кто, возможно, предпочтёт не читать дальше.
 
 Честно говоря, я всё ещё наслаждаюсь послевкусием прошлой истории, всеми комментариями и всей любовью, которыми вы, замечательные люди, меня одарили. Они всё ещё время от времени появляются в моём почтовом ящике, и мне действительно нравится возвращаться к ним и перечитывать их снова и снова. Обещаю ответить на каждый с таким же уважением и энтузиазмом — только дайте мне немного времени. ❤️
 
