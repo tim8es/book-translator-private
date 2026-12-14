@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "request_id": "9c27f3b8a1e04d62b58e90f4c6a137d5",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "184788b07e4830331eb3ecbc93f8cbc4da54833539bd9eec18a0212381c2745b",
+    "record": {
+      "correction_round": 3,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Синтаксическая калька устранена. Сохранены простота действия для Ариана и смысл обращения за ответной услугой; в соседних абзацах сохраняется контраст между его восприятием помощи и реакцией мужа.",
+            "id": "r4-p025-style",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "p025-style",
+              "record_id": "3eb4f9d812d0401caa5ed1e69284861a"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "it was simply a matter of calling in a favour"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ариану достаточно было попросить об ответной услуге."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественный оборот устранён. Сохранены поворот к собеседнику, небольшая степень неожиданности и растерянности; соседнее объяснение реакции согласуется с оригиналом. Новая причина или усиление эмоции не добавлены.",
+            "id": "r4-p137-style",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "p137-style",
+              "record_id": "3eb4f9d812d0401caa5ed1e69284861a"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Arian turns towards him, caught slightly off guard."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ариан поворачивается к нему, слегка растерявшись."
+            }
+          }
+        ]
+      },
+      "record_id": "3021d9186d5a4a70978d4263d2564eb9",
+      "review_commit": "fdb552de472e4d3326fdef12989b7c39b0c9d9fc",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewed_at": "2026-12-14T22:14:27Z",
+      "reviewer_session_id": "chatops-seven-moments-ch06-review-r4-e4b7a156",
+      "sequence": 12,
+      "source_sha256": "641982165874b006e645a07ec5c54555aaee7fb66274662f0179b208cca9c9ea",
+      "state_revision": "e6016361de02120d0bfe033835eb97875664ee0dcd01240161ad508a3d3c613c",
+      "supersedes_record_id": "3eb4f9d812d0401caa5ed1e69284861a",
+      "translation_sha256": "ecb7d9d5faaad8afd26ae28028bc9545cd635c96e1bb632ad97e2e3115a628ad",
+      "unit_id": "chapter-000007",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127"
+    }
+  },
+  "error": null
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "seven-moments-i-feel-sexy-with-you",
-  "next_sequence": 12,
+  "next_sequence": 13,
   "records": [
     {
       "record_id": "99d46c69ef164763a91cb37ae7e97846",
@@ -1597,6 +1597,73 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "3021d9186d5a4a70978d4263d2564eb9",
+      "sequence": 12,
+      "unit_id": "chapter-000007",
+      "outcome": "PASS",
+      "source_sha256": "641982165874b006e645a07ec5c54555aaee7fb66274662f0179b208cca9c9ea",
+      "translation_sha256": "ecb7d9d5faaad8afd26ae28028bc9545cd635c96e1bb632ad97e2e3115a628ad",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewer_session_id": "chatops-seven-moments-ch06-review-r4-e4b7a156",
+      "reviewed_at": "2026-12-14T22:14:27Z",
+      "state_revision": "e6016361de02120d0bfe033835eb97875664ee0dcd01240161ad508a3d3c613c",
+      "review_commit": "fdb552de472e4d3326fdef12989b7c39b0c9d9fc",
+      "correction_round": 3,
+      "supersedes_record_id": "3eb4f9d812d0401caa5ed1e69284861a",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "r4-p025-style",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Синтаксическая калька устранена. Сохранены простота действия для Ариана и смысл обращения за ответной услугой; в соседних абзацах сохраняется контраст между его восприятием помощи и реакцией мужа.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "it was simply a matter of calling in a favour",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ариану достаточно было попросить об ответной услуге.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "3eb4f9d812d0401caa5ed1e69284861a",
+              "finding_id": "p025-style"
+            }
+          },
+          {
+            "id": "r4-p137-style",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неестественный оборот устранён. Сохранены поворот к собеседнику, небольшая степень неожиданности и растерянности; соседнее объяснение реакции согласуется с оригиналом. Новая причина или усиление эмоции не добавлены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "Arian turns towards him, caught slightly off guard.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Ариан поворачивается к нему, слегка растерявшись.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "3eb4f9d812d0401caa5ed1e69284861a",
+              "finding_id": "p137-style"
+            }
           }
         ]
       }
