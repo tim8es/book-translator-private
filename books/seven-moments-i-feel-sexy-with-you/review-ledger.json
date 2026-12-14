@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "seven-moments-i-feel-sexy-with-you",
-  "next_sequence": 4,
+  "next_sequence": 5,
   "records": [
     {
       "record_id": "99d46c69ef164763a91cb37ae7e97846",
@@ -623,6 +623,67 @@
             },
             "translation_anchor": {
               "quote": "— — Ещё несколько недель назад я тоже не знал.",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "477fd5c1cd1347958c76fa88110e2208",
+      "sequence": 4,
+      "unit_id": "chapter-000001",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "2e72af53e0358c20e0ce26b8c113b1abe3af6235dcba40e2d17ef6668841c34e",
+      "translation_sha256": "db4e2346664c14e5c71cb0ed64943af12e8f7d5c9db6587bf949a4f8074065a2",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewer_session_id": "chatops-seven-moments-preface-reviewer-b9d7a30e52c64b18a6f4930d8e215c7a",
+      "reviewed_at": "2026-12-14T19:55:45Z",
+      "state_revision": "5883386f82bbcc32bb4d5faa69d1be4afa4c7b9332324a7e8f10b1d8a3ee7a06",
+      "review_commit": "3ab2d1192a331e1e10e78734f5b44c81aff76d1c",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "preface-content-tag",
+            "category": "terminology",
+            "severity": "minor",
+            "detail": "Название тега сужает исходную категорию контента до сцен. Следует сохранить более широкое значение категории, не ограничивая её сценами; адрес ссылки оставить неизменным.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Explicit Sexual Content",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Откровенные сексуальные сцены",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "preface-kink-register",
+            "category": "register",
+            "severity": "minor",
+            "detail": "В авторском предупреждении сравнительная характеристика отсылает именно к кинкам, а не просто к пикантности или необычности. Сохранить прямое обозначение характера контента и сравнительную степень, не усиливая откровенность сверх оригинала.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "with some kinkier elements along the way",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "а по ходу дела появятся и кое-какие более пикантные, нестандартные элементы",
               "occurrence": 0
             },
             "resolves": null
