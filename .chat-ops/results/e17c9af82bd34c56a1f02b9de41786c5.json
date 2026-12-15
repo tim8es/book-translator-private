@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "request_id": "e17c9af82bd34c56a1f02b9de41786c5",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "4c43fe64b527d62b68ab5f96cfbb74331f6cd7f81c4df24cfcce626e1644858b",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "omission",
+            "detail": "Служебные английские слова авторства песни оставлены непереведёнными. Название и имя группы можно сохранить в оригинале, но перевести вводную атрибуцию.",
+            "id": "p029-untranslated",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "from *Please Please Please, Let Me Get What I Want* by The Smiths"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "from *Please Please Please, Let Me Get What I Want* by The Smiths"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Синтаксически неудачное сравнение роли с человеком. Сохранить образ молчаливого часового: «хотя он скорее был молчаливым часовым, чем собеседником» не подходит, поскольку сужает исходник; лучше «хотя был скорее молчаливым часовым, чем кем-либо ещё» либо «в сущности, лишь молчаливым часовым».",
+            "id": "p048-sentinel",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "more as a quiet sentinel than anything else"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "скорее в роли молчаливого часового, чем кого-либо ещё"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В оригинале шутливый образ двух урчащих животов (Пит и Хеймитч), а не несколько урчаний в одном животе; восстановить множественность носителей голода.",
+            "id": "p052-stomachs",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a couple of rumbling stomachs"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "несколько урчаний в животе"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Идиома nothing X can't resolve означает, что даже эту проблему можно решить указанными средствами. Русское «не справились бы разве что» меняет смысл шутки на противоположный. Восстановить утверждение о разрешимости, сохранив иронию о десятилетиях психотерапии.",
+            "id": "p061-joke",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "nothing a bit of medication and decades of therapy can’t resolve"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "таким, с которым не справились бы разве что пара лекарств да несколько десятилетий психотерапии"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«Обратим тебе на пользу» и «в более гибкой обстановке» создают случайную кальку в речи врача. Естественно передать использование художественного дара пациента и возможность проводить сеансы в более свободном формате без изменения медицинского смысла.",
+            "id": "p077-art-therapy",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "use your gift of drawing and painting in your favor and use art therapy to continue our sessions in a more flexible setting"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "обратим тебе на пользу твой дар рисовать и писать картины и прибегнем к арт-терапии, чтобы продолжать сеансы в более гибкой обстановке"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В контексте предшествующего обещания не подвергать Китнисс опасности условие выписки состоит в том, что Пит перестанет быть опасен для неё. «Безопасно вернуться» смещает смысл к безопасности самого возвращения. Уточнить адресата безопасности, сохранив неопределённость срока.",
+            "id": "p092-safe",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "As soon as I’m safe to come back home to you."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Как только смогу безопасно вернуться к тебе домой."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Врач противопоставляет описание событий, пережитых Питом, его нежеланию раскрывать чувства по поводу этих событий. Русское «описываешь свои переживания» смешивает обе стороны противопоставления. Передать первое как описание того, что с ним произошло, не меняя второе.",
+            "id": "p112-experiences",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "You are very good at describing your experiences but not particularly generous about the way you feel about them"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ты очень хорошо описываешь свои переживания, но не особенно щедр на слова о том, что при этом чувствуешь"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«Не попробуй» звучит как запрет или угроза, а врач противопоставляет попытку обязательному действию. Сохранить короткие категоричные фразы, например «Не пытайся. Сделай.»",
+            "id": "p148-imperative",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Not try.  Do."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Не попробуй. Сделай."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«Предоставлял Китнисс рассказывать» — ненормативная лексическая сочетаемость в живой исповедальной речи. Передать, что Пит давал ей рассказывать или слушал её рассказ, без канцеляризма.",
+            "id": "p152-narration",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "and so I let Katniss tell me about our garden"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "и я предоставлял Китнисс рассказывать о нашем огороде"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Грамматическая ошибка: «мне умудрилось» вместо конструкции с личным субъектом. Восстановить субъект Пит в первом лице: «Я умудрился уронить…».",
+            "id": "p155-dropped",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I had managed to drop an entire batch of frosted cookies on the floor"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Мне умудрилось уронить на пол целую партию покрытого глазурью печенья"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Грамматически неправильная придаточная конструкция. Передать, что герой не помнит, как нарисовал именно эти два рисунка.",
+            "id": "p155-drawings",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "There were two drawings that I didn’t remember creating."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Там были два рисунка, которых я не помнил, чтобы рисовал."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Повтор той же грамматической ошибки с другим самостоятельным предложением; исправить, сохранив указание на первый рисунок, создание которого он не помнит.",
+            "id": "p169-drawing",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It was the first one I didn’t remember creating."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Это был первый рисунок, которого я не помнил, чтобы рисовал."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Вежливое приглашение врача рассказать, что изображено, заменено проверкой способности «если сможешь». Сохранить мягкое побуждение, например «Опиши, пожалуйста».",
+            "id": "p170-invitation",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Narrate it, if you will."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Расскажи об этом, если сможешь."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Глагол «пересказать» требует винительного падежа в этой конструкции; естественнее передать невозможность воспроизвести сами события, не заменяя память о чувствах памятью о фактах.",
+            "id": "p177-case",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "even though I could not recount these events"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "хотя я не мог пересказать этих событий"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Врач спрашивает Пита, почему именно Пит диссоциирует в отношениях с Китнисс. Русское «диссоциация происходит с Китнисс» приписывает симптом Китнисс и разрушает причинно-психологическую связь с последующим ответом Пита. Восстановить субъект: «Почему у тебя происходит диссоциация рядом с Китнисс?»",
+            "id": "p183-subject",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Why dissociate with Katniss?"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Почему диссоциация происходит с Китнисс?"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В оригинале говорится о моменте, когда обоих выбрали на Жатве для участия в Играх. «Выпала наша Жатва» не выражает факт отбора и неидиоматично. Восстановить «до того, как нас выбрали на Жатве», сохранив следующую временную границу.",
+            "id": "p189-reaping",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "before we got reaped"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "пока не выпала наша Жатва"
+            }
+          }
+        ]
+      },
+      "record_id": "3690a988743f42389a3d685f2c8e4b73",
+      "review_commit": "1c2254a0785ba2ffab2bcb8c3cb24c821ca7770c",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-15T21:12:46Z",
+      "reviewer_session_id": "chatops-good-again-reviewer-ch41-20261215-7c49a831b20d4fae9e16d260b3518c74",
+      "sequence": 82,
+      "source_sha256": "19100a82e425395a708f7ae494b5a71d4cdf57a280f48dc8f5af86949f9ee5ac",
+      "state_revision": "c1ec386b4c3495ac6932321d5f706e76b19f091d95451645f4326446906a264d",
+      "supersedes_record_id": null,
+      "translation_sha256": "0fec14e65bb2f127c7322241fdeaf6a82cecf2cdbd8deb9b34131c28bedbe97d",
+      "unit_id": "chapter-000041",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
