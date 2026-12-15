@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 84,
+  "next_sequence": 85,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -12979,6 +12979,73 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "206a0f11be11456ab4bca45ac3765572",
+      "sequence": 84,
+      "unit_id": "chapter-000041",
+      "outcome": "PASS",
+      "source_sha256": "19100a82e425395a708f7ae494b5a71d4cdf57a280f48dc8f5af86949f9ee5ac",
+      "translation_sha256": "aa6586d86a07d76d860a4c13b4284906541bde2f7c10c3f522625de6379574bc",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-reviewer-ch41-r3-20261216-be4903a7c21d48f6a591e8326d04bf75",
+      "reviewed_at": "2026-12-15T21:31:56Z",
+      "state_revision": "13ac83992c4cf2d789f794c43bb7a19ec703689339eb80c803e45242303dce95",
+      "review_commit": "5329139cb4b00fea6af29f97c4f40bd709911cf2",
+      "correction_round": 2,
+      "supersedes_record_id": "a19511dcded242c49d585ec38f35198d",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "r3-p060-treatable",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлено значение возможности лечения без подразумеваемой гарантии полного излечения. В контексте предыдущего пояснения и следующей осторожной реплики доктора смысл, вопросительная интонация и надежда Пита сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "So I’m treatable?",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Значит, это поддаётся лечению?",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a19511dcded242c49d585ec38f35198d",
+              "finding_id": "r2-p060-treatable"
+            }
+          },
+          {
+            "id": "r3-p111-frequency",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлено резкое учащение кошмаров, эмоциональная сила передана словами «мучить» и «куда чаще». Остальные предложения блока, логика терапии и наблюдения Пита сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "though my nightmares multiplied with a vengeance",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "хотя кошмары стали мучить меня куда чаще",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "a19511dcded242c49d585ec38f35198d",
+              "finding_id": "r2-p111-frequency"
+            }
           }
         ]
       }
