@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "request_id": "d827c4b6e50a4193b72f06c9a31d85ef",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 41,
+  "session_id": "chatops-good-again-reviewer-ch41-r3-20261216-be4903a7c21d48f6a591e8326d04bf75",
+  "outcome": "PASS",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "r3-p060-treatable",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Восстановлено значение возможности лечения без подразумеваемой гарантии полного излечения. В контексте предыдущего пояснения и следующей осторожной реплики доктора смысл, вопросительная интонация и надежда Пита сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "occurrence": 0,
+          "quote": "So I’m treatable?"
+        },
+        "translation_anchor": {
+          "quote": "Значит, это поддаётся лечению?",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "a19511dcded242c49d585ec38f35198d",
+          "finding_id": "r2-p060-treatable"
+        }
+      },
+      {
+        "id": "r3-p111-frequency",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Восстановлено резкое учащение кошмаров, эмоциональная сила передана словами «мучить» и «куда чаще». Остальные предложения блока, логика терапии и наблюдения Пита сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "occurrence": 0,
+          "quote": "though my nightmares multiplied with a vengeance"
+        },
+        "translation_anchor": {
+          "quote": "хотя кошмары стали мучить меня куда чаще",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "a19511dcded242c49d585ec38f35198d",
+          "finding_id": "r2-p111-frequency"
+        }
+      }
+    ]
+  },
+  "source_sha256": "19100a82e425395a708f7ae494b5a71d4cdf57a280f48dc8f5af86949f9ee5ac",
+  "translation_sha256": "aa6586d86a07d76d860a4c13b4284906541bde2f7c10c3f522625de6379574bc",
+  "claim_sha256": "424850fd323fb7c4276f6fcb8bffbc510619146524db611d33b0b35a37fd76dd"
+}
