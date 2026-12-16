@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "request_id": "e4b9c107a25f4d3b8c6e701f925ad843",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "a333f0b517241e658404bf51c47eadb8826ba70c4d51192f70e7cf59f7411cf5",
+    "record": {
+      "correction_round": 4,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Восстановлено отрицание и усилие героя удержаться от бегства. Исходная логика и эмоциональная сила сохранены.",
+            "id": "r4-p030-negation",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "r3-p030-negation",
+              "record_id": "c926461f812143b3bb68fd3cd47b7d81"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "It was all I could do to not run as far away as I could get from the evidence of my brutality."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я едва удерживался от того, чтобы убежать как можно дальше от свидетельства собственной жестокости."
+            }
+          },
+          {
+            "category": "referent",
+            "detail": "Восстановлена направленность обусловливания на конкретного человека и тождество референта. «Запрограммировали» в контексте насильственного обусловливания Пита уместно.",
+            "id": "r4-p124-conditioned-target",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "r3-p124-conditioned-target",
+              "record_id": "c926461f812143b3bb68fd3cd47b7d81"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a person conditioned to kill another person can possibly be any good for that person."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "человек, которого запрограммировали убить другого человека, может принести этому самому человеку хоть что-то хорошее."
+            }
+          },
+          {
+            "category": "register",
+            "detail": "Восстановлен лукавый оттенок внутренней реплики без добавления недоброжелательности.",
+            "id": "r4-p144-wickedly-tone",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "r3-p144-wickedly-tone",
+              "record_id": "c926461f812143b3bb68fd3cd47b7d81"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I thought wickedly to myself."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "с лукавством подумал я про себя."
+            }
+          },
+          {
+            "category": "omission",
+            "detail": "В обеих версиях сонета (блоки 21 и 160) опущен эпитет rosy при губах и щеках. Он обозначает цветущую молодость и связывает физическую красоту с последующим образом серпа Времени. Восстановить эпитет в обоих повторениях, сохранив ранее исправленное значение Time’s fool. Дефект присутствовал до последней корректировки.",
+            "id": "r4-p021-rosy",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "<!-- bt-block:000021 -->\n<!-- bt-inline:000001:start -->\n    *Love's not Time's fool, though rosy lips and cheeks*\n  <!-- bt-inline:000001:end -->"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "<!-- bt-block:000021 -->\n<!-- bt-inline:000001:start -->\n    *Любовь не игрушка Времени, хоть губы и щёки*\n  <!-- bt-inline:000001:end -->"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Soothing характеризует успокаивающее ощущение от соприкосновения с тёплым виском; «успокоенному» приписывает успокоение самому виску, что также создаёт неестественное сочетание. Восстановить активное успокаивающее воздействие тепла/прикосновения на рассказчика. Дефект не является регрессией последней корректировки.",
+            "id": "r4-p033-soothing",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "now warm and soothing from the heat of the fireplace."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "уже согретому и успокоенному теплом камина."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Ненормативное расположение предлога в сочетании «за друг друга». В литературном русском взаимное местоимение с предлогом оформляется «друг за друга». Исправить грамматику реплики, сохранив взаимность принятия решений. Дефект присутствовал в прежнем кандидате.",
+            "id": "r4-p047-reciprocal",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "We’ve done that enough."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Мы уже достаточно за друг друга решали."
+            }
+          }
+        ]
+      },
+      "record_id": "de2223b9e1f14d8e8faa638829e49aad",
+      "review_commit": "507480a8714d0c67d38840bfbdb702a657d5ed51",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-16T06:28:41Z",
+      "reviewer_session_id": "chatops-good-again-reviewer-ch35-r4-20261216-f37ac815b9e24d6c8a401e527dc93b60",
+      "sequence": 88,
+      "source_sha256": "0bbf3027b1b7be323359a0443adf77a732234abc216516ab03fe893aa6f7e392",
+      "state_revision": "b340d4a9ed9c5a3092eb69a467040994893a578d4437431bc6fcf66a26850d94",
+      "supersedes_record_id": "c926461f812143b3bb68fd3cd47b7d81",
+      "translation_sha256": "ae9ef6818127c71a6b21d97c583a8334f6e21b6425b4d481d18a789c9a2cbf75",
+      "unit_id": "chapter-000035",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}

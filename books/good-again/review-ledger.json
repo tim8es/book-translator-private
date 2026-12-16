@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 88,
+  "next_sequence": 89,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -13598,6 +13598,140 @@
             },
             "translation_anchor": {
               "quote": "со злорадством подумал я про себя.",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "de2223b9e1f14d8e8faa638829e49aad",
+      "sequence": 88,
+      "unit_id": "chapter-000035",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "0bbf3027b1b7be323359a0443adf77a732234abc216516ab03fe893aa6f7e392",
+      "translation_sha256": "ae9ef6818127c71a6b21d97c583a8334f6e21b6425b4d481d18a789c9a2cbf75",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-reviewer-ch35-r4-20261216-f37ac815b9e24d6c8a401e527dc93b60",
+      "reviewed_at": "2026-12-16T06:28:41Z",
+      "state_revision": "b340d4a9ed9c5a3092eb69a467040994893a578d4437431bc6fcf66a26850d94",
+      "review_commit": "507480a8714d0c67d38840bfbdb702a657d5ed51",
+      "correction_round": 4,
+      "supersedes_record_id": "c926461f812143b3bb68fd3cd47b7d81",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "r4-p030-negation",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Восстановлено отрицание и усилие героя удержаться от бегства. Исходная логика и эмоциональная сила сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "It was all I could do to not run as far away as I could get from the evidence of my brutality.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я едва удерживался от того, чтобы убежать как можно дальше от свидетельства собственной жестокости.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "c926461f812143b3bb68fd3cd47b7d81",
+              "finding_id": "r3-p030-negation"
+            }
+          },
+          {
+            "id": "r4-p124-conditioned-target",
+            "category": "referent",
+            "severity": "major",
+            "detail": "Восстановлена направленность обусловливания на конкретного человека и тождество референта. «Запрограммировали» в контексте насильственного обусловливания Пита уместно.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "a person conditioned to kill another person can possibly be any good for that person.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "человек, которого запрограммировали убить другого человека, может принести этому самому человеку хоть что-то хорошее.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "c926461f812143b3bb68fd3cd47b7d81",
+              "finding_id": "r3-p124-conditioned-target"
+            }
+          },
+          {
+            "id": "r4-p144-wickedly-tone",
+            "category": "register",
+            "severity": "minor",
+            "detail": "Восстановлен лукавый оттенок внутренней реплики без добавления недоброжелательности.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I thought wickedly to myself.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "с лукавством подумал я про себя.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "c926461f812143b3bb68fd3cd47b7d81",
+              "finding_id": "r3-p144-wickedly-tone"
+            }
+          },
+          {
+            "id": "r4-p021-rosy",
+            "category": "omission",
+            "severity": "minor",
+            "detail": "В обеих версиях сонета (блоки 21 и 160) опущен эпитет rosy при губах и щеках. Он обозначает цветущую молодость и связывает физическую красоту с последующим образом серпа Времени. Восстановить эпитет в обоих повторениях, сохранив ранее исправленное значение Time’s fool. Дефект присутствовал до последней корректировки.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "<!-- bt-block:000021 -->\n<!-- bt-inline:000001:start -->\n    *Love's not Time's fool, though rosy lips and cheeks*\n  <!-- bt-inline:000001:end -->",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "<!-- bt-block:000021 -->\n<!-- bt-inline:000001:start -->\n    *Любовь не игрушка Времени, хоть губы и щёки*\n  <!-- bt-inline:000001:end -->",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "r4-p033-soothing",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Soothing характеризует успокаивающее ощущение от соприкосновения с тёплым виском; «успокоенному» приписывает успокоение самому виску, что также создаёт неестественное сочетание. Восстановить активное успокаивающее воздействие тепла/прикосновения на рассказчика. Дефект не является регрессией последней корректировки.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "now warm and soothing from the heat of the fireplace.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "уже согретому и успокоенному теплом камина.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "r4-p047-reciprocal",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Ненормативное расположение предлога в сочетании «за друг друга». В литературном русском взаимное местоимение с предлогом оформляется «друг за друга». Исправить грамматику реплики, сохранив взаимность принятия решений. Дефект присутствовал в прежнем кандидате.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "We’ve done that enough.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мы уже достаточно за друг друга решали.",
               "occurrence": 0
             },
             "resolves": null
