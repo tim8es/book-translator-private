@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 85,
+  "next_sequence": 86,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -13046,6 +13046,147 @@
               "record_id": "a19511dcded242c49d585ec38f35198d",
               "finding_id": "r2-p111-frequency"
             }
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "97043564f450427db52614ba73a331ee",
+      "sequence": 85,
+      "unit_id": "chapter-000035",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "0bbf3027b1b7be323359a0443adf77a732234abc216516ab03fe893aa6f7e392",
+      "translation_sha256": "d156ed1ad575018d4384b76725dbf71ba652de7ad637fa494794f72da4b7d714",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-reviewer-ch35-independent-20261216-c7b6e4a92f1d4a8b9c3e7f5a2d6b1084",
+      "reviewed_at": "2026-12-16T05:52:50Z",
+      "state_revision": "499251b6fbb7397a37c3e7a7a7570d1fa78d84a123c9340bc869744e69dec218",
+      "review_commit": "702e30a6da3075f6bce8b9912859370346f500be",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "sonnet-remover",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Субъект действия изменён. В оригинале the remover — тот, кто пытается устранить/удалить; любовь не уступает тому, кто её устраняет. В переводе «если что-то отступает» объект сам отступает, и исходная мысль теряется. Та же строка повторяется без исправления в основном чтении сонета.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "<!-- bt-block:000016 -->\n<!-- bt-inline:000001:start -->\n    *Or bends with the remover to remove:*\n  <!-- bt-inline:000001:end -->",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "<!-- bt-block:000016 -->\n<!-- bt-inline:000001:start -->\n    *Иль отступает, если что-то отступает:*\n  <!-- bt-inline:000001:end -->",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "sonnet-time-fool",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Идиома Time's fool означает, что любовь не игрушка времени и не подчиняется его власти. «Не шутка Времени» читается как «не является шуткой», что меняет смысл строки. Та же формулировка повторяется в основном чтении сонета.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "<!-- bt-block:000021 -->\n<!-- bt-inline:000001:start -->\n    *Love's not Time's fool, though rosy lips and cheeks*\n  <!-- bt-inline:000001:end -->",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "<!-- bt-block:000021 -->\n<!-- bt-inline:000001:start -->\n    *Любовь не шутка Времени, хоть губы и щёки*\n  <!-- bt-inline:000001:end -->",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "dissociative-desire-scope",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Оригинал локализует желание причинить боль именно в искажённой части личности. «Всем своим существом» распространяет желание на Пита целиком; последующее уточнение про искажённую часть не устраняет противоречия. Это меняет важный нюанс внутреннего конфликта и диссоциации.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I wanted, truly desired in that distorted part of myself, to hurt her.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "И я по-настоящему, всем своим существом, захотел причинить ей боль — та искажённая часть меня действительно этого желала.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "reclined-position",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«Приподнялась с откинутого положения» — неестественная калька и нарушает плавность русской фразы. Передать изменение позы естественной конструкцией, например «приподнялась из полулежачего положения».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "She sat up from reclined position, her hands falling away from my neck.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она приподнялась с откинутого положения, и её руки соскользнули с моей шеи.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "effie-compliment-count",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "В оригинале singular: a strategically placed compliment. «Пара удачно подобранных комплиментов» меняет число и добавляет второй комплимент; сохранить один удачно выбранный комплимент как причину реакции Эффи.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "A strategically placed compliment and Effie had given up the secrets of her precious candles",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Пара удачно подобранных комплиментов — и Эффи раскрыла секреты своих драгоценных свечей",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "glassy-lost-eyes",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«Потерянные глаза» звучит неидиоматично. В оригинале lost описывает растерянное, отсутствующее выражение глаз; по-русски естественнее передать это через «потерянный взгляд», сохранив его мутность и измученность.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "her haggard eyes glassy and lost.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "её измученные глаза были мутными и потерянными.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "dangerous-tone",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«Опасно спросила» — неестественный наречный оборот. В оригинале угроза характеризует тон реплики; передать её естественно, например «спросила угрожающим тоном» или «спросила с угрозой в голосе», сохранив вопрос.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "she accused in a dangerous tone.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "опасно спросила она",
+              "occurrence": 0
+            },
+            "resolves": null
           }
         ]
       }
