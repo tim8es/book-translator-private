@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "request_id": "d54e8c7a912b4f60a3e6c9d281b70f45",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "98b01b5f24926b1da3f01efa5d74990cff241e1459286c500ef6c85ae23087b7",
+    "record": {
+      "correction_round": 5,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "В блоке 60 восстановлено описание конкретного синяка на щеке, продолжающее описание единственного повреждения и припухлости в блоке 29. Множественность и усиление распространённости повреждений устранены. Полный текст блока и соседний контекст сверены с оригиналом; другие 206 блоков и префикс побайтно совпадают с проверенным предыдущим кандидатом. Полная повторная сверка всех 207 блоков, терминологии, структуры, примечаний и обоих повторений сонета не выявила открытых дефектов; все 18 предыдущих исправлений сохранены, включая смысл Time’s fool после расширения строки в пятом раунде.",
+            "id": "r6-p060-bruise-extent",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "r5-p060-bruise-extent",
+              "record_id": "f061edc54be745b98bf89d7cede93e5e"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I looked down at her still bruised cheek"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я посмотрел на её щёку, на которой всё ещё виднелся синяк"
+            }
+          }
+        ]
+      },
+      "record_id": "004d35c018884af689b096429974e576",
+      "review_commit": "0e49aa2ed947e87a218c24128a557437931fc124",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-16T06:49:12Z",
+      "reviewer_session_id": "chatops-good-again-reviewer-ch35-r6-20261216-b7c9a1d8e42f4630a59c7e218f603d4b",
+      "sequence": 90,
+      "source_sha256": "0bbf3027b1b7be323359a0443adf77a732234abc216516ab03fe893aa6f7e392",
+      "state_revision": "23aff02b0e853ef87c0210c716f8bba1ef6ee26430cc8535db1c1a0c8042bfee",
+      "supersedes_record_id": "f061edc54be745b98bf89d7cede93e5e",
+      "translation_sha256": "524f89c25ec69d1dbe233ca1c3eb24782d8bf04db9c382f486a1e9293153e4f8",
+      "unit_id": "chapter-000035",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
