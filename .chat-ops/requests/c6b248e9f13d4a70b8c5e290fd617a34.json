@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "request_id": "c6b248e9f13d4a70b8c5e290fd617a34",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 35,
+  "session_id": "chatops-good-again-reviewer-ch35-r5-20261216-a9d56c2e71b84f30b4e8a35c902df617",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "r5-p021-rosy",
+        "category": "omission",
+        "severity": "minor",
+        "detail": "Эпитет восстановлен у губ и щёк в обоих повторениях сонета, блоки 21 и 160. Ранее исправленная метафора Time’s fool сохранена. Смежные изменения 23 и 162 точнее передают alters not.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "<!-- bt-block:000021 -->\n<!-- bt-inline:000001:start -->\n    *Love's not Time's fool, though rosy lips and cheeks*\n  <!-- bt-inline:000001:end -->",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "<!-- bt-block:000021 -->\n<!-- bt-inline:000001:start -->\n    *Любовь не игрушка Времени, хоть розовые губы и румяные щёки*\n  <!-- bt-inline:000001:end -->",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "de2223b9e1f14d8e8faa638829e49aad",
+          "finding_id": "r4-p021-rosy"
+        }
+      },
+      {
+        "id": "r5-p033-soothing",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Устранена ошибочная характеристика виска как успокоенного. Восстановлено успокаивающее действие прикосновения на рассказчика; связь с теплом камина и предыдущая правка описания взгляда сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "now warm and soothing from the heat of the fireplace.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "уже согретому теплом камина; это прикосновение успокаивало меня.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "de2223b9e1f14d8e8faa638829e49aad",
+          "finding_id": "r4-p033-soothing"
+        }
+      },
+      {
+        "id": "r5-p047-reciprocal",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Предлог расположен нормативно, взаимность и отсылка к принятию решений за другого сохранены.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "We’ve done that enough.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Мы уже достаточно друг за друга решали.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "de2223b9e1f14d8e8faa638829e49aad",
+          "finding_id": "r4-p047-reciprocal"
+        }
+      },
+      {
+        "id": "r5-p060-bruise-extent",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Блок 60 возвращается к тому же синяку на щеке и припухлости, которые описаны в блоке 29 в единственном числе. «Покрытую синяками щёку» вводит множественные повреждения и усиливает их распространённость, хотя исходник говорит о всё ещё заметном ушибе щеки и той же припухлости. Сохранить установленную оригиналом картину повреждения без добавления множества синяков. Это не новая регрессия, а ранее пропущенное смысловое расхождение в неизменённом блоке.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "I looked down at her still bruised cheek",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Я посмотрел на её всё ещё покрытую синяками щёку",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "0bbf3027b1b7be323359a0443adf77a732234abc216516ab03fe893aa6f7e392",
+  "translation_sha256": "859bab1accf3e4990a20b5e464e61e7ee3986a9877bb4243d330127d335577f1",
+  "claim_sha256": "9e193effb0325018953e89c4b0ba481b1af401251b52423452c867e1382a925c"
+}
