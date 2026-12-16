@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 86,
+  "next_sequence": 87,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -13184,6 +13184,248 @@
             },
             "translation_anchor": {
               "quote": "опасно спросила она",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "b60340e4c5c1465f8409526d6c12eb27",
+      "sequence": 86,
+      "unit_id": "chapter-000035",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "0bbf3027b1b7be323359a0443adf77a732234abc216516ab03fe893aa6f7e392",
+      "translation_sha256": "97560a320d6f0e988e6bc2cdafa0a37378747e642051e2d59211fb5fc179d1d1",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-reviewer-ch35-r2-independent-20261216-b7c4e2a91d6f4a38b0e5c7d2f9136a45",
+      "reviewed_at": "2026-12-16T06:07:47Z",
+      "state_revision": "8203cea5b8d5813da93596b4236b4dbaa5d403afee3b85396cfba2097b19e294",
+      "review_commit": "74e009c505c478b577b079732334078c151bab6a",
+      "correction_round": 2,
+      "supersedes_record_id": "97043564f450427db52614ba73a331ee",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "r2-sonnet-remover",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Исправлена субъектно-объектная связь. В связке с предыдущей строкой «Любовь — не любовь» теперь ясно, что любовь не является любовью, если уступает человеку, пытающемуся её разрушить; субъект «уступает» — любовь, а remover передан как действующее лицо. Та же исправленная формулировка повторена в блоке 155.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "<!-- bt-block:000016 -->\n<!-- bt-inline:000001:start -->\n    *Or bends with the remover to remove:*\n  <!-- bt-inline:000001:end -->",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "<!-- bt-block:000016 -->\n<!-- bt-inline:000001:start -->\n    *Иль уступает тому, кто хочет её разрушить:*\n  <!-- bt-inline:000001:end -->",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "97043564f450427db52614ba73a331ee",
+              "finding_id": "sonnet-remover"
+            }
+          },
+          {
+            "id": "r2-sonnet-time-fool",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "«Любовь не игрушка Времени» передаёт смысл неподвластности любви времени, а не прочтение «не шутка». Та же правка присутствует во втором воспроизведении сонета в блоке 160.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "<!-- bt-block:000021 -->\n<!-- bt-inline:000001:start -->\n    *Love's not Time's fool, though rosy lips and cheeks*\n  <!-- bt-inline:000001:end -->",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "<!-- bt-block:000021 -->\n<!-- bt-inline:000001:start -->\n    *Любовь не игрушка Времени, хоть губы и щёки*\n  <!-- bt-inline:000001:end -->",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "97043564f450427db52614ba73a331ee",
+              "finding_id": "sonnet-time-fool"
+            }
+          },
+          {
+            "id": "r2-dissociative-desire-scope",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Удалено необоснованное «всем своим существом». Желание причинить ей боль теперь прямо уточняется как желание именно искажённой части личности; область действия исходной мысли восстановлена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "I wanted, truly desired in that distorted part of myself, to hurt her.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "И я захотел причинить ей боль — точнее, именно та искажённая часть меня по-настоящему этого желала.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "97043564f450427db52614ba73a331ee",
+              "finding_id": "dissociative-desire-scope"
+            }
+          },
+          {
+            "id": "r2-reclined-position",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неестественная калька устранена. «Из полулежачего положения» — естественная русская конструкция, сохраняющая изменение позы и движение рук.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "She sat up from reclined position, her hands falling away from my neck.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она приподнялась из полулежачего положения, и руки её соскользнули с моей шеи.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "97043564f450427db52614ba73a331ee",
+              "finding_id": "reclined-position"
+            }
+          },
+          {
+            "id": "r2-effie-compliment-count",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлено единственное число: один комплимент, а не пара комплиментов. Причина реакции Эффи теперь соответствует исходнику.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "A strategically placed compliment and Effie had given up the secrets of her precious candles",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Один удачно подобранный комплимент — и Эффи раскрыла секреты своих драгоценных свечей",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "97043564f450427db52614ba73a331ee",
+              "finding_id": "effie-compliment-count"
+            }
+          },
+          {
+            "id": "r2-glassy-lost-eyes",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неидиоматичное сочетание «потерянные глаза» устранено: растерянность теперь относится к взгляду, а мутность — к глазам.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "her haggard eyes glassy and lost.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "её измученные глаза были мутными, взгляд — потерянным.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "97043564f450427db52614ba73a331ee",
+              "finding_id": "glassy-lost-eyes"
+            }
+          },
+          {
+            "id": "r2-dangerous-tone",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Неестественное «опасно спросила» заменено естественным обозначением угрожающего тона; вопросительная реплика и её угроза сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "she accused in a dangerous tone.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "спросила она угрожающим тоном.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "97043564f450427db52614ba73a331ee",
+              "finding_id": "dangerous-tone"
+            }
+          },
+          {
+            "id": "r2-night-after-night-frequency",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "В оригинале она ждала его ночь за ночью, пока он снова и снова погружался в чувство вины. Перевод меняет это на ожидание «всю ночь», а повторяемость ночей переносит в «изо дня в день»; кроме того, «ждала этого» сдвигает объект ожидания с Пита на событие. Нарушены частотность и временная перспектива.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "perhaps had been waiting for me while I wallowed in guilt night after night until she could finally catch me.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "возможно, ждала этого всю ночь, пока я изо дня в день тонул в чувстве вины, и наконец смогла меня поймать.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "r2-nightmare-modality",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "«Have a nightmare» означает, что герой увидит кошмар; «готовиться к кошмару» меняет событие на предварительное ожидание/подготовку к нему. Сохранить противопоставление чтения и успокоения реальному кошмару.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "My nerves were still on edge and it was either read and calm down or have a nightmare.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Нервы всё ещё были на взводе, и мне оставалось либо читать и успокаиваться, либо готовиться к кошмару.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "r2-meandering-wind-calque",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«Извилистый ветер» — неестественная калька: по-русски ветер не бывает извилистым в данном контексте. Нужна естественная передача движения холодного ветра с верхушек деревьев, без потери его проникновения под пальто.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "the meandering cold wind from the tree tops penetrated past my coat.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "извилистый холодный ветер с верхушек деревьев не пробрался сквозь пальто.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "r2-creep-register",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«A regular creep» в ответ на «You pervert!» — игривое, самоироничное признание в собственной странности/непристойности. «Самый настоящий мерзавец» переводит реплику в морально-осуждающий регистр и меняет характер поддразнивания между героями.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "A regular creep.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Самый настоящий мерзавец",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "r2-katniss-position",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "«Crawled up over me» описывает, как Китнисс перебирается поверх Пита. «Перебралась ко мне на колени» возвращает её на колени, хотя непосредственно перед этим он уже усадил её к себе на колени; меняется пространственная постановка движения и интимной сцены.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "She crawled up over me, pushing the book aside, giving me a deep kiss that tasted of melted chocolate.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она перебралась ко мне на колени, отодвинула книгу и глубоко поцеловала меня; её губы были на вкус как растаявший шоколад.",
               "occurrence": 0
             },
             "resolves": null
