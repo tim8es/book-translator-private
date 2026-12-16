@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "request_id": "d54e8c7a912b4f60a3e6c9d281b70f45",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 35,
+  "session_id": "chatops-good-again-reviewer-ch35-r6-20261216-b7c9a1d8e42f4630a59c7e218f603d4b",
+  "outcome": "PASS",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "r6-p060-bruise-extent",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "В блоке 60 восстановлено описание конкретного синяка на щеке, продолжающее описание единственного повреждения и припухлости в блоке 29. Множественность и усиление распространённости повреждений устранены. Полный текст блока и соседний контекст сверены с оригиналом; другие 206 блоков и префикс побайтно совпадают с проверенным предыдущим кандидатом. Полная повторная сверка всех 207 блоков, терминологии, структуры, примечаний и обоих повторений сонета не выявила открытых дефектов; все 18 предыдущих исправлений сохранены, включая смысл Time’s fool после расширения строки в пятом раунде.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "I looked down at her still bruised cheek",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Я посмотрел на её щёку, на которой всё ещё виднелся синяк",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "f061edc54be745b98bf89d7cede93e5e",
+          "finding_id": "r5-p060-bruise-extent"
+        }
+      }
+    ]
+  },
+  "source_sha256": "0bbf3027b1b7be323359a0443adf77a732234abc216516ab03fe893aa6f7e392",
+  "translation_sha256": "524f89c25ec69d1dbe233ca1c3eb24782d8bf04db9c382f486a1e9293153e4f8",
+  "claim_sha256": "854e4a56604fa43011c5ac8ebd40384535bb1dd81e24ddea715491db5acb46d7"
+}
