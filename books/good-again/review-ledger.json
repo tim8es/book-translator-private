@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 87,
+  "next_sequence": 88,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -13426,6 +13426,178 @@
             },
             "translation_anchor": {
               "quote": "Она перебралась ко мне на колени, отодвинула книгу и глубоко поцеловала меня; её губы были на вкус как растаявший шоколад.",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      }
+    },
+    {
+      "record_id": "c926461f812143b3bb68fd3cd47b7d81",
+      "sequence": 87,
+      "unit_id": "chapter-000035",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "0bbf3027b1b7be323359a0443adf77a732234abc216516ab03fe893aa6f7e392",
+      "translation_sha256": "7d53c4bde3f6edb0e4402269b3c800514fbf396b52dc32fe87982e2b6771767a",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-good-again-reviewer-ch35-r3-independent-20261216-c42f7918e6b54d02ab3c968f7150d4e9",
+      "reviewed_at": "2026-12-16T06:17:32Z",
+      "state_revision": "9e86be75efd06032f68679410dac8d26573e84e1dcc501bbf10b7dc2e6dce9ab",
+      "review_commit": "09360ab0bc9a3cc75fcc115e148a509f49b0434d",
+      "correction_round": 3,
+      "supersedes_record_id": "b60340e4c5c1465f8409526d6c12eb27",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "r3-night-after-night-frequency",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлены повторяемость ночей и объект ожидания — Пит; сохраняется период его переживания вины и последовательность событий. В контексте предыдущих ночей перестановка обстоятельства не изменяет смысл.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "perhaps had been waiting for me while I wallowed in guilt night after night until she could finally catch me.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "возможно, ночь за ночью ждала меня, пока я тонул в чувстве вины, и наконец смогла меня поймать.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b60340e4c5c1465f8409526d6c12eb27",
+              "finding_id": "r2-night-after-night-frequency"
+            }
+          },
+          {
+            "id": "r3-nightmare-modality",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлено противопоставление чтения с последующим успокоением и переживания кошмара. Предварительная подготовка к кошмару больше не добавлена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "My nerves were still on edge and it was either read and calm down or have a nightmare.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Нервы всё ещё были на взводе, и мне оставалось либо почитать и успокоиться, либо увидеть кошмар.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b60340e4c5c1465f8409526d6c12eb27",
+              "finding_id": "r2-nightmare-modality"
+            }
+          },
+          {
+            "id": "r3-meandering-wind-calque",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька устранена; движение ветра передано идиоматично, пространственная связь с верхушками деревьев и проникновение холода сквозь пальто сохранены.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "the meandering cold wind from the tree tops penetrated past my coat.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "холодный ветер, гулявший среди верхушек деревьев, не пробрался сквозь пальто.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b60340e4c5c1465f8409526d6c12eb27",
+              "finding_id": "r2-meandering-wind-calque"
+            }
+          },
+          {
+            "id": "r3-creep-register",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Самоироничный разговорный ответ поддерживает шутливый обмен репликами; моральное осуждение устранено, контекст предыдущей реплики сохраняет оттенок непристойной шутки.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "A regular creep.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Тот ещё чудик",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b60340e4c5c1465f8409526d6c12eb27",
+              "finding_id": "r2-creep-register"
+            }
+          },
+          {
+            "id": "r3-katniss-position",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "Восстановлено движение поверх Пита вместо повторного перемещения на уже занятые колени; последовательность поз и дальнейшего действия сохранена.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "She crawled up over me, pushing the book aside, giving me a deep kiss that tasted of melted chocolate.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Она взобралась на меня, отодвинула книгу и глубоко поцеловала меня; её губы были на вкус как растаявший шоколад.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "b60340e4c5c1465f8409526d6c12eb27",
+              "finding_id": "r2-katniss-position"
+            }
+          },
+          {
+            "id": "r3-p030-negation",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Идиома it was all I could do to not run означает, что герой с трудом удерживался от бегства. Перевод утверждает противоположное: ему оставалось лишь бежать. Восстановить отрицание и усилие самообладания, сохранив стремление удалиться от свидетельства жестокости. Этот смысловой дефект присутствовал в неизменённом блоке и был пропущен в предыдущих проходах.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "It was all I could do to not run as far away as I could get from the evidence of my brutality.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Мне оставалось лишь одно — бежать как можно дальше от свидетельства собственной жестокости.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "r3-p124-conditioned-target",
+            "category": "referent",
+            "severity": "major",
+            "detail": "В исходнике речь о человеке, которого обусловливанием заставили убить другого конкретного человека, и о том, может ли он быть благом именно для этого человека. В переводе conditioning превращается в привычку убивать других вообще, а связь с той же конкретной целью заменяется любовью. Восстановить единственную цель обусловливания и тождество референта that person; это существенно для аргумента Пита о его опасности для Китнисс.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "a person conditioned to kill another person can possibly be any good for that person.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "человек, которого приучили убивать других, может быть хоть сколько-нибудь хорош для того, кого он любит.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "r3-p144-wickedly-tone",
+            "category": "register",
+            "severity": "minor",
+            "detail": "В контексте предвкушения шутки и флирта wickedly передаёт озорной, лукавый оттенок мысли, а не радость чужому несчастью. «Со злорадством» необоснованно привносит недоброжелательность. Сохранить лукавую интонацию без злорадства.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I thought wickedly to myself.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "со злорадством подумал я про себя.",
               "occurrence": 0
             },
             "resolves": null
