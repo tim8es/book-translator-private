@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "request_id": "c6b248e9f13d4a70b8c5e290fd617a34",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "950ce2bfc448bbec0fafd12118f607f19188f553dc9019130ff52b9fe9c97a71",
+    "record": {
+      "correction_round": 5,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "omission",
+            "detail": "Эпитет восстановлен у губ и щёк в обоих повторениях сонета, блоки 21 и 160. Ранее исправленная метафора Time’s fool сохранена. Смежные изменения 23 и 162 точнее передают alters not.",
+            "id": "r5-p021-rosy",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "r4-p021-rosy",
+              "record_id": "de2223b9e1f14d8e8faa638829e49aad"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "<!-- bt-block:000021 -->\n<!-- bt-inline:000001:start -->\n    *Love's not Time's fool, though rosy lips and cheeks*\n  <!-- bt-inline:000001:end -->"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "<!-- bt-block:000021 -->\n<!-- bt-inline:000001:start -->\n    *Любовь не игрушка Времени, хоть розовые губы и румяные щёки*\n  <!-- bt-inline:000001:end -->"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Устранена ошибочная характеристика виска как успокоенного. Восстановлено успокаивающее действие прикосновения на рассказчика; связь с теплом камина и предыдущая правка описания взгляда сохранены.",
+            "id": "r5-p033-soothing",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "r4-p033-soothing",
+              "record_id": "de2223b9e1f14d8e8faa638829e49aad"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "now warm and soothing from the heat of the fireplace."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "уже согретому теплом камина; это прикосновение успокаивало меня."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Предлог расположен нормативно, взаимность и отсылка к принятию решений за другого сохранены.",
+            "id": "r5-p047-reciprocal",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "r4-p047-reciprocal",
+              "record_id": "de2223b9e1f14d8e8faa638829e49aad"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "We’ve done that enough."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Мы уже достаточно друг за друга решали."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 60 возвращается к тому же синяку на щеке и припухлости, которые описаны в блоке 29 в единственном числе. «Покрытую синяками щёку» вводит множественные повреждения и усиливает их распространённость, хотя исходник говорит о всё ещё заметном ушибе щеки и той же припухлости. Сохранить установленную оригиналом картину повреждения без добавления множества синяков. Это не новая регрессия, а ранее пропущенное смысловое расхождение в неизменённом блоке.",
+            "id": "r5-p060-bruise-extent",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I looked down at her still bruised cheek"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я посмотрел на её всё ещё покрытую синяками щёку"
+            }
+          }
+        ]
+      },
+      "record_id": "f061edc54be745b98bf89d7cede93e5e",
+      "review_commit": "df785bf3d16b75009dc472bc90913320328029db",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-16T06:40:11Z",
+      "reviewer_session_id": "chatops-good-again-reviewer-ch35-r5-20261216-a9d56c2e71b84f30b4e8a35c902df617",
+      "sequence": 89,
+      "source_sha256": "0bbf3027b1b7be323359a0443adf77a732234abc216516ab03fe893aa6f7e392",
+      "state_revision": "32772cd6d6d66ccb3778a5648b756daac1912458b166087970e0c8388ce9c605",
+      "supersedes_record_id": "de2223b9e1f14d8e8faa638829e49aad",
+      "translation_sha256": "859bab1accf3e4990a20b5e464e61e7ee3986a9877bb4243d330127d335577f1",
+      "unit_id": "chapter-000035",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
