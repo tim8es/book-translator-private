@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "request_id": "3f8b6d0e2a4c41b9a7d3e6f1058c2b4d",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "8f449de3ab46863e07660daa187d3059aa269a59c447459f141aa3c6e2185438",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Реплика переведена буквальной калькой: по-русски она звучит так, будто собеседник не способен говорить серьёзно, вместо идиоматического выражения недоверия и изумления. Нужна естественная реплика с тем же оттенком недоверия.",
+            "id": "p068-style",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "You cannot possibly be serious."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ты не можешь говорить серьёзно."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Оборот «Three courses in» обозначает, что ужин уже продвинулся на три подачи; вариант «Когда подают третье блюдо» переносит сообщение на момент подачи третьего блюда. Сохранить исходную последовательность времени.",
+            "id": "p088-chronology",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Three courses in, Arian’s phone lights up with an incoming message."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Когда подают третье блюдо"
+            }
+          },
+          {
+            "category": "modality",
+            "detail": "«Clearly enjoying» выражает уверенность повествователя; «Похоже» ослабляет её до предположения. Сохранить исходную степень уверенности.",
+            "id": "p097-modality",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "The chef is clearly enjoying the rare opportunity to boss Arian around."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Похоже, шеф-повар\nнаслаждается"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "«Sharp instincts» — это острое чутьё/интуиция, а не острый ум. Далее источник говорит, что эти инстинкты помогали самому Калебу ориентироваться в мире рядом с Арианом; перевод меняет субъект на «ум» и расширяет получателя помощи до «им вместе». Сохранить качество персонажа, агента и исходный референт.",
+            "id": "p116-meaning",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb’s sharp instincts are a double-edged sword. They have helped him navigate the world beside Arian"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Острый ум Калеба --- обоюдоострый меч. Он\nбесчисленное количество раз помогал им вместе ориентироваться в делах,"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "В перевод добавлено отрицание: «слишком горд, чтобы не поделиться» меняет буквальную полярность исходного «far too proud to share». В исходном предложении есть внутренняя смысловая несогласованность с предшествующим действием героя, однако переводчик разрешил её молчаливой инверсией. Не менять полярность без подтверждённого решения по источнику; сохранить исходную неоднозначность либо вынести противоречие на source-side clarification.",
+            "id": "p131-meaning",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "far too proud to share"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "слишком горд, чтобы не поделиться"
+            }
+          },
+          {
+            "category": "structure",
+            "detail": "В источнике внутреннее восклицание выделено курсивом; в переводе «ах» оставлено только в кавычках, без эквивалентного выделения. Восстановить смысловое выделение.",
+            "id": "p157-formatting",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "an almost startled *oh*"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "почти удивлённым «ах»"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Метафора «rewards his knight» передаёт игривый жест-награду. «Благодарит» меняет эту функцию на благодарность, а сочетание «благодарит ... благодарным поцелуем» создаёт тавтологию. Сохранить образ награды и убрать повтор благодарности.",
+            "id": "p164-style",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "rewards his knight with a soft, grateful kiss on the cheek."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "благодарит своего рыцаря мягким, благодарным"
+            }
+          }
+        ]
+      },
+      "record_id": "bcca4ec0e1fd45f19740bc9d6bd9adf1",
+      "review_commit": "25a4b806d1fc0d5836c8a3bc72ac47ead29da79e",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewed_at": "2026-12-16T05:43:47Z",
+      "reviewer_session_id": "chatops-seven-moments-ch04-independent-review-20261216-a4b98c2d",
+      "sequence": 13,
+      "source_sha256": "32e012fed40b302b28bc57edfaba2eac6c94321b1487aa84562aadae06e9a3f3",
+      "state_revision": "dd9501650eef727db14e69d74534fb2abead7d0c0b8302cebc551f699e8f760e",
+      "supersedes_record_id": null,
+      "translation_sha256": "0f05fcc41c3afc9e9995dfaac54f7307bf3a3bd695978c68e8e157b5ab88a9b1",
+      "unit_id": "chapter-000005",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127"
+    }
+  },
+  "error": null
+}
