@@ -119,3 +119,11 @@ No manuscript text or draft patches are published here. The nine prepared correc
 At `93777d7d28c17ae42c101de1f401515541c2dba7`, the lead rehashed the actual 28 source files and 28 translation files. All SHA-256 values matched the corresponding acceptance records and current approved reviews, with distinct translator/reviewer session identifiers for all 28. No prior acceptance needs reopening for a digest mismatch. This is file integrity, not a new literary review or an EPUB test.
 
 A new addressable correction was not found for the two remaining major findings in chapter 13 (blocks 4 and 10–11). The six prepared edits remain unsubmitted. The next regular workflow event is a complete candidate with the missing text restored; no status or review was changed here.
+
+## Chapter 17 continuation (2026-12-16)
+
+- Reader chapter 17: Portraits - Part 1; workflow chapter 18; unit `chapter-000018`. Workflow revision unchanged: `43dec6b7db891dbacdbe384a9acb9595675c53c9`.
+- Admission HEAD `8599fdefcdd45e9a9d3a7ffe56739a68367ae29b`; source SHA-256 `a0be565bfa85bec3e0617d9c7f7fa0aae0c11e279b8480e8517c9d1011ad32ea`; verified EPUB coverage: 105 blocks. Chapter extracted, no canonical translation or prior active claim at admission.
+- Previous draft inventory 95/105 (1–25, 36–105); its manuscript bytes were not recovered or revalidated. This continuation produced four complete additional blocks (27, 33–35), saved in a noncanonical local Markdown fragment file for the user. Marker sequence verified; SHA-256 `d662d861265c46edc1fd00f3f14a9beeb5d6028974561333d35b29e44843986a`. Combined inventory 99/105, not a verified merged artifact. Missing complete blocks: 26, 28–32 (explicit sexual descriptions). No substitutions or source edits.
+- Claim `5baa32efbabf4ed08d62bf69d56e36c3`: [receipt](../../../.chat-ops/results/ae71b985c481423ca2f114c6334b77ab.json), status ok. [Release request](../../../.chat-ops/requests/df92a1c4b8f64b279e627c3f301b3d17.json) submitted; [release receipt](../../../.chat-ops/results/df92a1c4b8f64b279e627c3f301b3d17.json) is authoritative once present.
+- No accept-translation, review, EPUB assembly, workflow/publicity change, or mutation of another worker's claim. This coordination note does not change canonical queue or lifecycle state. Do not retry the blocked material in this continuation.
