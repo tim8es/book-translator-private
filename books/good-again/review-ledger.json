@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 95,
+  "next_sequence": 96,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -14264,6 +14264,163 @@
       "shared_state_revisions": {
         "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
         "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "a510b2cbc9c2404fb6722573278a1276",
+      "sequence": 95,
+      "unit_id": "chapter-000019",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "25d92e6714e640850176c4a1b81ea720665140c31a0e2137f210c257f8b371b2",
+      "translation_sha256": "011ce7357c89a0c839c8e592d8a20d2a1e1aff97d1403d76676b613d854c2996",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-reviewer-good-again-ch19-bounded-20261219-a819d8f1",
+      "reviewed_at": "2026-12-18T21:43:03Z",
+      "state_revision": "06ac3f532766e9289db9f15edc30bb8901aff9cf7fd19f218191937c11ab824b",
+      "review_commit": "7622d7817dd6e025583f654598989dc19001e17f",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "bounded_context",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "metonymy-049",
+            "category": "style",
+            "severity": "minor",
+            "detail": "В русском контексте буквальная «светловолосая голова» звучит как калька и делает ласковую метонимию неестественной. Сохранить affectionate metonymy, но выбрать естественный русский образ, не превращая фразу в нейтральное описание.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "my favorite blond head peek in",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "моя любимая светловолосая голова",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "profanity-061",
+            "category": "voice",
+            "severity": "minor",
+            "detail": "Грубый сексуально окрашенный сленг Johanna смягчён до нейтрального «под каблуком». Теряется намеренно вульгарная, комическая резкость её реплики; подобрать русское выражение с сопоставимым регистром.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Peeta was pussy-whipped before you even said 'hello'.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Пит уже был у тебя под каблуком",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "door-idiom-065",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Калька смешивает метафору ключа и буквального открывания двери «к мужчине»; русская конструкция звучит неестественно и затуманивает идиоматическое значение «получить доступ/найти подход к мужчинам». Перестроить метафору естественно, сохранив дерзкий голос Johanna.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "sex is just a key to get you in the door with guys.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "секс — всего лишь ключ, которым можно открыть дверь к мужчине",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "syntax-094",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Синтаксическая конструкция грамматически сломана: «взгляд, какого, я не могла поверить» не образует корректного русского придаточного. Перестроить фразу без изменения удивления рассказчицы собственным выражением лица.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "a look of invitation that I could not believe I'd ever worn before.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "призывный взгляд, какого, я не могла поверить, у меня когда-либо бывал",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "action-097",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "Утрачены два конкретных действия оригинала: рассказчица хватает его и совмещает свои бёдра с его бёдрами. «Потянулась к нему и направила его к себе» обобщает и меняет физическую механику сцены; восстановить оба действия без добавления нового.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "I reached down to grab him and aligned my hips with his.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Я потянулась к нему и направила его к себе.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "calque-110",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Буквальная передача английской конструкции «rose to meet him» звучит по-русски механически и неестественно. Найти естественную формулировку взаимного нарастания желания, сохранив образную интенсивность.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "my need for him rose to meet him",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "моё желание поднялось ему навстречу",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "calque-113",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«Прилаживали правду о самих себе друг к другу» — неестественная калька с несовместимыми сочетаемостями. Сохранить метафору взаимного приспособления/формирования, но выразить её естественным русским синтаксисом.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "molded the truth of ourselves to the other",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "прилаживали правду о самих себе друг к другу",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "outline-129",
+            "category": "meaning",
+            "severity": "minor",
+            "detail": "«Укороченная форма ампутированной ноги» звучит как описание самой формы конечности, а не проступающего под простынёй укороченного контура. Уточнить визуальный образ и связь линии простыни с контуром ноги.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "a fleeting seam of lines revealing the shorter impression of his amputated leg.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "по едва заметным линиям угадывалась укороченная форма его ампутированной ноги",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
       }
     }
   ]
