@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "request_id": "9a6d2f4c8b1e47a3b5c9d0e2f6a1847b",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "2d6a25e31ce948f396f98981458f1f323f718b149d79928b50a646d0594a8ad5",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Формула ответа калькирована и звучит неестественно по-русски: «И всё удовольствие было моим». Нужна идиоматичная реплика с тем же смыслом взаимного удовольствия, например «Мне было не менее приятно»; сохранить учтивый тон Себастьяна.",
+            "id": "p170-idiom",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "And the pleasure has been entirely mine."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "И всё удовольствие было моим"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«A low grunt» передано неопределённым «низким звуком»: утрачена конкретная вокальная реакция и формулировка звучит неестественно. Требуется точнее передать низкий глухой стон/рык без добавления эмоциональной окраски.",
+            "id": "p214-grunt",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "A low grunt escapes him."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "У него вырывается низкий звук."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "«That was close» в контексте едва не обнаруженной близости означает, что они чуть не попались. «Чуть-чуть не хватило» передаёт другой смысл и не работает как реплика о близкой опасности; заменить на точный русский эквивалент вроде «Чуть не попались» / «Едва не застукали».",
+            "id": "p226-near-miss",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "That was close,"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Чуть-чуть не хватило"
+            }
+          }
+        ]
+      },
+      "record_id": "7fc114c6eaa740a1bc7bfdbfa9511fb8",
+      "review_commit": "a5f780284b00ccc1d9fb6e2ff7856d9c3442665b",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewed_at": "2026-12-18T19:56:09Z",
+      "reviewer_session_id": "chatops-reviewer-seven-moments-ch5-20261218-7c9e4b2a6d1f48c3",
+      "sequence": 21,
+      "source_sha256": "6f6cba3af32c21b6d8960ab1e74b216d334543dbf7436b2457d07c3ec99336d7",
+      "state_revision": "1fac9ede2af6eb646fa6712292632bb6a80ac4903b8adf25a0ff165243d4118f",
+      "supersedes_record_id": null,
+      "translation_sha256": "10b0d1811e719626d06e9e03c07fd2098f82fe1dbd0dd5bf1ed55447d2f852cb",
+      "unit_id": "chapter-000006",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127"
+    }
+  },
+  "error": null
+}

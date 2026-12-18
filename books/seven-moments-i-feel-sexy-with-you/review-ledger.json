@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "seven-moments-i-feel-sexy-with-you",
-  "next_sequence": 21,
+  "next_sequence": 22,
   "records": [
     {
       "record_id": "99d46c69ef164763a91cb37ae7e97846",
@@ -3096,6 +3096,83 @@
       "shared_state_revisions": {
         "glossary": "9ea63d3c2c3d3e3cfe8224609545091ce1572ae5a4a1d572ca35709e74ed3e8d",
         "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "7fc114c6eaa740a1bc7bfdbfa9511fb8",
+      "sequence": 21,
+      "unit_id": "chapter-000006",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "6f6cba3af32c21b6d8960ab1e74b216d334543dbf7436b2457d07c3ec99336d7",
+      "translation_sha256": "10b0d1811e719626d06e9e03c07fd2098f82fe1dbd0dd5bf1ed55447d2f852cb",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewer_session_id": "chatops-reviewer-seven-moments-ch5-20261218-7c9e4b2a6d1f48c3",
+      "reviewed_at": "2026-12-18T19:56:09Z",
+      "state_revision": "1fac9ede2af6eb646fa6712292632bb6a80ac4903b8adf25a0ff165243d4118f",
+      "review_commit": "a5f780284b00ccc1d9fb6e2ff7856d9c3442665b",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "p170-idiom",
+            "category": "style",
+            "severity": "minor",
+            "detail": "Формула ответа калькирована и звучит неестественно по-русски: «И всё удовольствие было моим». Нужна идиоматичная реплика с тем же смыслом взаимного удовольствия, например «Мне было не менее приятно»; сохранить учтивый тон Себастьяна.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "And the pleasure has been entirely mine.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "И всё удовольствие было моим",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "p214-grunt",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«A low grunt» передано неопределённым «низким звуком»: утрачена конкретная вокальная реакция и формулировка звучит неестественно. Требуется точнее передать низкий глухой стон/рык без добавления эмоциональной окраски.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "A low grunt escapes him.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "У него вырывается низкий звук.",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "p226-near-miss",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "«That was close» в контексте едва не обнаруженной близости означает, что они чуть не попались. «Чуть-чуть не хватило» передаёт другой смысл и не работает как реплика о близкой опасности; заменить на точный русский эквивалент вроде «Чуть не попались» / «Едва не застукали».",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "That was close,",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Чуть-чуть не хватило",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
       }
     }
   ]
