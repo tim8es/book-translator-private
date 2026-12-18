@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "request_id": "c8b7e1d4a9f24360b5c2d7e8f1a64930",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "5e58edb1fa6c0fff4bdb6e155126981e77d8a92b5d969cfea0ac420d2a784a04",
+    "record": {
+      "correction_round": 3,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Блок 082: удалена неподтверждённая конкретизация «работает над собой»; новая формулировка «очень старается» сохраняет нейтральный смысл исходного working very hard.",
+            "id": "recheck-added-specificity-082",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "added-specificity-082",
+              "record_id": "248feb9a4f934fa08e7b8a4d7b78c26e"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He is working very hard, as hard as anyone can."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он очень старается — изо всех сил., изо всех сил, как только может человек."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Блок 082: новая редакция повторяет «изо всех сил» дважды и содержит ошибочную последовательность «.,». Удалить дублирование и исправить пунктуацию; повторная проверка необходима.",
+            "id": "duplicate-effort-phrase-082",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He is working very hard, as hard as anyone can."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он очень старается — изо всех сил., изо всех сил, как только может человек."
+            }
+          }
+        ]
+      },
+      "record_id": "79cf2d1e30a342d8b988ed321434479c",
+      "review_commit": "d9257465ec5c8bc8404af62dc1a2db45a76917db",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-18T19:26:16Z",
+      "reviewer_session_id": "chatops-reviewer-good-again-ch42-instant-20261218-r2-a6f1c9e4",
+      "sequence": 93,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "790be4f45bafb2ab13bd867ece9088af517885d09b84e1ef12b63fd54793480d",
+      "state_revision": "0dcb224c5628aa47e7887d383fe1cb0ebc63da30ad5dab13c9f1da168ee2b0da",
+      "supersedes_record_id": "248feb9a4f934fa08e7b8a4d7b78c26e",
+      "translation_sha256": "8758da5b5d268c3860d0841ebd5fbdc45ff596f99189a33fffef52325fea9875",
+      "unit_id": "chapter-000042",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
