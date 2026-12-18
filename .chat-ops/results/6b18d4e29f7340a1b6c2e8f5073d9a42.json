@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "request_id": "6b18d4e29f7340a1b6c2e8f5073d9a42",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "b0c0f647c9e1225dfba3ac53013d1d29380ad92eeb3765cf48b3928e009445ac",
+    "record": {
+      "correction_round": 1,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Исправленная реплика естественна и сохраняет учтивый смысл взаимного удовольствия.",
+            "id": "re-p170",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "p170-idiom",
+              "record_id": "7fc114c6eaa740a1bc7bfdbfa9511fb8"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "And the pleasure has been entirely mine."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Мне было не менее приятно"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Вокальная реакция передана конкретно и естественно, без добавленной эмоциональной окраски.",
+            "id": "re-p214",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "p214-grunt",
+              "record_id": "7fc114c6eaa740a1bc7bfdbfa9511fb8"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "A low grunt escapes him."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "глухой стон"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Фрагмент сохраняет двоякое прочтение: сначала его можно отнести к едва не замеченной близости гостей, а последующий контекст раскрывает иной смысл. Перевод не фиксирует преждевременно одну интерпретацию.",
+            "id": "re-p226",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "p226-near-miss",
+              "record_id": "7fc114c6eaa740a1bc7bfdbfa9511fb8"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "That was close,"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ещё немного, и…"
+            }
+          }
+        ]
+      },
+      "record_id": "2b5ec3a5844d4a86a878ac1d3df0666e",
+      "review_commit": "a61f02d31d29bae2e66f495ca12a997da41704cb",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewed_at": "2026-12-18T20:32:34Z",
+      "reviewer_session_id": "review-sevenmoments-ch6-r2-20261218",
+      "sequence": 24,
+      "source_sha256": "6f6cba3af32c21b6d8960ab1e74b216d334543dbf7436b2457d07c3ec99336d7",
+      "state_revision": "6527997658af4b6c8d93a217110864c682da195bdd2ece8b967d20f85d85102f",
+      "supersedes_record_id": "7fc114c6eaa740a1bc7bfdbfa9511fb8",
+      "translation_sha256": "c2368765efc9b9c20d06515931c7746fb58d3b3ea435b5025a9e04e31e293027",
+      "unit_id": "chapter-000006",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127"
+    }
+  },
+  "error": null
+}
