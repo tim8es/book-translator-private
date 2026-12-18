@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "request_id": "7e7e000000000000000000000000000f",
+  "book_slug": "seven-moments-i-feel-sexy-with-you",
+  "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+  "operation": "review-record",
+  "chapter": 4,
+  "session_id": "chatops-reviewer-seven-moments-ch03-r2-independent-20261218",
+  "outcome": "PASS",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "nl-r2",
+        "category": "structure",
+        "severity": "minor",
+        "detail": "Повторная проверка escaped-newlines: буквальная последовательность управляющих символов устранена; в текущем Markdown находится настоящий перенос абзаца, а не текстовые символы обратной косой черты и n.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Neither of them can be bothered with headgear tonight.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Удары ногой в голову запрещены.\n\nНи одному из них сегодня не хочется возиться с защитным шлемом.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "22fe6fe0c7c944e799ab1c12bc2d636c",
+          "finding_id": "escaped-newlines"
+        }
+      },
+      {
+        "id": "mafia-r2",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Повторная проверка mafia-lover-calque: «любимый мафиози» — естественная русская формулировка, сохраняющая значение близкого человека из мафиозной среды; калька устранена.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "He rarely sees his mafia lover nervous.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Калеб редко видит, чтобы его любимый мафиози нервничал.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "22fe6fe0c7c944e799ab1c12bc2d636c",
+          "finding_id": "mafia-lover-calque"
+        }
+      },
+      {
+        "id": "love-r2",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Повторная проверка lovemaking-calque: формулировка о том, что герои попробовали кое-что новое в постели и оба остались довольны, естественна и сохраняет смысл экспериментальной взаимно приятной близости.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "their exploratory and thoroughly satisfying lovemaking",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "когда они попробовали в постели кое-что новое и оба остались очень довольны.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "22fe6fe0c7c944e799ab1c12bc2d636c",
+          "finding_id": "lovemaking-calque"
+        }
+      },
+      {
+        "id": "pic1-r2",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Повторная проверка первой точки reader-gender-assumption: обращение передано как «PIC_BDD, дорогого мне человека из числа читателей»; пол адресата не задаётся, женская маркировка устранена.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "my dearest reader PIC_BDD",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "PIC_BDD, дорогого мне человека из числа читателей",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "22fe6fe0c7c944e799ab1c12bc2d636c",
+          "finding_id": "reader-gender-assumption"
+        }
+      },
+      {
+        "id": "pic2-r2",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Повторная проверка второго обращения к PIC_BDD: «Так что, PIC_BDD, эта глава специально для вас» не содержит гендерного определения адресата и согласуется с нейтральным обращением.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "So, dear PIC_BDD, this one is especially for you",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Так что, PIC_BDD, эта глава специально для вас",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "22fe6fe0c7c944e799ab1c12bc2d636c",
+          "finding_id": "reader-gender-assumption"
+        }
+      },
+      {
+        "id": "hot-r2",
+        "category": "style",
+        "severity": "minor",
+        "detail": "Повторная проверка hot-hard-calque: «вместо сложной истории я опять пишу ту, что погорячее» естественно передаёт шутливое противопоставление сложной и более откровенной истории.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "I’m still writing the hot one instead of the hard one.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "То есть да, вместо сложной истории я опять пишу ту, что погорячее.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "22fe6fe0c7c944e799ab1c12bc2d636c",
+          "finding_id": "hot-hard-calque"
+        }
+      }
+    ]
+  },
+  "source_sha256": "8f7ff6533c00f97dd9fa62c190e996e81ac5e69204aad6b814c24084786d1091",
+  "translation_sha256": "fbad5a329ac980dbef95c1a234dec3fb27a69d5ccb6084101027f47ba982e4c1",
+  "claim_sha256": "152733fa695ec529ea7a45c6d5f15e935bdfcb3bf4d77ebeef0f45664bf7249d"
+}
