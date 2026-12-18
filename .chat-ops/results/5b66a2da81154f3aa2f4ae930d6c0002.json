@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "request_id": "5b66a2da81154f3aa2f4ae930d6c0002",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "c7b8eb07b4671e57c06ffcaa8f816e563290e6e684888d5201abc15c557971db",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Блок 009: сравнение с хрупкостью ребёнка в переводе перестроено в отвлечённое существительное. Это меняет грамматическую функцию и образ лирического субъекта; восстановить атрибутивное сравнение без добавления неподтверждённого лица.",
+            "id": "fragile-syntax-009",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "As fragile as a child."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Хрупкость, как у ребёнка."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 010: невозможность сохранять улыбку («can't hold a smile») передана русским «не могу удержать улыбку», которое обычно означает невозможность подавить улыбку; эмоциональная полярность меняется на противоположную. Восстановить смысл.",
+            "id": "smile-polarity-010",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I'm sorry I can't hold a smile."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "прости, я не могу удержать улыбку."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 028: kitchen counter — кухонная рабочая поверхность/столешница, а не обычный стол; неверно передана конкретная бытовая деталь.",
+            "id": "counter-028",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "walk by the kitchen counter"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "прошла мимо кухонного стола"
+            }
+          },
+          {
+            "category": "voice",
+            "detail": "Блок 123: доктор внезапно обращается к Китнисс на «вы» («расскажите») при систематическом обращении на «ты» в смежном диалоге; исправить несогласованный регистр персонажа.",
+            "id": "address-123",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Do tell!"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ну так расскажите!"
+            }
+          },
+          {
+            "category": "modality",
+            "detail": "Блок 149: догадка «I don't think he's gotten excited like that ... in a long time» превращена в личное свидетельство «Давно я не видела»; эта новая предпосылка не подтверждена оригиналом, утрачена модальность вероятности. Вернуть предположение.",
+            "id": "speculation-149",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I don’t think he’s gotten excited like that about anything in a long time."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Давно я не видела, чтобы он так разволновался"
+            }
+          }
+        ]
+      },
+      "record_id": "89f85151704c4c5891adb2f82cbca199",
+      "review_commit": "0d3dbaa77209927ce10f7e75c2587d26e8ac44fe",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-18T17:36:36Z",
+      "reviewer_session_id": "chatops-reviewer-good-again-ch42-5b66a2da81154f3aa2f4ae930d6c0001",
+      "sequence": 91,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "790be4f45bafb2ab13bd867ece9088af517885d09b84e1ef12b63fd54793480d",
+      "state_revision": "181e44ba39fa0526922167a1868684e583a96232ae527fdd39836e5617a6678a",
+      "supersedes_record_id": null,
+      "translation_sha256": "e43fe71b45a92219ef5c2cb030513ae33353c81ba600d6299ff17076a15d91fe",
+      "unit_id": "chapter-000042",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
