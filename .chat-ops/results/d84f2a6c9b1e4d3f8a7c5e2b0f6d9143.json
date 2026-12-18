@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "request_id": "d84f2a6c9b1e4d3f8a7c5e2b0f6d9143",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "c421dd1f25ad669b9e8b4038264b22ffd1f92a4f91e186cc7c8b97d7124cea69",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Блок 009: сравнение с хрупкостью ребёнка восстановлено как атрибутивное сравнение без добавления неподтверждённого лица.",
+            "id": "recheck-fragile-syntax-009",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "fragile-syntax-009",
+              "record_id": "89f85151704c4c5891adb2f82cbca199"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "As fragile as a child."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Хрупок, как ребёнок."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 010: устранена инверсия смысла; теперь передана невозможность сохранять улыбку, а не невозможность её подавить.",
+            "id": "recheck-smile-polarity-010",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "smile-polarity-010",
+              "record_id": "89f85151704c4c5891adb2f82cbca199"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I'm sorry I can't hold a smile."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "улыбка у меня не держится."
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 028: kitchen counter передано как кухонная столешница, а не обычный стол.",
+            "id": "recheck-counter-028",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "counter-028",
+              "record_id": "89f85151704c4c5891adb2f82cbca199"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "walk by the kitchen counter"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "прошла мимо кухонной столешницы"
+            }
+          },
+          {
+            "category": "voice",
+            "detail": "Блок 123: обращение доктора согласовано с устойчивым обращением на «ты» в соседнем диалоге.",
+            "id": "recheck-address-123",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "address-123",
+              "record_id": "89f85151704c4c5891adb2f82cbca199"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Do tell!"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Ну так расскажи!"
+            }
+          },
+          {
+            "category": "modality",
+            "detail": "Блок 149: возвращена модальность предположения; перевод больше не утверждает личное свидетельство рассказчицы.",
+            "id": "recheck-speculation-149",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "speculation-149",
+              "record_id": "89f85151704c4c5891adb2f82cbca199"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I don’t think he’s gotten excited like that about anything in a long time."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "По-моему, он уже давно так не волновался"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Блок 082: «He is working very hard, as hard as anyone can» передано как «Он очень много работает над собой». Оборот «над собой» добавляет не подтверждённую исходником конкретизацию — будто речь именно о личной работе над собой. Сохранить нейтральное значение «очень старается / много работает», не вводя объект усилий.",
+            "id": "added-specificity-082",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "He is working very hard, as hard as anyone can."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Он очень много работает над собой"
+            }
+          }
+        ]
+      },
+      "record_id": "248feb9a4f934fa08e7b8a4d7b78c26e",
+      "review_commit": "450673034d1e3da17bd24344b85e23d5bac60f87",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-18T19:10:00Z",
+      "reviewer_session_id": "chatops-reviewer-good-again-ch42-instant-20261218-7c2e9f4a6d1b",
+      "sequence": 92,
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "790be4f45bafb2ab13bd867ece9088af517885d09b84e1ef12b63fd54793480d",
+      "state_revision": "76dd313ce12f43a39aef9d9d44452e242cb1198be0402328028fe647c5eabb41",
+      "supersedes_record_id": "89f85151704c4c5891adb2f82cbca199",
+      "translation_sha256": "812a1a674ad0c6992b3c97b98bfeafc163f5e3a03f646e0f059c168e3e195eab",
+      "unit_id": "chapter-000042",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
