@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "request_id": "7e7e0000000000000000000000000009",
+  "book_slug": "seven-moments-i-feel-sexy-with-you",
+  "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+  "operation": "review-record",
+  "chapter": 4,
+  "session_id": "chatops-reviewer-seven-moments-ch03-independent-20261218",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "escaped-newlines",
+        "category": "structure",
+        "severity": "minor",
+        "detail": "В переводе между двумя предложениями сохранена буквальная последовательность символов \\\\n\\\\n вместо реального абзацного переноса. Она отображается в тексте как служебный мусор и нарушает структуру исходного абзаца.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "Neither of them can be bothered with headgear tonight.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Удары ногой в голову запрещены.\\\\n\\\\nНи одному из них сегодня не хочется возиться с защитным шлемом.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "mafia-lover-calque",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Возлюбленный из мафии» — неестественная калька с английского mafia lover. Требуется естественная русская формулировка, сохраняющая близость и принадлежность персонажа к мафиозной среде.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "He rarely sees his mafia lover nervous.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Он редко видит, чтобы его возлюбленный из мафии нервничал.",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "lovemaking-calque",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Их проба нового» звучит неестественно и не передаёт по-русски смысл exploratory lovemaking. Переформулировать без кальки, сохранив смысл экспериментальной близости и удовлетворения обоих.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "their exploratory and thoroughly satisfying lovemaking",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "их проба нового, принёсшая обоим столько удовольствия",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "reader-gender-assumption",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Исходное обращение my dearest reader PIC_BDD не указывает пол читателя. Перевод вводит женский род «читательницы», а при следующем обращении использует мужское «дорогой PIC_BDD». Убрать неподтверждённую гендерную конкретизацию и обеспечить последовательность.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "my dearest reader PIC_BDD",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "моей дорогой читательницы PIC_BDD",
+          "occurrence": 0
+        },
+        "resolves": null
+      },
+      {
+        "id": "hot-hard-calque",
+        "category": "style",
+        "severity": "minor",
+        "detail": "«Пишу горячую вещь вместо трудной» — буквальная и неидиоматичная передача контраста hot one / hard one в авторском комментарии. Нужна естественная русская формулировка, сохраняющая шутливое противопоставление эротической и сложной истории.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "I’m still writing the hot one instead of the hard one.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "я по-прежнему пишу горячую вещь вместо трудной.",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "8f7ff6533c00f97dd9fa62c190e996e81ac5e69204aad6b814c24084786d1091",
+  "translation_sha256": "27cce4aaa741edfdc3146d1293cddad966b660f8b0ff2942e1adf64f1bb2344a",
+  "claim_sha256": "58d7cec3e98c92019cd79656aa3388048040d9975541f61740f74801aeff639c"
+}
