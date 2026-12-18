@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "request_id": "7e7e0000000000000000000000000006",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "c1c75ce5c8b49ecd2d9b4589d43e66f300f3e823fe1e6c9c14f8a8ed928aa6bf",
+    "record": {
+      "correction_round": 1,
+      "outcome": "PASS",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "Повторная проверка finding gender-voice: форма «я женился» грамматически согласована с мужским говорящим Калебом и точно передаёт I married; смысл реплики восстановлен.",
+            "id": "gender-voice-r2",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "gender-voice",
+              "record_id": "0c46930bf67d40aea195505ebad21c08"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "God, I married a man who thinks staying in bed constitutes a holiday."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Боже, я женился на человеке, который считает, что валяться в постели — это отпуск"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Повторная проверка finding rim-calque: калька «края входа» заменена естественной и точной формулировкой «кожа вокруг ануса»; исходная телесная чувствительность и прямота сохранены.",
+            "id": "rim-calque-r2",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "rim-calque",
+              "record_id": "0c46930bf67d40aea195505ebad21c08"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb exhales slowly. His rim is sensitive."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб медленно выдыхает. Кожа вокруг ануса у него чувствительная."
+            }
+          }
+        ]
+      },
+      "record_id": "86f82fb16fd8448a8350fc35dd81d963",
+      "review_commit": "3bdf7f4d6472667b44252d994682f4240309e634",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewed_at": "2026-12-18T19:52:19Z",
+      "reviewer_session_id": "chatops-reviewer-seven-moments-ch07-r2-independent-20261218",
+      "sequence": 20,
+      "shared_state_revisions": {
+        "glossary": "9ea63d3c2c3d3e3cfe8224609545091ce1572ae5a4a1d572ca35709e74ed3e8d",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "2fe0a37dcb6182c4308b25577f6f44bbf1b98506f1df7a36717a7872c7b08735",
+      "state_revision": "63117535a0d88f08bf4954e36ab9af5736088dffa1379fa76c8039cc514cc441",
+      "supersedes_record_id": "0c46930bf67d40aea195505ebad21c08",
+      "translation_sha256": "0ad721974990f628dfa6363dec1ab8e396f47f6886a25e19b8461c3df845c1b6",
+      "unit_id": "chapter-000008",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127"
+    }
+  },
+  "error": null
+}
