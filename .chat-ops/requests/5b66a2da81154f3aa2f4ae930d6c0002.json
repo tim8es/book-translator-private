@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "request_id": "5b66a2da81154f3aa2f4ae930d6c0002",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 42,
+  "session_id": "chatops-reviewer-good-again-ch42-5b66a2da81154f3aa2f4ae930d6c0001",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "fragile-syntax-009",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Блок 009: сравнение с хрупкостью ребёнка в переводе перестроено в отвлечённое существительное. Это меняет грамматическую функцию и образ лирического субъекта; восстановить атрибутивное сравнение без добавления неподтверждённого лица.",
+        "source_anchor": {
+          "quote": "As fragile as a child.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Хрупкость, как у ребёнка.",
+          "occurrence": 0
+        },
+        "resolved": false,
+        "resolves": null
+      },
+      {
+        "id": "smile-polarity-010",
+        "category": "meaning",
+        "severity": "major",
+        "detail": "Блок 010: невозможность сохранять улыбку («can't hold a smile») передана русским «не могу удержать улыбку», которое обычно означает невозможность подавить улыбку; эмоциональная полярность меняется на противоположную. Восстановить смысл.",
+        "source_anchor": {
+          "quote": "I'm sorry I can't hold a smile.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "прости, я не могу удержать улыбку.",
+          "occurrence": 0
+        },
+        "resolved": false,
+        "resolves": null
+      },
+      {
+        "id": "counter-028",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Блок 028: kitchen counter — кухонная рабочая поверхность/столешница, а не обычный стол; неверно передана конкретная бытовая деталь.",
+        "source_anchor": {
+          "quote": "walk by the kitchen counter",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "прошла мимо кухонного стола",
+          "occurrence": 0
+        },
+        "resolved": false,
+        "resolves": null
+      },
+      {
+        "id": "address-123",
+        "category": "voice",
+        "severity": "minor",
+        "detail": "Блок 123: доктор внезапно обращается к Китнисс на «вы» («расскажите») при систематическом обращении на «ты» в смежном диалоге; исправить несогласованный регистр персонажа.",
+        "source_anchor": {
+          "quote": "Do tell!",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Ну так расскажите!",
+          "occurrence": 0
+        },
+        "resolved": false,
+        "resolves": null
+      },
+      {
+        "id": "speculation-149",
+        "category": "modality",
+        "severity": "major",
+        "detail": "Блок 149: догадка «I don't think he's gotten excited like that ... in a long time» превращена в личное свидетельство «Давно я не видела»; эта новая предпосылка не подтверждена оригиналом, утрачена модальность вероятности. Вернуть предположение.",
+        "source_anchor": {
+          "quote": "I don’t think he’s gotten excited like that about anything in a long time.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Давно я не видела, чтобы он так разволновался",
+          "occurrence": 0
+        },
+        "resolved": false,
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "790be4f45bafb2ab13bd867ece9088af517885d09b84e1ef12b63fd54793480d",
+  "translation_sha256": "e43fe71b45a92219ef5c2cb030513ae33353c81ba600d6299ff17076a15d91fe",
+  "claim_sha256": "9efe9ca299a337d9aa618f2ff0010fc7858658e4aee1ecfa229f654afae95360"
+}
