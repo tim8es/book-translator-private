@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "seven-moments-i-feel-sexy-with-you",
-  "next_sequence": 19,
+  "next_sequence": 20,
   "records": [
     {
       "record_id": "99d46c69ef164763a91cb37ae7e97846",
@@ -2960,6 +2960,71 @@
             }
           }
         ]
+      }
+    },
+    {
+      "record_id": "0c46930bf67d40aea195505ebad21c08",
+      "sequence": 19,
+      "unit_id": "chapter-000008",
+      "outcome": "CORRECTIONS_REQUIRED",
+      "source_sha256": "2fe0a37dcb6182c4308b25577f6f44bbf1b98506f1df7a36717a7872c7b08735",
+      "translation_sha256": "5f710d5fd4a0a614897087899c667778bc464670ea5f2afd1e6f91358a85e6ab",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewer_session_id": "chatops-reviewer-seven-moments-ch07-independent-20261218",
+      "reviewed_at": "2026-12-18T19:39:36Z",
+      "state_revision": "8520bfb22bf50077f9f0dfc525d372fd664cd16b2750ce7c07ca3f91b485c509",
+      "review_commit": "5fb415a8241fe3fa897372ad0bf0207557988b22",
+      "correction_round": 1,
+      "supersedes_record_id": null,
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "gender-voice",
+            "category": "meaning",
+            "severity": "major",
+            "detail": "В реплике Калеба использована женская форма «вышел замуж», хотя персонаж — мужчина; это меняет грамматический гендер говорящего и ломает согласованность образа.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "God, I married a man who thinks staying in bed constitutes a holiday.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Боже, я вышел замуж за человека, который считает, что валяться в постели — это отпуск",
+              "occurrence": 0
+            },
+            "resolves": null
+          },
+          {
+            "id": "rim-calque",
+            "category": "style",
+            "severity": "minor",
+            "detail": "«Края входа у него чувствительные» звучит как неестественная калька; требуется естественная русская формулировка без смягчения исходной прямоты.",
+            "resolved": false,
+            "source_anchor": {
+              "quote": "Caleb exhales slowly. His rim is sensitive.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Калеб медленно выдыхает. Края входа у него чувствительные.",
+              "occurrence": 0
+            },
+            "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "9ea63d3c2c3d3e3cfe8224609545091ce1572ae5a4a1d572ca35709e74ed3e8d",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
       }
     }
   ]

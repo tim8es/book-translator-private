@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "request_id": "7e7e0000000000000000000000000002",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "11203397e2a185bb5df1830ef4e987c7b0cd9a068733f338be7152a06b8ac978",
+    "record": {
+      "correction_round": 1,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "independent_session",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "meaning",
+            "detail": "В реплике Калеба использована женская форма «вышел замуж», хотя персонаж — мужчина; это меняет грамматический гендер говорящего и ломает согласованность образа.",
+            "id": "gender-voice",
+            "resolved": false,
+            "resolves": null,
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "God, I married a man who thinks staying in bed constitutes a holiday."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Боже, я вышел замуж за человека, который считает, что валяться в постели — это отпуск"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "«Края входа у него чувствительные» звучит как неестественная калька; требуется естественная русская формулировка без смягчения исходной прямоты.",
+            "id": "rim-calque",
+            "resolved": false,
+            "resolves": null,
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Caleb exhales slowly. His rim is sensitive."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Калеб медленно выдыхает. Края входа у него чувствительные."
+            }
+          }
+        ]
+      },
+      "record_id": "0c46930bf67d40aea195505ebad21c08",
+      "review_commit": "5fb415a8241fe3fa897372ad0bf0207557988b22",
+      "review_contract_revision": "docs/TRANSLATION.md@8135a26b91156bc57542ccb1eb1282a7ae4b7127",
+      "reviewed_at": "2026-12-18T19:39:36Z",
+      "reviewer_session_id": "chatops-reviewer-seven-moments-ch07-independent-20261218",
+      "sequence": 19,
+      "shared_state_revisions": {
+        "glossary": "9ea63d3c2c3d3e3cfe8224609545091ce1572ae5a4a1d572ca35709e74ed3e8d",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      },
+      "source_sha256": "2fe0a37dcb6182c4308b25577f6f44bbf1b98506f1df7a36717a7872c7b08735",
+      "state_revision": "8520bfb22bf50077f9f0dfc525d372fd664cd16b2750ce7c07ca3f91b485c509",
+      "supersedes_record_id": null,
+      "translation_sha256": "5f710d5fd4a0a614897087899c667778bc464670ea5f2afd1e6f91358a85e6ab",
+      "unit_id": "chapter-000008",
+      "workflow_revision": "8135a26b91156bc57542ccb1eb1282a7ae4b7127"
+    }
+  },
+  "error": null
+}
