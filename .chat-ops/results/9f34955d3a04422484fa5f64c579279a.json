@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "request_id": "9f34955d3a04422484fa5f64c579279a",
+  "status": "ok",
+  "operation": "review-record",
+  "result": {
+    "ledger_revision": "6a1d9bf90e92e9c5cf2942f30189d98551bb840241e8f91dac4f8533850427e2",
+    "record": {
+      "correction_round": 2,
+      "outcome": "CORRECTIONS_REQUIRED",
+      "quality_report": {
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "structure": true,
+          "style": true,
+          "terminology": true
+        },
+        "context": "bounded_context",
+        "evidence_version": 2,
+        "findings": [
+          {
+            "category": "style",
+            "detail": "Ласковая метонимия сохранена, калька устранена.",
+            "id": "recheck-metonymy-049",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "metonymy-049",
+              "record_id": "a510b2cbc9c2404fb6722573278a1276"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "my favorite blond head peek in"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "моя любимая светлая макушка"
+            }
+          },
+          {
+            "category": "voice",
+            "detail": "Грубость и насмешка возвращены, смысл зависимости читается из контекста.",
+            "id": "recheck-profanity-061",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "profanity-061",
+              "record_id": "a510b2cbc9c2404fb6722573278a1276"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "Peeta was pussy-whipped before you even said 'hello'."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Пит уже был у тебя под пиздой"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Дверная калька устранена; дерзкий разговорный регистр сохранён.",
+            "id": "recheck-door-idiom-065",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "door-idiom-065",
+              "record_id": "a510b2cbc9c2404fb6722573278a1276"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "sex is just a key to get you in the door with guys."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "это просто способ пробиться к мужикам"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Сломанный синтаксис исправлен, удивление рассказчицы сохранено.",
+            "id": "recheck-syntax-094",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "syntax-094",
+              "record_id": "a510b2cbc9c2404fb6722573278a1276"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a look of invitation that I could not believe I'd ever worn before."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "взгляд, полный приглашения, — я и представить не могла"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Два действия теперь различимы и согласуются с исходником.",
+            "id": "recheck-action-097",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "action-097",
+              "record_id": "a510b2cbc9c2404fb6722573278a1276"
+            },
+            "severity": "major",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "I reached down to grab him and aligned my hips with his."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "Я потянулась вниз, чтобы схватить его, и прижалась бёдрами к его бёдрам."
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Неестественная сочетаемость «желание к нему» осталась после устранения кальки. Передать нарастание желания в ответ на его возбуждение естественнее, не меняя смысл.",
+            "id": "recheck-calque-110",
+            "resolved": false,
+            "resolves": {
+              "finding_id": "calque-110",
+              "record_id": "a510b2cbc9c2404fb6722573278a1276"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "my need for him rose to meet him"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "моё желание к нему нарастало в ответ"
+            }
+          },
+          {
+            "category": "style",
+            "detail": "Метафора взаимного формирования читается, нарушенная сочетаемость исправлена.",
+            "id": "recheck-calque-113",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "calque-113",
+              "record_id": "a510b2cbc9c2404fb6722573278a1276"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "molded the truth of ourselves to the other"
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "лепили правду о себе, подстраивая её друг под друга"
+            }
+          },
+          {
+            "category": "meaning",
+            "detail": "Уточнён именно видимый под простынёй контур, смысл соответствует оригиналу.",
+            "id": "recheck-outline-129",
+            "resolved": true,
+            "resolves": {
+              "finding_id": "outline-129",
+              "record_id": "a510b2cbc9c2404fb6722573278a1276"
+            },
+            "severity": "minor",
+            "source_anchor": {
+              "occurrence": 0,
+              "quote": "a fleeting seam of lines revealing the shorter impression of his amputated leg."
+            },
+            "translation_anchor": {
+              "occurrence": 0,
+              "quote": "по линии складок проступал укороченный контур"
+            }
+          }
+        ]
+      },
+      "record_id": "abf634d6bbe8426ba984e4a4f45014ce",
+      "review_commit": "997733d917b7b057eff52c3cb00192cbd254e2af",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewed_at": "2026-12-18T22:52:10Z",
+      "reviewer_session_id": "reviewer-good-again-019-rerun-7f35c20e",
+      "sequence": 96,
+      "source_sha256": "25d92e6714e640850176c4a1b81ea720665140c31a0e2137f210c257f8b371b2",
+      "state_revision": "26fc87716aa8e623f9ff4c31153697aec848ad49e16c0a7943f006809ec60e7a",
+      "supersedes_record_id": "a510b2cbc9c2404fb6722573278a1276",
+      "translation_sha256": "b3907a5486a4b0f681adf55bc5b4f8a3a8a79b46abea161c79bc553d83d35255",
+      "unit_id": "chapter-000019",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9"
+    }
+  },
+  "error": null
+}
