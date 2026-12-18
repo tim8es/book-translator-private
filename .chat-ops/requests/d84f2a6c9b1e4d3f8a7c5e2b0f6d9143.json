@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "request_id": "d84f2a6c9b1e4d3f8a7c5e2b0f6d9143",
+  "book_slug": "good-again",
+  "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+  "operation": "review-record",
+  "chapter": 42,
+  "session_id": "chatops-reviewer-good-again-ch42-instant-20261218-7c2e9f4a6d1b",
+  "outcome": "CORRECTIONS_REQUIRED",
+  "quality_report": {
+    "evidence_version": 2,
+    "context": "independent_session",
+    "checks": {
+      "coverage": true,
+      "meaning": true,
+      "terminology": true,
+      "style": true,
+      "structure": true
+    },
+    "findings": [
+      {
+        "id": "recheck-fragile-syntax-009",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Блок 009: сравнение с хрупкостью ребёнка восстановлено как атрибутивное сравнение без добавления неподтверждённого лица.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "As fragile as a child.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Хрупок, как ребёнок.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "89f85151704c4c5891adb2f82cbca199",
+          "finding_id": "fragile-syntax-009"
+        }
+      },
+      {
+        "id": "recheck-smile-polarity-010",
+        "category": "meaning",
+        "severity": "major",
+        "detail": "Блок 010: устранена инверсия смысла; теперь передана невозможность сохранять улыбку, а не невозможность её подавить.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "I'm sorry I can't hold a smile.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "улыбка у меня не держится.",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "89f85151704c4c5891adb2f82cbca199",
+          "finding_id": "smile-polarity-010"
+        }
+      },
+      {
+        "id": "recheck-counter-028",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Блок 028: kitchen counter передано как кухонная столешница, а не обычный стол.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "walk by the kitchen counter",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "прошла мимо кухонной столешницы",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "89f85151704c4c5891adb2f82cbca199",
+          "finding_id": "counter-028"
+        }
+      },
+      {
+        "id": "recheck-address-123",
+        "category": "voice",
+        "severity": "minor",
+        "detail": "Блок 123: обращение доктора согласовано с устойчивым обращением на «ты» в соседнем диалоге.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "Do tell!",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Ну так расскажи!",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "89f85151704c4c5891adb2f82cbca199",
+          "finding_id": "address-123"
+        }
+      },
+      {
+        "id": "recheck-speculation-149",
+        "category": "modality",
+        "severity": "major",
+        "detail": "Блок 149: возвращена модальность предположения; перевод больше не утверждает личное свидетельство рассказчицы.",
+        "resolved": true,
+        "source_anchor": {
+          "quote": "I don’t think he’s gotten excited like that about anything in a long time.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "По-моему, он уже давно так не волновался",
+          "occurrence": 0
+        },
+        "resolves": {
+          "record_id": "89f85151704c4c5891adb2f82cbca199",
+          "finding_id": "speculation-149"
+        }
+      },
+      {
+        "id": "added-specificity-082",
+        "category": "meaning",
+        "severity": "minor",
+        "detail": "Блок 082: «He is working very hard, as hard as anyone can» передано как «Он очень много работает над собой». Оборот «над собой» добавляет не подтверждённую исходником конкретизацию — будто речь именно о личной работе над собой. Сохранить нейтральное значение «очень старается / много работает», не вводя объект усилий.",
+        "resolved": false,
+        "source_anchor": {
+          "quote": "He is working very hard, as hard as anyone can.",
+          "occurrence": 0
+        },
+        "translation_anchor": {
+          "quote": "Он очень много работает над собой",
+          "occurrence": 0
+        },
+        "resolves": null
+      }
+    ]
+  },
+  "source_sha256": "790be4f45bafb2ab13bd867ece9088af517885d09b84e1ef12b63fd54793480d",
+  "translation_sha256": "812a1a674ad0c6992b3c97b98bfeafc163f5e3a03f646e0f059c168e3e195eab",
+  "claim_sha256": "17a6b85acdb6d2eb8dd552dffc1c97eac992e95b015238e1bea403ebf02e8eee"
+}
