@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "book_slug": "good-again",
-  "next_sequence": 94,
+  "next_sequence": 95,
   "records": [
     {
       "record_id": "82ec666f3a594d5883414dbafb2c7b5b",
@@ -14206,6 +14206,58 @@
               "occurrence": 0
             },
             "resolves": null
+          }
+        ]
+      },
+      "shared_state_revisions": {
+        "glossary": "5e8fa40746eee5ca3bec3d129850a60bc1d6a2909387fab916245e2aaef77c34",
+        "style_guide": "25730bf7d906cf82f3f17f9417dfa66d565db5dce136b7f8da7fcba848b217c4"
+      }
+    },
+    {
+      "record_id": "d44639c7574b42cf9d0fb0588111c6f3",
+      "sequence": 94,
+      "unit_id": "chapter-000042",
+      "outcome": "PASS",
+      "source_sha256": "790be4f45bafb2ab13bd867ece9088af517885d09b84e1ef12b63fd54793480d",
+      "translation_sha256": "e719c64698070f51fb3df7e0b666c626ae884de5a676188f54ff8abeadcb54a2",
+      "workflow_revision": "43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "review_contract_revision": "docs/TRANSLATION.md@43dec6b7db891dbacdbe384a9acb9595675c53c9",
+      "reviewer_session_id": "chatops-reviewer-good-again-ch42-r3-20261218-b7d4e9a2",
+      "reviewed_at": "2026-12-18T19:47:14Z",
+      "state_revision": "894d974bcd8228f97363fa1702996e9d74f6907ec6cedb785606b5580c17ac80",
+      "review_commit": "c4df3d95513b9a690ed9f09998b90e727e163617",
+      "correction_round": 3,
+      "supersedes_record_id": "79cf2d1e30a342d8b988ed321434479c",
+      "quality_report": {
+        "evidence_version": 2,
+        "context": "independent_session",
+        "checks": {
+          "coverage": true,
+          "meaning": true,
+          "terminology": true,
+          "style": true,
+          "structure": true
+        },
+        "findings": [
+          {
+            "id": "duplicate-effort-082-r3",
+            "category": "style",
+            "severity": "minor",
+            "detail": "The duplicate effort phrase and malformed punctuation are corrected. The current Russian idiom faithfully conveys the source emphasis without repetition or semantic drift.",
+            "resolved": true,
+            "source_anchor": {
+              "quote": "He is working very hard, as hard as anyone can.",
+              "occurrence": 0
+            },
+            "translation_anchor": {
+              "quote": "Он старается изо всех сил.",
+              "occurrence": 0
+            },
+            "resolves": {
+              "record_id": "79cf2d1e30a342d8b988ed321434479c",
+              "finding_id": "duplicate-effort-phrase-082"
+            }
           }
         ]
       },
